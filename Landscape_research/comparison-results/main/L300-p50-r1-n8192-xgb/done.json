@@ -1,0 +1,46 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      300,
+      0.5,
+      1,
+      8192,
+      "xgb"
+    ],
+    "cap": 8,
+    "record": "main/L300-p50-r1-n8192-xgb/done.json"
+  },
+  "start": "2026-12-09T23:28:06.987689+00:00",
+  "finish": "2026-12-09T23:28:11.941312+00:00",
+  "worker_seconds": 4.953623056411743,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      300,
+      0.5,
+      1,
+      8192,
+      "xgb"
+    ],
+    "study_seed": 2024240975,
+    "fit_seed": 1348371877,
+    "prediction_query_seed": 1435961786,
+    "split": "L300-p50-r1",
+    "train_prefix": 8192,
+    "phenotype_observations": {
+      "train": 8192,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 3.236426292991382,
+        "refit": 0.5965777499950491,
+        "evaluation": 0.36750062499777414,
+        "observed_fit": 3.236426292991382,
+        "estimated": false
+      }
+    }
+  }
+}

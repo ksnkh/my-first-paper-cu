@@ -1,0 +1,53 @@
+{
+  "master_seed": 20261128,
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "python": "3.11.16",
+  "thread_limit": 1,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "xgboost": "3.2.0",
+    "optuna": "4.9.0"
+  },
+  "design": {
+    "hashes": 3,
+    "repeats": 1,
+    "max_terms": 16,
+    "shared_reference": true,
+    "min_coherence": 0.6
+  },
+  "bucket_bits": {
+    "100": 5,
+    "300": 6
+  },
+  "peeling_rounds": 5,
+  "failed_refresh": "keep last state; suspend coupling until the next recovery",
+  "strengths": {
+    "L2": [
+      0.003,
+      0.03,
+      0.1
+    ],
+    "EN-S": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "ridge": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "XGB-L2": [
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "query_batch": 128,
+  "final_spectral_queries": 16384,
+  "projection_fidelity_queries": 4096,
+  "hours_limit": 8,
+  "pilot_seconds": 20.577106958000513
+}

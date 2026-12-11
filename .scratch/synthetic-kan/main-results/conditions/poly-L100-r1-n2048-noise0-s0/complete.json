@@ -1,0 +1,18 @@
+{
+  "protocol": "synthetic-kan-262144-paired-v1",
+  "condition": {
+    "kind": "poly",
+    "length": 100,
+    "rep": 1,
+    "train_n": 2048,
+    "noise": 0.0,
+    "seed_index": 0
+  },
+  "models": 22,
+  "spectral_queries_per_model": 262144,
+  "instance_seed": 3375033089,
+  "query_seed": 1163775233,
+  "fit_wall_s": 2.6885781249948195,
+  "elapsed_s": 3.8966058750011143,
+  "finished_utc": "2026-11-27T22:39:58+00:00"
+}

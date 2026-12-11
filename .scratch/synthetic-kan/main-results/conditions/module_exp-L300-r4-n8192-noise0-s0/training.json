@@ -1,0 +1,32 @@
+{
+  "length": 300,
+  "train_n": 8192,
+  "noise": 0.0,
+  "instance_seed": 1242007989,
+  "data_hash": "ada36ce04fbd2c9065da131458f93ba943b20c8ca3a2982a401fc40887ec3580",
+  "run_seed_index": 0,
+  "noise_seed": 1055321560,
+  "design_seed": 3507539023,
+  "design_seconds": 6.67001586407423e-07,
+  "ens_options": {
+    "hashes": 3,
+    "repeats": 1,
+    "max_terms": 16,
+    "shared_reference": true,
+    "min_coherence": 0.6,
+    "bucket_bits": 6,
+    "queries": 59518,
+    "query_batch": 128,
+    "max_peeling_rounds": 5
+  },
+  "architecture_search_seconds": 17.885225334001007,
+  "resumed_families": [],
+  "wall_seconds": 28.713769333000528,
+  "versions": {
+    "numpy": "2.4.6",
+    "optuna": "4.9.0",
+    "xgboost": "3.2.0",
+    "scipy": "1.17.1"
+  },
+  "source_hash": "499fb980648d8d61a6597549897e233babc390ecc5e0859e1a955253217d398b"
+}

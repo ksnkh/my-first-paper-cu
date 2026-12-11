@@ -1,0 +1,44 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      100,
+      0.5,
+      2,
+      512,
+      "ens"
+    ],
+    "cap": 8,
+    "record": "main/L100-p50-r2-n512-ens/done.json"
+  },
+  "start": "2026-12-10T02:50:56.500452+00:00",
+  "finish": "2026-12-10T02:52:59.394167+00:00",
+  "worker_seconds": 122.89371490478516,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      100,
+      0.5,
+      2,
+      512,
+      "ens"
+    ],
+    "study_seed": 3283085222,
+    "fit_seed": 2159226560,
+    "prediction_query_seed": 2387244370,
+    "split": "L100-p50-r2",
+    "train_prefix": 512,
+    "phenotype_observations": {
+      "train": 512,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 97.56751845800318,
+        "refit": 24.204837666009553,
+        "evaluation": 0.12996049999492243
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      100,
+      0.25,
+      0,
+      8192,
+      "spline"
+    ],
+    "cap": 8,
+    "record": "main/L100-p25-r0-n8192-spline/done.json"
+  },
+  "start": "2026-12-09T23:21:56.986684+00:00",
+  "finish": "2026-12-09T23:22:08.165222+00:00",
+  "worker_seconds": 11.178538084030151,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      100,
+      0.25,
+      0,
+      8192,
+      "spline"
+    ],
+    "study_seed": 996429779,
+    "fit_seed": 266637598,
+    "prediction_query_seed": 865251216,
+    "split": "L100-p25-r0",
+    "train_prefix": 8192,
+    "phenotype_observations": {
+      "train": 8192,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 6.280537665981683,
+        "refit": 1.1201989999972284,
+        "evaluation": 0.22833083299337886,
+        "observed_fit": 6.280537665981683,
+        "estimated": false
+      }
+    }
+  }
+}

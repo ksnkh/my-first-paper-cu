@@ -1,0 +1,13 @@
+{
+  "job": {
+    "stage": "summarize",
+    "record": "stages/summarize.json"
+  },
+  "start": "2026-12-09T23:21:25.183995+00:00",
+  "finish": "2026-12-09T23:21:37.786211+00:00",
+  "worker_seconds": 12.602216243743896,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "complete": true
+  }
+}

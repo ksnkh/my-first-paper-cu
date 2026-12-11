@@ -1,0 +1,240 @@
+{
+  "length": 13,
+  "source_doi": "10.1038/s41467-019-12130-8",
+  "workbook": "41467_2019_12130_MOESM7_ESM.xlsx",
+  "sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+  "sheet": "genodata",
+  "rows": 8192,
+  "genotype_column": "A",
+  "phenotype_column": "J",
+  "phenotype": "combined brightness",
+  "variance": 0.15919870319898569,
+  "k95": 57,
+  "reversing_loci": 13,
+  "sign_reversal_fraction": 1.0,
+  "allele_effects": [
+    {
+      "locus": 0,
+      "positive": 1938,
+      "negative": 2158,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 1,
+      "positive": 1909,
+      "negative": 2187,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 2,
+      "positive": 2032,
+      "negative": 2064,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 3,
+      "positive": 2126,
+      "negative": 1970,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 4,
+      "positive": 1215,
+      "negative": 2881,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 5,
+      "positive": 1432,
+      "negative": 2664,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 6,
+      "positive": 2032,
+      "negative": 2064,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 7,
+      "positive": 1861,
+      "negative": 2235,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 8,
+      "positive": 1774,
+      "negative": 2322,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 9,
+      "positive": 1376,
+      "negative": 2720,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 10,
+      "positive": 2117,
+      "negative": 1979,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 11,
+      "positive": 2033,
+      "negative": 2063,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 12,
+      "positive": 2049,
+      "negative": 2047,
+      "tied": 0,
+      "reversal": true
+    }
+  ],
+  "spectrum": [
+    {
+      "order": 1,
+      "possible": 13,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.02186827324675277,
+      "share": 0.1373646443552946,
+      "mean_square": 0.0016821748651348286
+    },
+    {
+      "order": 2,
+      "possible": 78,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.11716802447169292,
+      "share": 0.7359860483614759,
+      "mean_square": 0.001502154159893499
+    },
+    {
+      "order": 3,
+      "possible": 286,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.010167950773855967,
+      "share": 0.06386955778871414,
+      "mean_square": 3.5552275433062826e-05
+    },
+    {
+      "order": 4,
+      "possible": 715,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.005750589704832981,
+      "share": 0.036122088869311966,
+      "mean_square": 8.04278280396221e-06
+    },
+    {
+      "order": 5,
+      "possible": 1287,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.002003806760979097,
+      "share": 0.012586828414516029,
+      "mean_square": 1.5569594102401686e-06
+    },
+    {
+      "order": 6,
+      "possible": 1716,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.0009557247483911746,
+      "share": 0.00600334505989408,
+      "mean_square": 5.569491540741111e-07
+    },
+    {
+      "order": 7,
+      "possible": 1716,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.0006162978945899409,
+      "share": 0.0038712494650136545,
+      "mean_square": 3.591479572202453e-07
+    },
+    {
+      "order": 8,
+      "possible": 1287,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.000387613055014762,
+      "share": 0.0024347752037293707,
+      "mean_square": 3.01175644922115e-07
+    },
+    {
+      "order": 9,
+      "possible": 715,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 0.0001984823287409399,
+      "share": 0.0012467584518754077,
+      "mean_square": 2.775976625747411e-07
+    },
+    {
+      "order": 10,
+      "possible": 286,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 6.823118102876468e-05,
+      "share": 0.0004285913117236963,
+      "mean_square": 2.3857056303763873e-07
+    },
+    {
+      "order": 11,
+      "possible": 78,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 1.2307609894346886e-05,
+      "share": 7.730973712118343e-05,
+      "mean_square": 1.577898704403447e-07
+    },
+    {
+      "order": 12,
+      "possible": 13,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 1.3794674435657984e-06,
+      "share": 8.665067088150674e-06,
+      "mean_square": 1.0611288027429218e-07
+    },
+    {
+      "order": 13,
+      "possible": 1,
+      "eligible": null,
+      "active": null,
+      "active_fraction": null,
+      "power": 2.19557684437685e-08,
+      "share": 1.379142417782483e-07,
+      "mean_square": 2.19557684437685e-08
+    }
+  ]
+}

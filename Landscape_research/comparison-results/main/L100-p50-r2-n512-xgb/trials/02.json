@@ -1,0 +1,18 @@
+{
+  "family": "xgb",
+  "trial": 2,
+  "config": {
+    "max_depth": 4,
+    "rounds": 24,
+    "eta": 0.130611253949772
+  },
+  "fit_seed": 1585720756,
+  "study_seed": 1682377901,
+  "sampler": "random",
+  "val_mse": 0.9504470858553219,
+  "epochs": 24,
+  "best_epoch": 24,
+  "epoch_val_mse": [],
+  "fit_seconds": 0.007249583009979688,
+  "seconds": 0.008176959003321826
+}

@@ -1,0 +1,53 @@
+{
+  "job": {
+    "stage": "pilot",
+    "condition": [
+      300,
+      0.5,
+      0,
+      2048,
+      "linear"
+    ],
+    "cap": 8,
+    "record": "pilot/L300-p50-r0-n2048-linear/done.json"
+  },
+  "start": "2026-12-09T23:11:22.984548+00:00",
+  "finish": "2026-12-09T23:11:23.902370+00:00",
+  "worker_seconds": 0.9178218841552734,
+  "revision": "831be4cb7d49bb6e",
+  "result": {
+    "condition": [
+      300,
+      0.5,
+      0,
+      2048,
+      "linear"
+    ],
+    "study_seed": 3138709722,
+    "fit_seed": 2107873856,
+    "prediction_query_seed": 224945860,
+    "split": "L300-p50-r0",
+    "train_prefix": 2048,
+    "phenotype_observations": {
+      "train": 2048,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 0.0,
+        "refit": 0.025947041998733766,
+        "evaluation": 0.2667511670006206,
+        "observed_fit": 0.0,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.0,
+        "refit": 0.025947041998733766,
+        "evaluation": 0.2667511670006206,
+        "observed_fit": 0.0,
+        "estimated": false
+      }
+    }
+  }
+}

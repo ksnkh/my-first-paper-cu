@@ -1,0 +1,21 @@
+{
+  "seed": [
+    20261210,
+    300,
+    50,
+    0,
+    1
+  ],
+  "train_prefixes": [
+    512,
+    2048,
+    8192
+  ],
+  "validation_rows": 512,
+  "test_rows": 4096,
+  "unique_rows": 12800,
+  "draw_order_sha256": "cf968a3f7f2efd82d171e9ebc28c03bd0095bead884b72694f02bcf7391d41c8",
+  "bitorder": "little",
+  "row_identifier": "little-endian packed genotype bits, zero padded in final byte",
+  "observation": "noiseless f on the same row for every quantitative method"
+}

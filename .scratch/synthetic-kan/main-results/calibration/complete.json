@@ -1,0 +1,14 @@
+{
+  "protocol": "synthetic-kan-262144-paired-v1",
+  "queries": 262144,
+  "repeats": 100,
+  "loci": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9
+  ]
+}

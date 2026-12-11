@@ -1,0 +1,2 @@
+state,planned,completed,interrupted,unstarted,state_at_snapshot,elapsed_seconds_at_snapshot,start_unix,deadline_unix,limit_seconds,chosen_cap,budget_reason
+stopped_after_pilot,360,0,0,360,reporting,28.333585262298584,1796857858.462452,1796886658.462452,28800.0,,the eight-attempt projection exceeds the shared wall-clock budget

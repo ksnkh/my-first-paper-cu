@@ -1,0 +1,18 @@
+{
+  "job": {
+    "stage": "generate",
+    "landscape": [
+      300,
+      0.5,
+      0
+    ],
+    "record": "stages/gen-L300-p50-r0.json"
+  },
+  "start": "2026-12-09T23:11:11.989266+00:00",
+  "finish": "2026-12-09T23:11:12.611513+00:00",
+  "worker_seconds": 0.6222472190856934,
+  "revision": "831be4cb7d49bb6e",
+  "result": {
+    "directory": "landscapes/L300-p50-r0"
+  }
+}

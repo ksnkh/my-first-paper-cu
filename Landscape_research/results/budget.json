@@ -1,0 +1,209 @@
+{
+  "pilot": {
+    "length": 300,
+    "sparsity": 0.5,
+    "realization": 0,
+    "train_n": 2048
+  },
+  "projections": [
+    {
+      "cap": 8,
+      "projected_main_seconds": 368357.52635727485,
+      "projected_total_seconds": 368506.7887260731,
+      "four_worker_ideal_seconds": 92410.12923488909,
+      "serial_ens_seconds": 368354.98327859986,
+      "remaining_work_seconds": 368479.23753712734,
+      "generation_worker_seconds": 0.6222472190856934
+    },
+    {
+      "cap": 16,
+      "projected_main_seconds": 368357.5704003997,
+      "projected_total_seconds": 368506.83276919794,
+      "four_worker_ideal_seconds": 92436.13662373576,
+      "serial_ens_seconds": 368354.98327859986,
+      "remaining_work_seconds": 368479.28158025217,
+      "generation_worker_seconds": 0.6222472190856934
+    }
+  ],
+  "chosen_cap": null,
+  "reason": "the eight-attempt projection exceeds the shared wall-clock budget",
+  "elapsed_at_decision": 27.551188945770264,
+  "remaining_at_decision": 28772.44881105423,
+  "save_reserve": 120,
+  "slots": 4,
+  "scale": "(n / 2048) * (L / 300) for fitting, fixed measured score cost",
+  "pilot_timing": {
+    "exp": {
+      "8": {
+        "train": 0.3335997509857407,
+        "refit": 0.020633249994716607,
+        "evaluation": 0.27435283399245236,
+        "observed_fit": 0.3335997509857407,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.5106559159758035,
+        "refit": 0.021155832990189083,
+        "evaluation": 0.2755794999975478,
+        "observed_fit": 0.5106559159758035,
+        "estimated": false
+      }
+    },
+    "quadratic": {
+      "8": {
+        "train": 0.1306293759989785,
+        "refit": 0.015258542000083253,
+        "evaluation": 0.33248695799557026,
+        "observed_fit": 0.1306293759989785,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.33077216797391884,
+        "refit": 0.021211083003436215,
+        "evaluation": 0.2614992919989163,
+        "observed_fit": 0.33077216797391884,
+        "estimated": false
+      }
+    },
+    "sin": {
+      "8": {
+        "train": 0.34398508300364483,
+        "refit": 0.01305708299332764,
+        "evaluation": 0.27174462500261143,
+        "observed_fit": 0.34398508300364483,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.5247837489878293,
+        "refit": 0.02508408299763687,
+        "evaluation": 0.3154986250010552,
+        "observed_fit": 0.5247837489878293,
+        "estimated": false
+      }
+    },
+    "hill": {
+      "8": {
+        "train": 0.6709687510010554,
+        "refit": 0.05961095800739713,
+        "evaluation": 0.2828108750109095,
+        "observed_fit": 0.6709687510010554,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.8511874580435688,
+        "refit": 0.020721291992231272,
+        "evaluation": 0.2912959579989547,
+        "observed_fit": 0.8511874580435688,
+        "estimated": false
+      }
+    },
+    "spline": {
+      "8": {
+        "train": 0.6562367070146138,
+        "refit": 0.06570295800338499,
+        "evaluation": 0.29585741700429935,
+        "observed_fit": 0.6562367070146138,
+        "estimated": false
+      },
+      "16": {
+        "train": 1.4014021229813807,
+        "refit": 0.06510066699411254,
+        "evaluation": 0.28527316699910443,
+        "observed_fit": 1.4014021229813807,
+        "estimated": false
+      }
+    },
+    "mlp": {
+      "8": {
+        "train": 0.07977341797959525,
+        "refit": 0.00766183300584089,
+        "evaluation": 0.27188604199909605,
+        "observed_fit": 0.07977341797959525,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.3461492939677555,
+        "refit": 0.0077499159961007535,
+        "evaluation": 0.2675654999911785,
+        "observed_fit": 0.3461492939677555,
+        "estimated": false
+      }
+    },
+    "xgb": {
+      "8": {
+        "train": 0.7450102499860805,
+        "refit": 0.09818641599849798,
+        "evaluation": 0.29982524999650195,
+        "observed_fit": 0.7450102499860805,
+        "estimated": false
+      },
+      "16": {
+        "train": 1.5229953329690034,
+        "refit": 0.0986679589987034,
+        "evaluation": 0.2967522499966435,
+        "observed_fit": 1.5229953329690034,
+        "estimated": false
+      }
+    },
+    "linear": {
+      "8": {
+        "train": 0.0,
+        "refit": 0.025947041998733766,
+        "evaluation": 0.2667511670006206,
+        "observed_fit": 0.0,
+        "estimated": false
+      },
+      "16": {
+        "train": 0.0,
+        "refit": 0.025947041998733766,
+        "evaluation": 0.2667511670006206,
+        "observed_fit": 0.0,
+        "estimated": false
+      }
+    },
+    "ens": {
+      "8": {
+        "train": 7014.849292983097,
+        "refit": 1753.7123232457743,
+        "evaluation": 0.334424750006292,
+        "estimated": true,
+        "observed_fit": 7.822119373973692
+      },
+      "16": {
+        "train": 7014.849292983097,
+        "refit": 1753.7123232457743,
+        "evaluation": 0.334424750006292,
+        "estimated": true,
+        "observed_fit": 7.822119373973692
+      }
+    },
+    "epik": {
+      "8": {
+        "train": 17.07701650406341,
+        "evaluation": 0.005047041006037034,
+        "observed_fit": 1.9651745830051368,
+        "estimated": true,
+        "refit": 0.0
+      },
+      "16": {
+        "train": 17.07701650406341,
+        "evaluation": 0.005047041006037034,
+        "observed_fit": 1.9651745830051368,
+        "estimated": true,
+        "refit": 0.0
+      }
+    }
+  },
+  "measured_overhead_seconds": {
+    "exp": 0.9388216359366197,
+    "quadratic": 0.9745889602781972,
+    "sin": 1.0509047663072124,
+    "hill": 1.0321144047629787,
+    "spline": 0.9443657325318782,
+    "mlp": 1.0780723836069228,
+    "xgb": 0.9978628387325443,
+    "linear": 0.9059826686861925,
+    "ens": 1.7598918329749722,
+    "epik": 1.7519685176666826
+  }
+}

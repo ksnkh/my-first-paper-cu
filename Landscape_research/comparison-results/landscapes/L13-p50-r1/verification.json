@@ -1,0 +1,9 @@
+{
+  "rows": 8192,
+  "max_abs_coefficient_error": 5.551115123125783e-17,
+  "max_abs_known_zero": 2.2551405187698492e-17,
+  "direct_product_max_abs_error": 3.1086244689504383e-15,
+  "parseval_error": 0.0,
+  "direct_signs_verified": true,
+  "k95_verified": true
+}

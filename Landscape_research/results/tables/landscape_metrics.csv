@@ -1,0 +1,6 @@
+landscape,source,length,sparsity,realization,variance,k95,reversing_loci,sign_reversal_fraction,group_count,active_count
+combined brightness,measured,13,,,0.15919870319898569,57,13,1.0,,
+L13-p50-r0,synthetic,13,0.5,0,1.0,37,13,1.0,2,103
+L13-p50-r1,synthetic,13,0.5,1,0.9999999999999998,40,13,1.0,2,103
+L13-p50-r2,synthetic,13,0.5,2,0.9999999999999998,41,13,1.0,2,103
+L300-p50-r0,synthetic,300,0.5,0,0.9999999999999998,883,300,1.0,45,2529

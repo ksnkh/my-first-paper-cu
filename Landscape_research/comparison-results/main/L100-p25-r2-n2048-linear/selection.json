@@ -1,0 +1,15 @@
+{
+  "family": "linear",
+  "config": {},
+  "best_trial": null,
+  "val_mse": 0.9782351928055889,
+  "fit_seed": 2033823985,
+  "study_seed": 3650476969,
+  "epochs": 0,
+  "best_epoch": 0,
+  "trial_cap": 8,
+  "epoch_val_mse": [],
+  "search_seconds": 6.67001586407423e-07,
+  "refit_seconds": 0.008084749992121942,
+  "trial_seconds": 0
+}

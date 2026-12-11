@@ -1,0 +1,27 @@
+{
+  "order_powers": [
+    0.1373646443552946,
+    0.7359860483614759,
+    0.06386955778871414,
+    0.03649985435727637,
+    0.019709921352929247,
+    0.005839976697164221,
+    0.0007299970871455276
+  ],
+  "high_order_allocation": [
+    50,
+    27,
+    8,
+    1
+  ],
+  "calibration_target_orders": [
+    1,
+    2,
+    3
+  ],
+  "out_of_calibration_check": "sign_reversal_fraction",
+  "master_seed": 20261210,
+  "coefficient_draw": "iid N(0,1) rescaled to order L2 norm",
+  "sparsity_rule": "sample without replacement from within-group subsets pooled by order; half up",
+  "generator": "NumPy default_rng (PCG64)"
+}

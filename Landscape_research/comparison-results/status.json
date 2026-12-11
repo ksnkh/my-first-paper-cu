@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "planned": 342,
+  "chosen_cap": 8,
+  "start_utc": "2026-12-09T23:10:58.462452+00:00",
+  "deadline_utc": "2026-12-10T07:10:58.462452+00:00",
+  "updated_utc": "2026-12-10T03:30:52.919955+00:00",
+  "elapsed_seconds": 15594.457503080368,
+  "within_deadline": true,
+  "completed": 342,
+  "running": 0,
+  "interrupted": 0,
+  "unstarted": 0
+}

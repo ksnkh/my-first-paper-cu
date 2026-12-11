@@ -1,0 +1,53 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      100,
+      0.25,
+      2,
+      8192,
+      "epik"
+    ],
+    "cap": 8,
+    "record": "main/L100-p25-r2-n8192-epik/done.json"
+  },
+  "start": "2026-12-09T23:23:25.954219+00:00",
+  "finish": "2026-12-09T23:23:39.711701+00:00",
+  "worker_seconds": 13.757481813430786,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      100,
+      0.25,
+      2,
+      8192,
+      "epik"
+    ],
+    "study_seed": 3763270661,
+    "fit_seed": 2151887467,
+    "prediction_query_seed": 2003531884,
+    "split": "L100-p25-r2",
+    "train_prefix": 8192,
+    "phenotype_observations": {
+      "train": 8192,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 11.69935316700139,
+        "evaluation": 0.0016961249930318445,
+        "observed_fit": 11.69935316700139,
+        "estimated": false,
+        "refit": 0.0
+      },
+      "16": {
+        "train": 11.69935316700139,
+        "evaluation": 0.0016961249930318445,
+        "observed_fit": 11.69935316700139,
+        "estimated": false,
+        "refit": 0.0
+      }
+    }
+  }
+}

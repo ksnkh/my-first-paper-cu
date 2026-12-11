@@ -1,0 +1,88 @@
+{
+  "approach": "retain EN-S at 100 only",
+  "summaries": [
+    {
+      "cap": 8,
+      "projection": "linear_from_300",
+      "conditions": 342,
+      "main_hours": 25.586149374325494,
+      "remaining_hours_including_save": 25.619958035395626,
+      "total_hours_from_original_start": 25.7302686031455,
+      "ens_hours_by_train_size": {
+        "512": 1.22134630767009,
+        "2048": 4.874913647765453,
+        "8192": 19.48918300814691
+      }
+    },
+    {
+      "cap": 8,
+      "projection": "measured_at_100",
+      "conditions": 342,
+      "main_hours": 5.297022285134686,
+      "remaining_hours_including_save": 5.330830946204821,
+      "total_hours_from_original_start": 5.441141513954692,
+      "ens_hours_by_train_size": {
+        "512": 0.27331689789408,
+        "2048": 1.0193777613456465,
+        "8192": 4.003621215151913
+      }
+    },
+    {
+      "cap": 8,
+      "projection": "slowest_mean_step",
+      "conditions": 342,
+      "main_hours": 5.320896458582396,
+      "remaining_hours_including_save": 5.3547051196525315,
+      "total_hours_from_original_start": 5.465015687402403,
+      "ens_hours_by_train_size": {
+        "512": 0.274930574231718,
+        "2048": 1.0241636284224176,
+        "8192": 4.021095845185215
+      }
+    },
+    {
+      "cap": 16,
+      "projection": "linear_from_300",
+      "conditions": 342,
+      "main_hours": 25.586161608526847,
+      "remaining_hours_including_save": 25.61997026959698,
+      "total_hours_from_original_start": 25.730280837346854,
+      "ens_hours_by_train_size": {
+        "512": 1.22134630767009,
+        "2048": 4.874913647765453,
+        "8192": 19.48918300814691
+      }
+    },
+    {
+      "cap": 16,
+      "projection": "measured_at_100",
+      "conditions": 342,
+      "main_hours": 5.297034519336035,
+      "remaining_hours_including_save": 5.33084318040617,
+      "total_hours_from_original_start": 5.441153748156041,
+      "ens_hours_by_train_size": {
+        "512": 0.27331689789408,
+        "2048": 1.0193777613456465,
+        "8192": 4.003621215151913
+      }
+    },
+    {
+      "cap": 16,
+      "projection": "slowest_mean_step",
+      "conditions": 342,
+      "main_hours": 5.320908692783748,
+      "remaining_hours_including_save": 5.354717353853882,
+      "total_hours_from_original_start": 5.465027921603753,
+      "ens_hours_by_train_size": {
+        "512": 0.274930574231718,
+        "2048": 1.0241636284224176,
+        "8192": 4.021095845185215
+      }
+    }
+  ],
+  "assumed_slots": 4,
+  "serial_ens": true,
+  "seconds_elapsed_before_projection": 397.11804389953613,
+  "original_start_utc": "2026-12-09T23:10:58.462452+00:00",
+  "deadline_utc": "2026-12-10T07:10:58.462452+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "openpyxl": "3.1.5",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0",
+    "optuna": "4.9.0",
+    "xgboost": "3.2.0",
+    "ipython": "9.17.1",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "threadpoolctl": "3.7.0",
+    "psutil": "7.2.2",
+    "pykan": "0.2.8"
+  },
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "executable": "python",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "hardware": "arm64",
+  "logical_cpus": 14,
+  "memory_bytes": 51539607552,
+  "single_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "concurrency": 4,
+  "sha256": {
+    "landscapes.ipynb": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+    "predictors.ipynb": "cacd8bfbcc69b44b7b323e9f48171b2ac4417071073ed0f1eb96a8e720ab7eae",
+    "special_methods.ipynb": "558e884c03c7618a51f1a07f994cc05a4cb3d89a99058e2df8b5f28344833afc",
+    "evaluation.ipynb": "19aebd79f7e8d639af10ef80457e6d4ce94763501b7462a6d20c15f6a07ff7a5",
+    "report.ipynb": "a78b26e01b122956f2d0eee38a5c779e364814040511c693c18ca725ef229673",
+    "benchmark.ipynb (code cells)": "6867b38d51fd6b05d967bd5bddf925b86598de55e2f6bb348a66ede5292cd53e"
+  }
+}

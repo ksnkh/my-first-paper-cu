@@ -1,0 +1,13 @@
+{
+  "job": {
+    "stage": "report",
+    "record": "stages/report.json"
+  },
+  "start": "2026-12-10T03:30:50.777245+00:00",
+  "finish": "2026-12-10T03:30:52.647247+00:00",
+  "worker_seconds": 1.870002031326294,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "complete": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "protocol": "synthetic-kan-262144-paired-v1",
+  "state": "complete",
+  "updated_utc": "2026-11-27T23:34:26+00:00",
+  "pid": 90847,
+  "completed": 480,
+  "total": 480,
+  "predictors": 9920
+}

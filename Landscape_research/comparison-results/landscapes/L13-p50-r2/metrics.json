@@ -1,0 +1,178 @@
+{
+  "length": 13,
+  "group_count": 2,
+  "grouped_loci": 13,
+  "active_count": 103,
+  "variance": 0.9999999999999998,
+  "k95": 41,
+  "reversing_loci": 13,
+  "sign_reversal_fraction": 1.0,
+  "allele_effects": [
+    {
+      "locus": 0,
+      "positive": 25,
+      "negative": 7,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 1,
+      "positive": 18,
+      "negative": 14,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 2,
+      "positive": 25,
+      "negative": 39,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 3,
+      "positive": 16,
+      "negative": 16,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 4,
+      "positive": 29,
+      "negative": 35,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 5,
+      "positive": 38,
+      "negative": 26,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 6,
+      "positive": 14,
+      "negative": 18,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 7,
+      "positive": 28,
+      "negative": 36,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 8,
+      "positive": 49,
+      "negative": 15,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 9,
+      "positive": 43,
+      "negative": 21,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 10,
+      "positive": 15,
+      "negative": 17,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 11,
+      "positive": 40,
+      "negative": 24,
+      "tied": 0,
+      "reversal": true
+    },
+    {
+      "locus": 12,
+      "positive": 15,
+      "negative": 17,
+      "tied": 0,
+      "reversal": true
+    }
+  ],
+  "spectrum": [
+    {
+      "order": 1,
+      "possible": 13,
+      "eligible": 13,
+      "active": 13,
+      "active_fraction": 1.0,
+      "power": 0.13736464435529458,
+      "share": 0.1373646443552946,
+      "mean_square": 0.01056651110425343
+    },
+    {
+      "order": 2,
+      "possible": 78,
+      "eligible": 36,
+      "active": 18,
+      "active_fraction": 0.23076923076923078,
+      "power": 0.7359860483614757,
+      "share": 0.7359860483614759,
+      "mean_square": 0.00943571856873687
+    },
+    {
+      "order": 3,
+      "possible": 286,
+      "eligible": 55,
+      "active": 28,
+      "active_fraction": 0.0979020979020979,
+      "power": 0.06386955778871416,
+      "share": 0.06386955778871417,
+      "mean_square": 0.00022332013212837117
+    },
+    {
+      "order": 4,
+      "possible": 715,
+      "eligible": 50,
+      "active": 25,
+      "active_fraction": 0.03496503496503497,
+      "power": 0.036499854357276366,
+      "share": 0.03649985435727637,
+      "mean_square": 5.104874735283408e-05
+    },
+    {
+      "order": 5,
+      "possible": 1287,
+      "eligible": 27,
+      "active": 14,
+      "active_fraction": 0.010878010878010878,
+      "power": 0.019709921352929243,
+      "share": 0.019709921352929247,
+      "mean_square": 1.531462420585023e-05
+    },
+    {
+      "order": 6,
+      "possible": 1716,
+      "eligible": 8,
+      "active": 4,
+      "active_fraction": 0.002331002331002331,
+      "power": 0.005839976697164221,
+      "share": 0.0058399766971642215,
+      "mean_square": 3.403249823522273e-06
+    },
+    {
+      "order": 7,
+      "possible": 1716,
+      "eligible": 1,
+      "active": 1,
+      "active_fraction": 0.0005827505827505828,
+      "power": 0.0007299970871455275,
+      "share": 0.0007299970871455276,
+      "mean_square": 4.254062279402841e-07
+    }
+  ],
+  "zero_power_above_order": 7,
+  "sparsity": 0.5,
+  "realization": 2
+}

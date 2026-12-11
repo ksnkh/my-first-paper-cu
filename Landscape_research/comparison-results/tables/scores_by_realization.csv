@@ -1,0 +1,1369 @@
+length,sparsity,train_n,realization,method,key,metric,score,method_label
+100,0.25,512,0,exp,L100-p25-r0-n512-exp,test_r2,0.011257087669198085,KAN exponential saturation
+100,0.25,512,0,exp,L100-p25-r0-n512-exp,coefficient_mae,0.028847787900493523,KAN exponential saturation
+100,0.25,512,0,exp,L100-p25-r0-n512-exp,sign_recovery,0.5042372881355932,KAN exponential saturation
+100,0.25,512,0,exp,L100-p25-r0-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,512,0,quadratic,L100-p25-r0-n512-quadratic,test_r2,-0.07980117613200965,KAN quadratic
+100,0.25,512,0,quadratic,L100-p25-r0-n512-quadratic,coefficient_mae,0.028704214812160893,KAN quadratic
+100,0.25,512,0,quadratic,L100-p25-r0-n512-quadratic,sign_recovery,0.5466101694915254,KAN quadratic
+100,0.25,512,0,quadratic,L100-p25-r0-n512-quadratic,false_positive_rate,0.0029917726252804786,KAN quadratic
+100,0.25,512,0,sin,L100-p25-r0-n512-sin,test_r2,0.018223758947677582,KAN sine
+100,0.25,512,0,sin,L100-p25-r0-n512-sin,coefficient_mae,0.02849980623730605,KAN sine
+100,0.25,512,0,sin,L100-p25-r0-n512-sin,sign_recovery,0.5614406779661016,KAN sine
+100,0.25,512,0,sin,L100-p25-r0-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.25,512,0,hill,L100-p25-r0-n512-hill,test_r2,0.01836127090700157,KAN Hill
+100,0.25,512,0,hill,L100-p25-r0-n512-hill,coefficient_mae,0.028434887982634324,KAN Hill
+100,0.25,512,0,hill,L100-p25-r0-n512-hill,sign_recovery,0.5402542372881356,KAN Hill
+100,0.25,512,0,hill,L100-p25-r0-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,512,0,spline,L100-p25-r0-n512-spline,test_r2,0.018132511271935603,KAN cubic spline
+100,0.25,512,0,spline,L100-p25-r0-n512-spline,coefficient_mae,0.028410284560107562,KAN cubic spline
+100,0.25,512,0,spline,L100-p25-r0-n512-spline,sign_recovery,0.538135593220339,KAN cubic spline
+100,0.25,512,0,spline,L100-p25-r0-n512-spline,false_positive_rate,0.0014958863126402393,KAN cubic spline
+100,0.25,512,0,mlp,L100-p25-r0-n512-mlp,test_r2,0.0036451649755472326,MLP
+100,0.25,512,0,mlp,L100-p25-r0-n512-mlp,coefficient_mae,0.029031479468668093,MLP
+100,0.25,512,0,mlp,L100-p25-r0-n512-mlp,sign_recovery,0.5466101694915254,MLP
+100,0.25,512,0,mlp,L100-p25-r0-n512-mlp,false_positive_rate,0.0014958863126402393,MLP
+100,0.25,512,0,xgb,L100-p25-r0-n512-xgb,test_r2,0.08265736852060213,XGBoost
+100,0.25,512,0,xgb,L100-p25-r0-n512-xgb,coefficient_mae,0.027692169020755632,XGBoost
+100,0.25,512,0,xgb,L100-p25-r0-n512-xgb,sign_recovery,0.5360169491525424,XGBoost
+100,0.25,512,0,xgb,L100-p25-r0-n512-xgb,false_positive_rate,0.0014958863126402393,XGBoost
+100,0.25,512,0,linear,L100-p25-r0-n512-linear,test_r2,-0.04229168458045818,Linear regression
+100,0.25,512,0,linear,L100-p25-r0-n512-linear,coefficient_mae,0.03028064526325996,Linear regression
+100,0.25,512,0,linear,L100-p25-r0-n512-linear,sign_recovery,0.5296610169491526,Linear regression
+100,0.25,512,0,linear,L100-p25-r0-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.25,512,0,ens,L100-p25-r0-n512-ens,test_r2,-0.09748160836059294,EN-S
+100,0.25,512,0,ens,L100-p25-r0-n512-ens,coefficient_mae,0.028045476463998797,EN-S
+100,0.25,512,0,ens,L100-p25-r0-n512-ens,sign_recovery,0.5783898305084746,EN-S
+100,0.25,512,0,ens,L100-p25-r0-n512-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,512,0,epik,L100-p25-r0-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,0,epik,L100-p25-r0-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,0,epik,L100-p25-r0-n512-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,0,epik,L100-p25-r0-n512-epik,epik_term_recall,0.00423728813559322,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,0,exp,L100-p25-r0-n2048-exp,test_r2,0.09419276065170878,KAN exponential saturation
+100,0.25,2048,0,exp,L100-p25-r0-n2048-exp,coefficient_mae,0.026309844898793292,KAN exponential saturation
+100,0.25,2048,0,exp,L100-p25-r0-n2048-exp,sign_recovery,0.5317796610169492,KAN exponential saturation
+100,0.25,2048,0,exp,L100-p25-r0-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,2048,0,quadratic,L100-p25-r0-n2048-quadratic,test_r2,0.07071468153074234,KAN quadratic
+100,0.25,2048,0,quadratic,L100-p25-r0-n2048-quadratic,coefficient_mae,0.02547618146005035,KAN quadratic
+100,0.25,2048,0,quadratic,L100-p25-r0-n2048-quadratic,sign_recovery,0.5953389830508474,KAN quadratic
+100,0.25,2048,0,quadratic,L100-p25-r0-n2048-quadratic,false_positive_rate,0.005235602094240838,KAN quadratic
+100,0.25,2048,0,sin,L100-p25-r0-n2048-sin,test_r2,0.09847883518615175,KAN sine
+100,0.25,2048,0,sin,L100-p25-r0-n2048-sin,coefficient_mae,0.026396722350623486,KAN sine
+100,0.25,2048,0,sin,L100-p25-r0-n2048-sin,sign_recovery,0.5529661016949152,KAN sine
+100,0.25,2048,0,sin,L100-p25-r0-n2048-sin,false_positive_rate,0.0,KAN sine
+100,0.25,2048,0,hill,L100-p25-r0-n2048-hill,test_r2,0.09466763551967139,KAN Hill
+100,0.25,2048,0,hill,L100-p25-r0-n2048-hill,coefficient_mae,0.026696469766382763,KAN Hill
+100,0.25,2048,0,hill,L100-p25-r0-n2048-hill,sign_recovery,0.538135593220339,KAN Hill
+100,0.25,2048,0,hill,L100-p25-r0-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,2048,0,spline,L100-p25-r0-n2048-spline,test_r2,0.1179969108564155,KAN cubic spline
+100,0.25,2048,0,spline,L100-p25-r0-n2048-spline,coefficient_mae,0.02576331257608501,KAN cubic spline
+100,0.25,2048,0,spline,L100-p25-r0-n2048-spline,sign_recovery,0.5699152542372882,KAN cubic spline
+100,0.25,2048,0,spline,L100-p25-r0-n2048-spline,false_positive_rate,0.002243829468960359,KAN cubic spline
+100,0.25,2048,0,mlp,L100-p25-r0-n2048-mlp,test_r2,0.09027845038563453,MLP
+100,0.25,2048,0,mlp,L100-p25-r0-n2048-mlp,coefficient_mae,0.026541100225496623,MLP
+100,0.25,2048,0,mlp,L100-p25-r0-n2048-mlp,sign_recovery,0.5635593220338984,MLP
+100,0.25,2048,0,mlp,L100-p25-r0-n2048-mlp,false_positive_rate,0.002243829468960359,MLP
+100,0.25,2048,0,xgb,L100-p25-r0-n2048-xgb,test_r2,0.30381844025431914,XGBoost
+100,0.25,2048,0,xgb,L100-p25-r0-n2048-xgb,coefficient_mae,0.023979928268542488,XGBoost
+100,0.25,2048,0,xgb,L100-p25-r0-n2048-xgb,sign_recovery,0.586864406779661,XGBoost
+100,0.25,2048,0,xgb,L100-p25-r0-n2048-xgb,false_positive_rate,0.0014958863126402393,XGBoost
+100,0.25,2048,0,linear,L100-p25-r0-n2048-linear,test_r2,0.09856383800130841,Linear regression
+100,0.25,2048,0,linear,L100-p25-r0-n2048-linear,coefficient_mae,0.02657624908773281,Linear regression
+100,0.25,2048,0,linear,L100-p25-r0-n2048-linear,sign_recovery,0.5423728813559322,Linear regression
+100,0.25,2048,0,linear,L100-p25-r0-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.25,2048,0,ens,L100-p25-r0-n2048-ens,test_r2,0.05086062897655508,EN-S
+100,0.25,2048,0,ens,L100-p25-r0-n2048-ens,coefficient_mae,0.025284203359455408,EN-S
+100,0.25,2048,0,ens,L100-p25-r0-n2048-ens,sign_recovery,0.6165254237288136,EN-S
+100,0.25,2048,0,ens,L100-p25-r0-n2048-ens,false_positive_rate,0.0029917726252804786,EN-S
+100,0.25,2048,0,epik,L100-p25-r0-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,0,epik,L100-p25-r0-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,0,epik,L100-p25-r0-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,0,epik,L100-p25-r0-n2048-epik,epik_term_recall,0.00211864406779661,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,0,exp,L100-p25-r0-n8192-exp,test_r2,0.32505835088975066,KAN exponential saturation
+100,0.25,8192,0,exp,L100-p25-r0-n8192-exp,coefficient_mae,0.0223738752728584,KAN exponential saturation
+100,0.25,8192,0,exp,L100-p25-r0-n8192-exp,sign_recovery,0.5826271186440678,KAN exponential saturation
+100,0.25,8192,0,exp,L100-p25-r0-n8192-exp,false_positive_rate,0.0074794315632011965,KAN exponential saturation
+100,0.25,8192,0,quadratic,L100-p25-r0-n8192-quadratic,test_r2,0.5164031030382716,KAN quadratic
+100,0.25,8192,0,quadratic,L100-p25-r0-n8192-quadratic,coefficient_mae,0.019387537844244088,KAN quadratic
+100,0.25,8192,0,quadratic,L100-p25-r0-n8192-quadratic,sign_recovery,0.6546610169491526,KAN quadratic
+100,0.25,8192,0,quadratic,L100-p25-r0-n8192-quadratic,false_positive_rate,0.004487658937920718,KAN quadratic
+100,0.25,8192,0,sin,L100-p25-r0-n8192-sin,test_r2,0.46474605573560956,KAN sine
+100,0.25,8192,0,sin,L100-p25-r0-n8192-sin,coefficient_mae,0.019677410634953017,KAN sine
+100,0.25,8192,0,sin,L100-p25-r0-n8192-sin,sign_recovery,0.663135593220339,KAN sine
+100,0.25,8192,0,sin,L100-p25-r0-n8192-sin,false_positive_rate,0.006731488406881077,KAN sine
+100,0.25,8192,0,hill,L100-p25-r0-n8192-hill,test_r2,0.11656971647239778,KAN Hill
+100,0.25,8192,0,hill,L100-p25-r0-n8192-hill,coefficient_mae,0.0248300822869858,KAN Hill
+100,0.25,8192,0,hill,L100-p25-r0-n8192-hill,sign_recovery,0.586864406779661,KAN Hill
+100,0.25,8192,0,hill,L100-p25-r0-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,8192,0,spline,L100-p25-r0-n8192-spline,test_r2,0.3492023864588555,KAN cubic spline
+100,0.25,8192,0,spline,L100-p25-r0-n8192-spline,coefficient_mae,0.021671532832116685,KAN cubic spline
+100,0.25,8192,0,spline,L100-p25-r0-n8192-spline,sign_recovery,0.6334745762711864,KAN cubic spline
+100,0.25,8192,0,spline,L100-p25-r0-n8192-spline,false_positive_rate,0.008227374719521317,KAN cubic spline
+100,0.25,8192,0,mlp,L100-p25-r0-n8192-mlp,test_r2,0.3539200807121915,MLP
+100,0.25,8192,0,mlp,L100-p25-r0-n8192-mlp,coefficient_mae,0.020845912224316344,MLP
+100,0.25,8192,0,mlp,L100-p25-r0-n8192-mlp,sign_recovery,0.6567796610169492,MLP
+100,0.25,8192,0,mlp,L100-p25-r0-n8192-mlp,false_positive_rate,0.005983545250560957,MLP
+100,0.25,8192,0,xgb,L100-p25-r0-n8192-xgb,test_r2,0.5578794363206814,XGBoost
+100,0.25,8192,0,xgb,L100-p25-r0-n8192-xgb,coefficient_mae,0.0186180699119905,XGBoost
+100,0.25,8192,0,xgb,L100-p25-r0-n8192-xgb,sign_recovery,0.7288135593220338,XGBoost
+100,0.25,8192,0,xgb,L100-p25-r0-n8192-xgb,false_positive_rate,0.002243829468960359,XGBoost
+100,0.25,8192,0,linear,L100-p25-r0-n8192-linear,test_r2,0.12188620908966441,Linear regression
+100,0.25,8192,0,linear,L100-p25-r0-n8192-linear,coefficient_mae,0.024717091314440075,Linear regression
+100,0.25,8192,0,linear,L100-p25-r0-n8192-linear,sign_recovery,0.6038135593220338,Linear regression
+100,0.25,8192,0,linear,L100-p25-r0-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.25,8192,0,ens,L100-p25-r0-n8192-ens,test_r2,0.49351992472988304,EN-S
+100,0.25,8192,0,ens,L100-p25-r0-n8192-ens,coefficient_mae,0.020065575943071904,EN-S
+100,0.25,8192,0,ens,L100-p25-r0-n8192-ens,sign_recovery,0.6588983050847458,EN-S
+100,0.25,8192,0,ens,L100-p25-r0-n8192-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,8192,0,epik,L100-p25-r0-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,0,epik,L100-p25-r0-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,0,epik,L100-p25-r0-n8192-epik,epik_term_precision,0.75,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,0,epik,L100-p25-r0-n8192-epik,epik_term_recall,0.006355932203389831,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,1,exp,L100-p25-r1-n512-exp,test_r2,0.01648881906523858,KAN exponential saturation
+100,0.25,512,1,exp,L100-p25-r1-n512-exp,coefficient_mae,0.028519437826500103,KAN exponential saturation
+100,0.25,512,1,exp,L100-p25-r1-n512-exp,sign_recovery,0.5338983050847458,KAN exponential saturation
+100,0.25,512,1,exp,L100-p25-r1-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,512,1,quadratic,L100-p25-r1-n512-quadratic,test_r2,-0.07439260248883728,KAN quadratic
+100,0.25,512,1,quadratic,L100-p25-r1-n512-quadratic,coefficient_mae,0.029487308653382928,KAN quadratic
+100,0.25,512,1,quadratic,L100-p25-r1-n512-quadratic,sign_recovery,0.5084745762711864,KAN quadratic
+100,0.25,512,1,quadratic,L100-p25-r1-n512-quadratic,false_positive_rate,0.009723261032161555,KAN quadratic
+100,0.25,512,1,sin,L100-p25-r1-n512-sin,test_r2,0.020252870190378358,KAN sine
+100,0.25,512,1,sin,L100-p25-r1-n512-sin,coefficient_mae,0.02868755749144132,KAN sine
+100,0.25,512,1,sin,L100-p25-r1-n512-sin,sign_recovery,0.5550847457627118,KAN sine
+100,0.25,512,1,sin,L100-p25-r1-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.25,512,1,hill,L100-p25-r1-n512-hill,test_r2,0.03573485950057298,KAN Hill
+100,0.25,512,1,hill,L100-p25-r1-n512-hill,coefficient_mae,0.028151799046981833,KAN Hill
+100,0.25,512,1,hill,L100-p25-r1-n512-hill,sign_recovery,0.538135593220339,KAN Hill
+100,0.25,512,1,hill,L100-p25-r1-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,512,1,spline,L100-p25-r1-n512-spline,test_r2,0.03980959974685272,KAN cubic spline
+100,0.25,512,1,spline,L100-p25-r1-n512-spline,coefficient_mae,0.02790802683142328,KAN cubic spline
+100,0.25,512,1,spline,L100-p25-r1-n512-spline,sign_recovery,0.5741525423728814,KAN cubic spline
+100,0.25,512,1,spline,L100-p25-r1-n512-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.25,512,1,mlp,L100-p25-r1-n512-mlp,test_r2,0.02180726454762716,MLP
+100,0.25,512,1,mlp,L100-p25-r1-n512-mlp,coefficient_mae,0.028389244103582463,MLP
+100,0.25,512,1,mlp,L100-p25-r1-n512-mlp,sign_recovery,0.5911016949152542,MLP
+100,0.25,512,1,mlp,L100-p25-r1-n512-mlp,false_positive_rate,0.0,MLP
+100,0.25,512,1,xgb,L100-p25-r1-n512-xgb,test_r2,0.055264682362678674,XGBoost
+100,0.25,512,1,xgb,L100-p25-r1-n512-xgb,coefficient_mae,0.027583694730738042,XGBoost
+100,0.25,512,1,xgb,L100-p25-r1-n512-xgb,sign_recovery,0.5444915254237288,XGBoost
+100,0.25,512,1,xgb,L100-p25-r1-n512-xgb,false_positive_rate,0.005235602094240838,XGBoost
+100,0.25,512,1,linear,L100-p25-r1-n512-linear,test_r2,-0.03271626414867845,Linear regression
+100,0.25,512,1,linear,L100-p25-r1-n512-linear,coefficient_mae,0.029993059335726546,Linear regression
+100,0.25,512,1,linear,L100-p25-r1-n512-linear,sign_recovery,0.548728813559322,Linear regression
+100,0.25,512,1,linear,L100-p25-r1-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.25,512,1,ens,L100-p25-r1-n512-ens,test_r2,-0.16092263301569898,EN-S
+100,0.25,512,1,ens,L100-p25-r1-n512-ens,coefficient_mae,0.02708979231876984,EN-S
+100,0.25,512,1,ens,L100-p25-r1-n512-ens,sign_recovery,0.5953389830508474,EN-S
+100,0.25,512,1,ens,L100-p25-r1-n512-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,512,1,epik,L100-p25-r1-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,1,epik,L100-p25-r1-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,1,epik,L100-p25-r1-n512-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,1,epik,L100-p25-r1-n512-epik,epik_term_recall,0.00211864406779661,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,1,exp,L100-p25-r1-n2048-exp,test_r2,0.10511273832868229,KAN exponential saturation
+100,0.25,2048,1,exp,L100-p25-r1-n2048-exp,coefficient_mae,0.026136248567325472,KAN exponential saturation
+100,0.25,2048,1,exp,L100-p25-r1-n2048-exp,sign_recovery,0.5677966101694916,KAN exponential saturation
+100,0.25,2048,1,exp,L100-p25-r1-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,2048,1,quadratic,L100-p25-r1-n2048-quadratic,test_r2,0.0608296469794517,KAN quadratic
+100,0.25,2048,1,quadratic,L100-p25-r1-n2048-quadratic,coefficient_mae,0.025775154663106467,KAN quadratic
+100,0.25,2048,1,quadratic,L100-p25-r1-n2048-quadratic,sign_recovery,0.586864406779661,KAN quadratic
+100,0.25,2048,1,quadratic,L100-p25-r1-n2048-quadratic,false_positive_rate,0.0029917726252804786,KAN quadratic
+100,0.25,2048,1,sin,L100-p25-r1-n2048-sin,test_r2,0.09198477493842239,KAN sine
+100,0.25,2048,1,sin,L100-p25-r1-n2048-sin,coefficient_mae,0.02535621173629564,KAN sine
+100,0.25,2048,1,sin,L100-p25-r1-n2048-sin,sign_recovery,0.6165254237288136,KAN sine
+100,0.25,2048,1,sin,L100-p25-r1-n2048-sin,false_positive_rate,0.004487658937920718,KAN sine
+100,0.25,2048,1,hill,L100-p25-r1-n2048-hill,test_r2,0.10116684604309267,KAN Hill
+100,0.25,2048,1,hill,L100-p25-r1-n2048-hill,coefficient_mae,0.02623318119173624,KAN Hill
+100,0.25,2048,1,hill,L100-p25-r1-n2048-hill,sign_recovery,0.565677966101695,KAN Hill
+100,0.25,2048,1,hill,L100-p25-r1-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,2048,1,spline,L100-p25-r1-n2048-spline,test_r2,0.09661600049325203,KAN cubic spline
+100,0.25,2048,1,spline,L100-p25-r1-n2048-spline,coefficient_mae,0.026125813523605722,KAN cubic spline
+100,0.25,2048,1,spline,L100-p25-r1-n2048-spline,sign_recovery,0.5677966101694916,KAN cubic spline
+100,0.25,2048,1,spline,L100-p25-r1-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.25,2048,1,mlp,L100-p25-r1-n2048-mlp,test_r2,0.10328679912465377,MLP
+100,0.25,2048,1,mlp,L100-p25-r1-n2048-mlp,coefficient_mae,0.02591017131945153,MLP
+100,0.25,2048,1,mlp,L100-p25-r1-n2048-mlp,sign_recovery,0.6165254237288136,MLP
+100,0.25,2048,1,mlp,L100-p25-r1-n2048-mlp,false_positive_rate,0.0,MLP
+100,0.25,2048,1,xgb,L100-p25-r1-n2048-xgb,test_r2,0.31030853123727675,XGBoost
+100,0.25,2048,1,xgb,L100-p25-r1-n2048-xgb,coefficient_mae,0.02323216568741007,XGBoost
+100,0.25,2048,1,xgb,L100-p25-r1-n2048-xgb,sign_recovery,0.6567796610169492,XGBoost
+100,0.25,2048,1,xgb,L100-p25-r1-n2048-xgb,false_positive_rate,0.0037397157816005983,XGBoost
+100,0.25,2048,1,linear,L100-p25-r1-n2048-linear,test_r2,0.09703822760874647,Linear regression
+100,0.25,2048,1,linear,L100-p25-r1-n2048-linear,coefficient_mae,0.026144429177992434,Linear regression
+100,0.25,2048,1,linear,L100-p25-r1-n2048-linear,sign_recovery,0.5911016949152542,Linear regression
+100,0.25,2048,1,linear,L100-p25-r1-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.25,2048,1,ens,L100-p25-r1-n2048-ens,test_r2,0.07801014340037771,EN-S
+100,0.25,2048,1,ens,L100-p25-r1-n2048-ens,coefficient_mae,0.024830693222861352,EN-S
+100,0.25,2048,1,ens,L100-p25-r1-n2048-ens,sign_recovery,0.652542372881356,EN-S
+100,0.25,2048,1,ens,L100-p25-r1-n2048-ens,false_positive_rate,0.002243829468960359,EN-S
+100,0.25,2048,1,epik,L100-p25-r1-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,1,epik,L100-p25-r1-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,1,epik,L100-p25-r1-n2048-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,1,epik,L100-p25-r1-n2048-epik,epik_term_recall,0.00423728813559322,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,1,exp,L100-p25-r1-n8192-exp,test_r2,0.22088900823292867,KAN exponential saturation
+100,0.25,8192,1,exp,L100-p25-r1-n8192-exp,coefficient_mae,0.023192258733820265,KAN exponential saturation
+100,0.25,8192,1,exp,L100-p25-r1-n8192-exp,sign_recovery,0.6334745762711864,KAN exponential saturation
+100,0.25,8192,1,exp,L100-p25-r1-n8192-exp,false_positive_rate,0.004487658937920718,KAN exponential saturation
+100,0.25,8192,1,quadratic,L100-p25-r1-n8192-quadratic,test_r2,0.6101005011872594,KAN quadratic
+100,0.25,8192,1,quadratic,L100-p25-r1-n8192-quadratic,coefficient_mae,0.017520498615479056,KAN quadratic
+100,0.25,8192,1,quadratic,L100-p25-r1-n8192-quadratic,sign_recovery,0.6461864406779662,KAN quadratic
+100,0.25,8192,1,quadratic,L100-p25-r1-n8192-quadratic,false_positive_rate,0.012715033657442034,KAN quadratic
+100,0.25,8192,1,sin,L100-p25-r1-n8192-sin,test_r2,0.12754708304926343,KAN sine
+100,0.25,8192,1,sin,L100-p25-r1-n8192-sin,coefficient_mae,0.024675571984756367,KAN sine
+100,0.25,8192,1,sin,L100-p25-r1-n8192-sin,sign_recovery,0.5826271186440678,KAN sine
+100,0.25,8192,1,sin,L100-p25-r1-n8192-sin,false_positive_rate,0.0,KAN sine
+100,0.25,8192,1,hill,L100-p25-r1-n8192-hill,test_r2,0.12670660191433258,KAN Hill
+100,0.25,8192,1,hill,L100-p25-r1-n8192-hill,coefficient_mae,0.02469754511901022,KAN Hill
+100,0.25,8192,1,hill,L100-p25-r1-n8192-hill,sign_recovery,0.6165254237288136,KAN Hill
+100,0.25,8192,1,hill,L100-p25-r1-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,8192,1,spline,L100-p25-r1-n8192-spline,test_r2,0.4195296375279357,KAN cubic spline
+100,0.25,8192,1,spline,L100-p25-r1-n8192-spline,coefficient_mae,0.02053038452888784,KAN cubic spline
+100,0.25,8192,1,spline,L100-p25-r1-n8192-spline,sign_recovery,0.652542372881356,KAN cubic spline
+100,0.25,8192,1,spline,L100-p25-r1-n8192-spline,false_positive_rate,0.0074794315632011965,KAN cubic spline
+100,0.25,8192,1,mlp,L100-p25-r1-n8192-mlp,test_r2,0.22302698468109816,MLP
+100,0.25,8192,1,mlp,L100-p25-r1-n8192-mlp,coefficient_mae,0.023477109436669998,MLP
+100,0.25,8192,1,mlp,L100-p25-r1-n8192-mlp,sign_recovery,0.625,MLP
+100,0.25,8192,1,mlp,L100-p25-r1-n8192-mlp,false_positive_rate,0.005983545250560957,MLP
+100,0.25,8192,1,xgb,L100-p25-r1-n8192-xgb,test_r2,0.3284457701285579,XGBoost
+100,0.25,8192,1,xgb,L100-p25-r1-n8192-xgb,coefficient_mae,0.023304774446541658,XGBoost
+100,0.25,8192,1,xgb,L100-p25-r1-n8192-xgb,sign_recovery,0.7033898305084746,XGBoost
+100,0.25,8192,1,xgb,L100-p25-r1-n8192-xgb,false_positive_rate,0.004487658937920718,XGBoost
+100,0.25,8192,1,linear,L100-p25-r1-n8192-linear,test_r2,0.13073699946790396,Linear regression
+100,0.25,8192,1,linear,L100-p25-r1-n8192-linear,coefficient_mae,0.024601802329623414,Linear regression
+100,0.25,8192,1,linear,L100-p25-r1-n8192-linear,sign_recovery,0.586864406779661,Linear regression
+100,0.25,8192,1,linear,L100-p25-r1-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.25,8192,1,ens,L100-p25-r1-n8192-ens,test_r2,0.45840156024847445,EN-S
+100,0.25,8192,1,ens,L100-p25-r1-n8192-ens,coefficient_mae,0.0200272734848091,EN-S
+100,0.25,8192,1,ens,L100-p25-r1-n8192-ens,sign_recovery,0.6610169491525424,EN-S
+100,0.25,8192,1,ens,L100-p25-r1-n8192-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,8192,1,epik,L100-p25-r1-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,1,epik,L100-p25-r1-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,1,epik,L100-p25-r1-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,1,epik,L100-p25-r1-n8192-epik,epik_term_recall,0.00423728813559322,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,2,exp,L100-p25-r2-n512-exp,test_r2,0.001165437274778247,KAN exponential saturation
+100,0.25,512,2,exp,L100-p25-r2-n512-exp,coefficient_mae,0.028638055204861575,KAN exponential saturation
+100,0.25,512,2,exp,L100-p25-r2-n512-exp,sign_recovery,0.4915254237288136,KAN exponential saturation
+100,0.25,512,2,exp,L100-p25-r2-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,512,2,quadratic,L100-p25-r2-n512-quadratic,test_r2,-0.07219608603081507,KAN quadratic
+100,0.25,512,2,quadratic,L100-p25-r2-n512-quadratic,coefficient_mae,0.02884419495081193,KAN quadratic
+100,0.25,512,2,quadratic,L100-p25-r2-n512-quadratic,sign_recovery,0.5190677966101694,KAN quadratic
+100,0.25,512,2,quadratic,L100-p25-r2-n512-quadratic,false_positive_rate,0.005235602094240838,KAN quadratic
+100,0.25,512,2,sin,L100-p25-r2-n512-sin,test_r2,0.03636346540811097,KAN sine
+100,0.25,512,2,sin,L100-p25-r2-n512-sin,coefficient_mae,0.027936087404174678,KAN sine
+100,0.25,512,2,sin,L100-p25-r2-n512-sin,sign_recovery,0.510593220338983,KAN sine
+100,0.25,512,2,sin,L100-p25-r2-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.25,512,2,hill,L100-p25-r2-n512-hill,test_r2,0.049932751418812815,KAN Hill
+100,0.25,512,2,hill,L100-p25-r2-n512-hill,coefficient_mae,0.027573382924926264,KAN Hill
+100,0.25,512,2,hill,L100-p25-r2-n512-hill,sign_recovery,0.5296610169491526,KAN Hill
+100,0.25,512,2,hill,L100-p25-r2-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,512,2,spline,L100-p25-r2-n512-spline,test_r2,0.03614788717634643,KAN cubic spline
+100,0.25,512,2,spline,L100-p25-r2-n512-spline,coefficient_mae,0.02794101724885521,KAN cubic spline
+100,0.25,512,2,spline,L100-p25-r2-n512-spline,sign_recovery,0.5254237288135594,KAN cubic spline
+100,0.25,512,2,spline,L100-p25-r2-n512-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.25,512,2,mlp,L100-p25-r2-n512-mlp,test_r2,-0.0034534236775332072,MLP
+100,0.25,512,2,mlp,L100-p25-r2-n512-mlp,coefficient_mae,0.028533464482830083,MLP
+100,0.25,512,2,mlp,L100-p25-r2-n512-mlp,sign_recovery,0.5084745762711864,MLP
+100,0.25,512,2,mlp,L100-p25-r2-n512-mlp,false_positive_rate,0.0,MLP
+100,0.25,512,2,xgb,L100-p25-r2-n512-xgb,test_r2,0.09863533063492957,XGBoost
+100,0.25,512,2,xgb,L100-p25-r2-n512-xgb,coefficient_mae,0.02704038831498942,XGBoost
+100,0.25,512,2,xgb,L100-p25-r2-n512-xgb,sign_recovery,0.5572033898305084,XGBoost
+100,0.25,512,2,xgb,L100-p25-r2-n512-xgb,false_positive_rate,0.004487658937920718,XGBoost
+100,0.25,512,2,linear,L100-p25-r2-n512-linear,test_r2,-0.09499184609808631,Linear regression
+100,0.25,512,2,linear,L100-p25-r2-n512-linear,coefficient_mae,0.030882829499818926,Linear regression
+100,0.25,512,2,linear,L100-p25-r2-n512-linear,sign_recovery,0.5233050847457628,Linear regression
+100,0.25,512,2,linear,L100-p25-r2-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.25,512,2,ens,L100-p25-r2-n512-ens,test_r2,-0.10922552503922489,EN-S
+100,0.25,512,2,ens,L100-p25-r2-n512-ens,coefficient_mae,0.02791734966729777,EN-S
+100,0.25,512,2,ens,L100-p25-r2-n512-ens,sign_recovery,0.5402542372881356,EN-S
+100,0.25,512,2,ens,L100-p25-r2-n512-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,512,2,epik,L100-p25-r2-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,2,epik,L100-p25-r2-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,2,epik,L100-p25-r2-n512-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,2,epik,L100-p25-r2-n512-epik,epik_term_recall,0.00211864406779661,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,2,exp,L100-p25-r2-n2048-exp,test_r2,0.08315448719098595,KAN exponential saturation
+100,0.25,2048,2,exp,L100-p25-r2-n2048-exp,coefficient_mae,0.026283948042312908,KAN exponential saturation
+100,0.25,2048,2,exp,L100-p25-r2-n2048-exp,sign_recovery,0.5466101694915254,KAN exponential saturation
+100,0.25,2048,2,exp,L100-p25-r2-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,2048,2,quadratic,L100-p25-r2-n2048-quadratic,test_r2,0.05200666371457108,KAN quadratic
+100,0.25,2048,2,quadratic,L100-p25-r2-n2048-quadratic,coefficient_mae,0.0253340710131527,KAN quadratic
+100,0.25,2048,2,quadratic,L100-p25-r2-n2048-quadratic,sign_recovery,0.5932203389830508,KAN quadratic
+100,0.25,2048,2,quadratic,L100-p25-r2-n2048-quadratic,false_positive_rate,0.004487658937920718,KAN quadratic
+100,0.25,2048,2,sin,L100-p25-r2-n2048-sin,test_r2,0.060750413664988345,KAN sine
+100,0.25,2048,2,sin,L100-p25-r2-n2048-sin,coefficient_mae,0.027094084641367516,KAN sine
+100,0.25,2048,2,sin,L100-p25-r2-n2048-sin,sign_recovery,0.5360169491525424,KAN sine
+100,0.25,2048,2,sin,L100-p25-r2-n2048-sin,false_positive_rate,0.0,KAN sine
+100,0.25,2048,2,hill,L100-p25-r2-n2048-hill,test_r2,0.09360775650255748,KAN Hill
+100,0.25,2048,2,hill,L100-p25-r2-n2048-hill,coefficient_mae,0.026089933931342464,KAN Hill
+100,0.25,2048,2,hill,L100-p25-r2-n2048-hill,sign_recovery,0.5466101694915254,KAN Hill
+100,0.25,2048,2,hill,L100-p25-r2-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,2048,2,spline,L100-p25-r2-n2048-spline,test_r2,0.07712830110513369,KAN cubic spline
+100,0.25,2048,2,spline,L100-p25-r2-n2048-spline,coefficient_mae,0.026470448701091793,KAN cubic spline
+100,0.25,2048,2,spline,L100-p25-r2-n2048-spline,sign_recovery,0.5529661016949152,KAN cubic spline
+100,0.25,2048,2,spline,L100-p25-r2-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.25,2048,2,mlp,L100-p25-r2-n2048-mlp,test_r2,0.06823213951577067,MLP
+100,0.25,2048,2,mlp,L100-p25-r2-n2048-mlp,coefficient_mae,0.02669552369147654,MLP
+100,0.25,2048,2,mlp,L100-p25-r2-n2048-mlp,sign_recovery,0.5550847457627118,MLP
+100,0.25,2048,2,mlp,L100-p25-r2-n2048-mlp,false_positive_rate,0.0007479431563201197,MLP
+100,0.25,2048,2,xgb,L100-p25-r2-n2048-xgb,test_r2,0.3067858736317697,XGBoost
+100,0.25,2048,2,xgb,L100-p25-r2-n2048-xgb,coefficient_mae,0.02304614427038227,XGBoost
+100,0.25,2048,2,xgb,L100-p25-r2-n2048-xgb,sign_recovery,0.5995762711864406,XGBoost
+100,0.25,2048,2,xgb,L100-p25-r2-n2048-xgb,false_positive_rate,0.005235602094240838,XGBoost
+100,0.25,2048,2,linear,L100-p25-r2-n2048-linear,test_r2,0.07211404984805203,Linear regression
+100,0.25,2048,2,linear,L100-p25-r2-n2048-linear,coefficient_mae,0.026484834770727002,Linear regression
+100,0.25,2048,2,linear,L100-p25-r2-n2048-linear,sign_recovery,0.5572033898305084,Linear regression
+100,0.25,2048,2,linear,L100-p25-r2-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.25,2048,2,ens,L100-p25-r2-n2048-ens,test_r2,0.09194714643759216,EN-S
+100,0.25,2048,2,ens,L100-p25-r2-n2048-ens,coefficient_mae,0.0250794156028652,EN-S
+100,0.25,2048,2,ens,L100-p25-r2-n2048-ens,sign_recovery,0.6038135593220338,EN-S
+100,0.25,2048,2,ens,L100-p25-r2-n2048-ens,false_positive_rate,0.0037397157816005983,EN-S
+100,0.25,2048,2,epik,L100-p25-r2-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,2,epik,L100-p25-r2-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,2,epik,L100-p25-r2-n2048-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,2,epik,L100-p25-r2-n2048-epik,epik_term_recall,0.00423728813559322,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,2,exp,L100-p25-r2-n8192-exp,test_r2,0.1274668875383319,KAN exponential saturation
+100,0.25,8192,2,exp,L100-p25-r2-n8192-exp,coefficient_mae,0.024384659569611673,KAN exponential saturation
+100,0.25,8192,2,exp,L100-p25-r2-n8192-exp,sign_recovery,0.576271186440678,KAN exponential saturation
+100,0.25,8192,2,exp,L100-p25-r2-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.25,8192,2,quadratic,L100-p25-r2-n8192-quadratic,test_r2,0.47001809887130375,KAN quadratic
+100,0.25,8192,2,quadratic,L100-p25-r2-n8192-quadratic,coefficient_mae,0.019245912668054282,KAN quadratic
+100,0.25,8192,2,quadratic,L100-p25-r2-n8192-quadratic,sign_recovery,0.6588983050847458,KAN quadratic
+100,0.25,8192,2,quadratic,L100-p25-r2-n8192-quadratic,false_positive_rate,0.006731488406881077,KAN quadratic
+100,0.25,8192,2,sin,L100-p25-r2-n8192-sin,test_r2,0.1048024757072119,KAN sine
+100,0.25,8192,2,sin,L100-p25-r2-n8192-sin,coefficient_mae,0.02524093644783444,KAN sine
+100,0.25,8192,2,sin,L100-p25-r2-n8192-sin,sign_recovery,0.5572033898305084,KAN sine
+100,0.25,8192,2,sin,L100-p25-r2-n8192-sin,false_positive_rate,0.0,KAN sine
+100,0.25,8192,2,hill,L100-p25-r2-n8192-hill,test_r2,0.08563804035283518,KAN Hill
+100,0.25,8192,2,hill,L100-p25-r2-n8192-hill,coefficient_mae,0.0260208609549578,KAN Hill
+100,0.25,8192,2,hill,L100-p25-r2-n8192-hill,sign_recovery,0.5508474576271186,KAN Hill
+100,0.25,8192,2,hill,L100-p25-r2-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.25,8192,2,spline,L100-p25-r2-n8192-spline,test_r2,0.4250510453363875,KAN cubic spline
+100,0.25,8192,2,spline,L100-p25-r2-n8192-spline,coefficient_mae,0.019691230071012065,KAN cubic spline
+100,0.25,8192,2,spline,L100-p25-r2-n8192-spline,sign_recovery,0.6313559322033898,KAN cubic spline
+100,0.25,8192,2,spline,L100-p25-r2-n8192-spline,false_positive_rate,0.005235602094240838,KAN cubic spline
+100,0.25,8192,2,mlp,L100-p25-r2-n8192-mlp,test_r2,0.340482297050557,MLP
+100,0.25,8192,2,mlp,L100-p25-r2-n8192-mlp,coefficient_mae,0.02348120671681206,MLP
+100,0.25,8192,2,mlp,L100-p25-r2-n8192-mlp,sign_recovery,0.586864406779661,MLP
+100,0.25,8192,2,mlp,L100-p25-r2-n8192-mlp,false_positive_rate,0.004487658937920718,MLP
+100,0.25,8192,2,xgb,L100-p25-r2-n8192-xgb,test_r2,0.3461066110077964,XGBoost
+100,0.25,8192,2,xgb,L100-p25-r2-n8192-xgb,coefficient_mae,0.023278097905817537,XGBoost
+100,0.25,8192,2,xgb,L100-p25-r2-n8192-xgb,sign_recovery,0.5508474576271186,XGBoost
+100,0.25,8192,2,xgb,L100-p25-r2-n8192-xgb,false_positive_rate,0.0007479431563201197,XGBoost
+100,0.25,8192,2,linear,L100-p25-r2-n8192-linear,test_r2,0.1228171301848554,Linear regression
+100,0.25,8192,2,linear,L100-p25-r2-n8192-linear,coefficient_mae,0.024528450545229636,Linear regression
+100,0.25,8192,2,linear,L100-p25-r2-n8192-linear,sign_recovery,0.5296610169491526,Linear regression
+100,0.25,8192,2,linear,L100-p25-r2-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.25,8192,2,ens,L100-p25-r2-n8192-ens,test_r2,0.4931884566208452,EN-S
+100,0.25,8192,2,ens,L100-p25-r2-n8192-ens,coefficient_mae,0.019822995616889244,EN-S
+100,0.25,8192,2,ens,L100-p25-r2-n8192-ens,sign_recovery,0.6377118644067796,EN-S
+100,0.25,8192,2,ens,L100-p25-r2-n8192-ens,false_positive_rate,0.0014958863126402393,EN-S
+100,0.25,8192,2,epik,L100-p25-r2-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,2,epik,L100-p25-r2-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,2,epik,L100-p25-r2-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,2,epik,L100-p25-r2-n8192-epik,epik_term_recall,0.00211864406779661,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,0,exp,L100-p50-r0-n512-exp,test_r2,0.03234820836393537,KAN exponential saturation
+100,0.5,512,0,exp,L100-p50-r0-n512-exp,coefficient_mae,0.02099620730367038,KAN exponential saturation
+100,0.5,512,0,exp,L100-p50-r0-n512-exp,sign_recovery,0.5379146919431279,KAN exponential saturation
+100,0.5,512,0,exp,L100-p50-r0-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,512,0,quadratic,L100-p50-r0-n512-quadratic,test_r2,-0.056604015938732655,KAN quadratic
+100,0.5,512,0,quadratic,L100-p50-r0-n512-quadratic,coefficient_mae,0.02119255016361718,KAN quadratic
+100,0.5,512,0,quadratic,L100-p50-r0-n512-quadratic,sign_recovery,0.5343601895734598,KAN quadratic
+100,0.5,512,0,quadratic,L100-p50-r0-n512-quadratic,false_positive_rate,0.007253886010362694,KAN quadratic
+100,0.5,512,0,sin,L100-p50-r0-n512-sin,test_r2,0.045576986932668095,KAN sine
+100,0.5,512,0,sin,L100-p50-r0-n512-sin,coefficient_mae,0.020836896926157245,KAN sine
+100,0.5,512,0,sin,L100-p50-r0-n512-sin,sign_recovery,0.5402843601895735,KAN sine
+100,0.5,512,0,sin,L100-p50-r0-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.5,512,0,hill,L100-p50-r0-n512-hill,test_r2,0.04592959441019928,KAN Hill
+100,0.5,512,0,hill,L100-p50-r0-n512-hill,coefficient_mae,0.02087341340622984,KAN Hill
+100,0.5,512,0,hill,L100-p50-r0-n512-hill,sign_recovery,0.5213270142180095,KAN Hill
+100,0.5,512,0,hill,L100-p50-r0-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,512,0,spline,L100-p50-r0-n512-spline,test_r2,0.061243286247281925,KAN cubic spline
+100,0.5,512,0,spline,L100-p50-r0-n512-spline,coefficient_mae,0.020664790700237252,KAN cubic spline
+100,0.5,512,0,spline,L100-p50-r0-n512-spline,sign_recovery,0.5284360189573459,KAN cubic spline
+100,0.5,512,0,spline,L100-p50-r0-n512-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,512,0,mlp,L100-p50-r0-n512-mlp,test_r2,0.020543001058063948,MLP
+100,0.5,512,0,mlp,L100-p50-r0-n512-mlp,coefficient_mae,0.021206613454361683,MLP
+100,0.5,512,0,mlp,L100-p50-r0-n512-mlp,sign_recovery,0.54739336492891,MLP
+100,0.5,512,0,mlp,L100-p50-r0-n512-mlp,false_positive_rate,0.0010362694300518134,MLP
+100,0.5,512,0,xgb,L100-p50-r0-n512-xgb,test_r2,0.10715018060895598,XGBoost
+100,0.5,512,0,xgb,L100-p50-r0-n512-xgb,coefficient_mae,0.020461564727918026,XGBoost
+100,0.5,512,0,xgb,L100-p50-r0-n512-xgb,sign_recovery,0.5177725118483413,XGBoost
+100,0.5,512,0,xgb,L100-p50-r0-n512-xgb,false_positive_rate,0.0,XGBoost
+100,0.5,512,0,linear,L100-p50-r0-n512-linear,test_r2,-0.06310489543257969,Linear regression
+100,0.5,512,0,linear,L100-p50-r0-n512-linear,coefficient_mae,0.022357628265817647,Linear regression
+100,0.5,512,0,linear,L100-p50-r0-n512-linear,sign_recovery,0.5390995260663507,Linear regression
+100,0.5,512,0,linear,L100-p50-r0-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.5,512,0,ens,L100-p50-r0-n512-ens,test_r2,-0.10800420456563087,EN-S
+100,0.5,512,0,ens,L100-p50-r0-n512-ens,coefficient_mae,0.020781890680354374,EN-S
+100,0.5,512,0,ens,L100-p50-r0-n512-ens,sign_recovery,0.5402843601895735,EN-S
+100,0.5,512,0,ens,L100-p50-r0-n512-ens,false_positive_rate,0.002072538860103627,EN-S
+100,0.5,512,0,epik,L100-p50-r0-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,0,epik,L100-p50-r0-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,0,epik,L100-p50-r0-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,0,epik,L100-p50-r0-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,0,exp,L100-p50-r0-n2048-exp,test_r2,0.09181297275783395,KAN exponential saturation
+100,0.5,2048,0,exp,L100-p50-r0-n2048-exp,coefficient_mae,0.02004650630970359,KAN exponential saturation
+100,0.5,2048,0,exp,L100-p50-r0-n2048-exp,sign_recovery,0.5533175355450237,KAN exponential saturation
+100,0.5,2048,0,exp,L100-p50-r0-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,2048,0,quadratic,L100-p50-r0-n2048-quadratic,test_r2,0.07945364718153425,KAN quadratic
+100,0.5,2048,0,quadratic,L100-p50-r0-n2048-quadratic,coefficient_mae,0.019387667512705358,KAN quadratic
+100,0.5,2048,0,quadratic,L100-p50-r0-n2048-quadratic,sign_recovery,0.5722748815165877,KAN quadratic
+100,0.5,2048,0,quadratic,L100-p50-r0-n2048-quadratic,false_positive_rate,0.002072538860103627,KAN quadratic
+100,0.5,2048,0,sin,L100-p50-r0-n2048-sin,test_r2,0.09631351542517863,KAN sine
+100,0.5,2048,0,sin,L100-p50-r0-n2048-sin,coefficient_mae,0.019893940123241024,KAN sine
+100,0.5,2048,0,sin,L100-p50-r0-n2048-sin,sign_recovery,0.54739336492891,KAN sine
+100,0.5,2048,0,sin,L100-p50-r0-n2048-sin,false_positive_rate,0.0,KAN sine
+100,0.5,2048,0,hill,L100-p50-r0-n2048-hill,test_r2,0.09285999607927353,KAN Hill
+100,0.5,2048,0,hill,L100-p50-r0-n2048-hill,coefficient_mae,0.019946237449085615,KAN Hill
+100,0.5,2048,0,hill,L100-p50-r0-n2048-hill,sign_recovery,0.5497630331753555,KAN Hill
+100,0.5,2048,0,hill,L100-p50-r0-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,2048,0,spline,L100-p50-r0-n2048-spline,test_r2,0.09318471744544488,KAN cubic spline
+100,0.5,2048,0,spline,L100-p50-r0-n2048-spline,coefficient_mae,0.019888330837115727,KAN cubic spline
+100,0.5,2048,0,spline,L100-p50-r0-n2048-spline,sign_recovery,0.5746445497630331,KAN cubic spline
+100,0.5,2048,0,spline,L100-p50-r0-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,2048,0,mlp,L100-p50-r0-n2048-mlp,test_r2,0.09981105375519228,MLP
+100,0.5,2048,0,mlp,L100-p50-r0-n2048-mlp,coefficient_mae,0.01984901113149174,MLP
+100,0.5,2048,0,mlp,L100-p50-r0-n2048-mlp,sign_recovery,0.5781990521327014,MLP
+100,0.5,2048,0,mlp,L100-p50-r0-n2048-mlp,false_positive_rate,0.0,MLP
+100,0.5,2048,0,xgb,L100-p50-r0-n2048-xgb,test_r2,0.3203001085276773,XGBoost
+100,0.5,2048,0,xgb,L100-p50-r0-n2048-xgb,coefficient_mae,0.018226291274740583,XGBoost
+100,0.5,2048,0,xgb,L100-p50-r0-n2048-xgb,sign_recovery,0.6018957345971564,XGBoost
+100,0.5,2048,0,xgb,L100-p50-r0-n2048-xgb,false_positive_rate,0.004145077720207254,XGBoost
+100,0.5,2048,0,linear,L100-p50-r0-n2048-linear,test_r2,0.09629248750505048,Linear regression
+100,0.5,2048,0,linear,L100-p50-r0-n2048-linear,coefficient_mae,0.019855034726137612,Linear regression
+100,0.5,2048,0,linear,L100-p50-r0-n2048-linear,sign_recovery,0.542654028436019,Linear regression
+100,0.5,2048,0,linear,L100-p50-r0-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.5,2048,0,ens,L100-p50-r0-n2048-ens,test_r2,0.05893599633951396,EN-S
+100,0.5,2048,0,ens,L100-p50-r0-n2048-ens,coefficient_mae,0.019243875735210886,EN-S
+100,0.5,2048,0,ens,L100-p50-r0-n2048-ens,sign_recovery,0.5734597156398105,EN-S
+100,0.5,2048,0,ens,L100-p50-r0-n2048-ens,false_positive_rate,0.0010362694300518134,EN-S
+100,0.5,2048,0,epik,L100-p50-r0-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,0,epik,L100-p50-r0-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,0,epik,L100-p50-r0-n2048-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,0,epik,L100-p50-r0-n2048-epik,epik_term_recall,0.002369668246445498,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,0,exp,L100-p50-r0-n8192-exp,test_r2,0.2005403013650353,KAN exponential saturation
+100,0.5,8192,0,exp,L100-p50-r0-n8192-exp,coefficient_mae,0.018466280102235035,KAN exponential saturation
+100,0.5,8192,0,exp,L100-p50-r0-n8192-exp,sign_recovery,0.5829383886255924,KAN exponential saturation
+100,0.5,8192,0,exp,L100-p50-r0-n8192-exp,false_positive_rate,0.0010362694300518134,KAN exponential saturation
+100,0.5,8192,0,quadratic,L100-p50-r0-n8192-quadratic,test_r2,0.31814544285693735,KAN quadratic
+100,0.5,8192,0,quadratic,L100-p50-r0-n8192-quadratic,coefficient_mae,0.015934176810547113,KAN quadratic
+100,0.5,8192,0,quadratic,L100-p50-r0-n8192-quadratic,sign_recovery,0.5924170616113744,KAN quadratic
+100,0.5,8192,0,quadratic,L100-p50-r0-n8192-quadratic,false_positive_rate,0.011398963730569948,KAN quadratic
+100,0.5,8192,0,sin,L100-p50-r0-n8192-sin,test_r2,0.10144966732691785,KAN sine
+100,0.5,8192,0,sin,L100-p50-r0-n8192-sin,coefficient_mae,0.019517884109939744,KAN sine
+100,0.5,8192,0,sin,L100-p50-r0-n8192-sin,sign_recovery,0.5308056872037915,KAN sine
+100,0.5,8192,0,sin,L100-p50-r0-n8192-sin,false_positive_rate,0.0,KAN sine
+100,0.5,8192,0,hill,L100-p50-r0-n8192-hill,test_r2,0.11238867905825678,KAN Hill
+100,0.5,8192,0,hill,L100-p50-r0-n8192-hill,coefficient_mae,0.01940596254645422,KAN Hill
+100,0.5,8192,0,hill,L100-p50-r0-n8192-hill,sign_recovery,0.5248815165876777,KAN Hill
+100,0.5,8192,0,hill,L100-p50-r0-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,8192,0,spline,L100-p50-r0-n8192-spline,test_r2,0.2514733917684061,KAN cubic spline
+100,0.5,8192,0,spline,L100-p50-r0-n8192-spline,coefficient_mae,0.01739045916572701,KAN cubic spline
+100,0.5,8192,0,spline,L100-p50-r0-n8192-spline,sign_recovery,0.590047393364929,KAN cubic spline
+100,0.5,8192,0,spline,L100-p50-r0-n8192-spline,false_positive_rate,0.0051813471502590676,KAN cubic spline
+100,0.5,8192,0,mlp,L100-p50-r0-n8192-mlp,test_r2,0.18728401983671772,MLP
+100,0.5,8192,0,mlp,L100-p50-r0-n8192-mlp,coefficient_mae,0.01845575838818735,MLP
+100,0.5,8192,0,mlp,L100-p50-r0-n8192-mlp,sign_recovery,0.5912322274881516,MLP
+100,0.5,8192,0,mlp,L100-p50-r0-n8192-mlp,false_positive_rate,0.0031088082901554403,MLP
+100,0.5,8192,0,xgb,L100-p50-r0-n8192-xgb,test_r2,0.5387369961516462,XGBoost
+100,0.5,8192,0,xgb,L100-p50-r0-n8192-xgb,coefficient_mae,0.014509182781007638,XGBoost
+100,0.5,8192,0,xgb,L100-p50-r0-n8192-xgb,sign_recovery,0.669431279620853,XGBoost
+100,0.5,8192,0,xgb,L100-p50-r0-n8192-xgb,false_positive_rate,0.0051813471502590676,XGBoost
+100,0.5,8192,0,linear,L100-p50-r0-n8192-linear,test_r2,0.12101277508645625,Linear regression
+100,0.5,8192,0,linear,L100-p50-r0-n8192-linear,coefficient_mae,0.019224065137364004,Linear regression
+100,0.5,8192,0,linear,L100-p50-r0-n8192-linear,sign_recovery,0.5402843601895735,Linear regression
+100,0.5,8192,0,linear,L100-p50-r0-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.5,8192,0,ens,L100-p50-r0-n8192-ens,test_r2,0.3976094552610714,EN-S
+100,0.5,8192,0,ens,L100-p50-r0-n8192-ens,coefficient_mae,0.016310315909910438,EN-S
+100,0.5,8192,0,ens,L100-p50-r0-n8192-ens,sign_recovery,0.6244075829383886,EN-S
+100,0.5,8192,0,ens,L100-p50-r0-n8192-ens,false_positive_rate,0.0,EN-S
+100,0.5,8192,0,epik,L100-p50-r0-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,0,epik,L100-p50-r0-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,0,epik,L100-p50-r0-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,0,epik,L100-p50-r0-n8192-epik,epik_term_recall,0.002369668246445498,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,1,exp,L100-p50-r1-n512-exp,test_r2,0.04961055142226212,KAN exponential saturation
+100,0.5,512,1,exp,L100-p50-r1-n512-exp,coefficient_mae,0.021048159662069216,KAN exponential saturation
+100,0.5,512,1,exp,L100-p50-r1-n512-exp,sign_recovery,0.54739336492891,KAN exponential saturation
+100,0.5,512,1,exp,L100-p50-r1-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,512,1,quadratic,L100-p50-r1-n512-quadratic,test_r2,-0.06930847204391588,KAN quadratic
+100,0.5,512,1,quadratic,L100-p50-r1-n512-quadratic,coefficient_mae,0.021521621765423438,KAN quadratic
+100,0.5,512,1,quadratic,L100-p50-r1-n512-quadratic,sign_recovery,0.5296208530805687,KAN quadratic
+100,0.5,512,1,quadratic,L100-p50-r1-n512-quadratic,false_positive_rate,0.0031088082901554403,KAN quadratic
+100,0.5,512,1,sin,L100-p50-r1-n512-sin,test_r2,0.03258935233466731,KAN sine
+100,0.5,512,1,sin,L100-p50-r1-n512-sin,coefficient_mae,0.02091208336658294,KAN sine
+100,0.5,512,1,sin,L100-p50-r1-n512-sin,sign_recovery,0.5201421800947867,KAN sine
+100,0.5,512,1,sin,L100-p50-r1-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.5,512,1,hill,L100-p50-r1-n512-hill,test_r2,0.022397701757119526,KAN Hill
+100,0.5,512,1,hill,L100-p50-r1-n512-hill,coefficient_mae,0.021234874719669047,KAN Hill
+100,0.5,512,1,hill,L100-p50-r1-n512-hill,sign_recovery,0.5011848341232228,KAN Hill
+100,0.5,512,1,hill,L100-p50-r1-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,512,1,spline,L100-p50-r1-n512-spline,test_r2,-0.01742949544540373,KAN cubic spline
+100,0.5,512,1,spline,L100-p50-r1-n512-spline,coefficient_mae,0.021434945761365214,KAN cubic spline
+100,0.5,512,1,spline,L100-p50-r1-n512-spline,sign_recovery,0.5130331753554502,KAN cubic spline
+100,0.5,512,1,spline,L100-p50-r1-n512-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,512,1,mlp,L100-p50-r1-n512-mlp,test_r2,0.006844727598119493,MLP
+100,0.5,512,1,mlp,L100-p50-r1-n512-mlp,coefficient_mae,0.02140586646055908,MLP
+100,0.5,512,1,mlp,L100-p50-r1-n512-mlp,sign_recovery,0.523696682464455,MLP
+100,0.5,512,1,mlp,L100-p50-r1-n512-mlp,false_positive_rate,0.0010362694300518134,MLP
+100,0.5,512,1,xgb,L100-p50-r1-n512-xgb,test_r2,0.07529617498248531,XGBoost
+100,0.5,512,1,xgb,L100-p50-r1-n512-xgb,coefficient_mae,0.02058077701414577,XGBoost
+100,0.5,512,1,xgb,L100-p50-r1-n512-xgb,sign_recovery,0.5319905213270142,XGBoost
+100,0.5,512,1,xgb,L100-p50-r1-n512-xgb,false_positive_rate,0.004145077720207254,XGBoost
+100,0.5,512,1,linear,L100-p50-r1-n512-linear,test_r2,-0.011709284105752671,Linear regression
+100,0.5,512,1,linear,L100-p50-r1-n512-linear,coefficient_mae,0.022080423914585708,Linear regression
+100,0.5,512,1,linear,L100-p50-r1-n512-linear,sign_recovery,0.5248815165876777,Linear regression
+100,0.5,512,1,linear,L100-p50-r1-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.5,512,1,ens,L100-p50-r1-n512-ens,test_r2,-0.12021227278729718,EN-S
+100,0.5,512,1,ens,L100-p50-r1-n512-ens,coefficient_mae,0.02119341885542694,EN-S
+100,0.5,512,1,ens,L100-p50-r1-n512-ens,sign_recovery,0.5402843601895735,EN-S
+100,0.5,512,1,ens,L100-p50-r1-n512-ens,false_positive_rate,0.0010362694300518134,EN-S
+100,0.5,512,1,epik,L100-p50-r1-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,1,epik,L100-p50-r1-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,1,epik,L100-p50-r1-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,1,epik,L100-p50-r1-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,1,exp,L100-p50-r1-n2048-exp,test_r2,0.11985775710320912,KAN exponential saturation
+100,0.5,2048,1,exp,L100-p50-r1-n2048-exp,coefficient_mae,0.02037620242813299,KAN exponential saturation
+100,0.5,2048,1,exp,L100-p50-r1-n2048-exp,sign_recovery,0.5509478672985783,KAN exponential saturation
+100,0.5,2048,1,exp,L100-p50-r1-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,2048,1,quadratic,L100-p50-r1-n2048-quadratic,test_r2,0.09528798256533688,KAN quadratic
+100,0.5,2048,1,quadratic,L100-p50-r1-n2048-quadratic,coefficient_mae,0.019597198035892167,KAN quadratic
+100,0.5,2048,1,quadratic,L100-p50-r1-n2048-quadratic,sign_recovery,0.5722748815165877,KAN quadratic
+100,0.5,2048,1,quadratic,L100-p50-r1-n2048-quadratic,false_positive_rate,0.0051813471502590676,KAN quadratic
+100,0.5,2048,1,sin,L100-p50-r1-n2048-sin,test_r2,0.11831981693694793,KAN sine
+100,0.5,2048,1,sin,L100-p50-r1-n2048-sin,coefficient_mae,0.020373866651770108,KAN sine
+100,0.5,2048,1,sin,L100-p50-r1-n2048-sin,sign_recovery,0.542654028436019,KAN sine
+100,0.5,2048,1,sin,L100-p50-r1-n2048-sin,false_positive_rate,0.0,KAN sine
+100,0.5,2048,1,hill,L100-p50-r1-n2048-hill,test_r2,0.10511696341739774,KAN Hill
+100,0.5,2048,1,hill,L100-p50-r1-n2048-hill,coefficient_mae,0.020129058951893222,KAN Hill
+100,0.5,2048,1,hill,L100-p50-r1-n2048-hill,sign_recovery,0.5509478672985783,KAN Hill
+100,0.5,2048,1,hill,L100-p50-r1-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,2048,1,spline,L100-p50-r1-n2048-spline,test_r2,0.11676067886262265,KAN cubic spline
+100,0.5,2048,1,spline,L100-p50-r1-n2048-spline,coefficient_mae,0.02007071790346987,KAN cubic spline
+100,0.5,2048,1,spline,L100-p50-r1-n2048-spline,sign_recovery,0.5592417061611374,KAN cubic spline
+100,0.5,2048,1,spline,L100-p50-r1-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,2048,1,mlp,L100-p50-r1-n2048-mlp,test_r2,0.08913783165518019,MLP
+100,0.5,2048,1,mlp,L100-p50-r1-n2048-mlp,coefficient_mae,0.02029095784067909,MLP
+100,0.5,2048,1,mlp,L100-p50-r1-n2048-mlp,sign_recovery,0.5556872037914692,MLP
+100,0.5,2048,1,mlp,L100-p50-r1-n2048-mlp,false_positive_rate,0.0,MLP
+100,0.5,2048,1,xgb,L100-p50-r1-n2048-xgb,test_r2,0.4287015439145664,XGBoost
+100,0.5,2048,1,xgb,L100-p50-r1-n2048-xgb,coefficient_mae,0.016996511401885215,XGBoost
+100,0.5,2048,1,xgb,L100-p50-r1-n2048-xgb,sign_recovery,0.6184834123222749,XGBoost
+100,0.5,2048,1,xgb,L100-p50-r1-n2048-xgb,false_positive_rate,0.00932642487046632,XGBoost
+100,0.5,2048,1,linear,L100-p50-r1-n2048-linear,test_r2,0.11500226280670589,Linear regression
+100,0.5,2048,1,linear,L100-p50-r1-n2048-linear,coefficient_mae,0.020472103704853143,Linear regression
+100,0.5,2048,1,linear,L100-p50-r1-n2048-linear,sign_recovery,0.5308056872037915,Linear regression
+100,0.5,2048,1,linear,L100-p50-r1-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.5,2048,1,ens,L100-p50-r1-n2048-ens,test_r2,0.05591412834053877,EN-S
+100,0.5,2048,1,ens,L100-p50-r1-n2048-ens,coefficient_mae,0.019479610975771396,EN-S
+100,0.5,2048,1,ens,L100-p50-r1-n2048-ens,sign_recovery,0.5995260663507109,EN-S
+100,0.5,2048,1,ens,L100-p50-r1-n2048-ens,false_positive_rate,0.002072538860103627,EN-S
+100,0.5,2048,1,epik,L100-p50-r1-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,1,epik,L100-p50-r1-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,1,epik,L100-p50-r1-n2048-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,1,epik,L100-p50-r1-n2048-epik,epik_term_recall,0.002369668246445498,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,1,exp,L100-p50-r1-n8192-exp,test_r2,0.1750883899847906,KAN exponential saturation
+100,0.5,8192,1,exp,L100-p50-r1-n8192-exp,coefficient_mae,0.019071603290481392,KAN exponential saturation
+100,0.5,8192,1,exp,L100-p50-r1-n8192-exp,sign_recovery,0.5853080568720379,KAN exponential saturation
+100,0.5,8192,1,exp,L100-p50-r1-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,8192,1,quadratic,L100-p50-r1-n8192-quadratic,test_r2,0.28527579855696505,KAN quadratic
+100,0.5,8192,1,quadratic,L100-p50-r1-n8192-quadratic,coefficient_mae,0.01639110385357202,KAN quadratic
+100,0.5,8192,1,quadratic,L100-p50-r1-n8192-quadratic,sign_recovery,0.5947867298578199,KAN quadratic
+100,0.5,8192,1,quadratic,L100-p50-r1-n8192-quadratic,false_positive_rate,0.015544041450777202,KAN quadratic
+100,0.5,8192,1,sin,L100-p50-r1-n8192-sin,test_r2,0.18273014828534018,KAN sine
+100,0.5,8192,1,sin,L100-p50-r1-n8192-sin,coefficient_mae,0.0185658894143252,KAN sine
+100,0.5,8192,1,sin,L100-p50-r1-n8192-sin,sign_recovery,0.5853080568720379,KAN sine
+100,0.5,8192,1,sin,L100-p50-r1-n8192-sin,false_positive_rate,0.0010362694300518134,KAN sine
+100,0.5,8192,1,hill,L100-p50-r1-n8192-hill,test_r2,0.14224456650891093,KAN Hill
+100,0.5,8192,1,hill,L100-p50-r1-n8192-hill,coefficient_mae,0.01926071525602683,KAN Hill
+100,0.5,8192,1,hill,L100-p50-r1-n8192-hill,sign_recovery,0.5284360189573459,KAN Hill
+100,0.5,8192,1,hill,L100-p50-r1-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,8192,1,spline,L100-p50-r1-n8192-spline,test_r2,0.20118100865116206,KAN cubic spline
+100,0.5,8192,1,spline,L100-p50-r1-n8192-spline,coefficient_mae,0.018223816283704116,KAN cubic spline
+100,0.5,8192,1,spline,L100-p50-r1-n8192-spline,sign_recovery,0.5829383886255924,KAN cubic spline
+100,0.5,8192,1,spline,L100-p50-r1-n8192-spline,false_positive_rate,0.0051813471502590676,KAN cubic spline
+100,0.5,8192,1,mlp,L100-p50-r1-n8192-mlp,test_r2,0.17959343655937265,MLP
+100,0.5,8192,1,mlp,L100-p50-r1-n8192-mlp,coefficient_mae,0.0188233124045981,MLP
+100,0.5,8192,1,mlp,L100-p50-r1-n8192-mlp,sign_recovery,0.5936018957345972,MLP
+100,0.5,8192,1,mlp,L100-p50-r1-n8192-mlp,false_positive_rate,0.0010362694300518134,MLP
+100,0.5,8192,1,xgb,L100-p50-r1-n8192-xgb,test_r2,0.6711670393582605,XGBoost
+100,0.5,8192,1,xgb,L100-p50-r1-n8192-xgb,coefficient_mae,0.013611650625451669,XGBoost
+100,0.5,8192,1,xgb,L100-p50-r1-n8192-xgb,sign_recovery,0.659952606635071,XGBoost
+100,0.5,8192,1,xgb,L100-p50-r1-n8192-xgb,false_positive_rate,0.0051813471502590676,XGBoost
+100,0.5,8192,1,linear,L100-p50-r1-n8192-linear,test_r2,0.14440131069455564,Linear regression
+100,0.5,8192,1,linear,L100-p50-r1-n8192-linear,coefficient_mae,0.019305812877129205,Linear regression
+100,0.5,8192,1,linear,L100-p50-r1-n8192-linear,sign_recovery,0.533175355450237,Linear regression
+100,0.5,8192,1,linear,L100-p50-r1-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.5,8192,1,ens,L100-p50-r1-n8192-ens,test_r2,0.37351498524754634,EN-S
+100,0.5,8192,1,ens,L100-p50-r1-n8192-ens,coefficient_mae,0.01629911981171788,EN-S
+100,0.5,8192,1,ens,L100-p50-r1-n8192-ens,sign_recovery,0.6042654028436019,EN-S
+100,0.5,8192,1,ens,L100-p50-r1-n8192-ens,false_positive_rate,0.0031088082901554403,EN-S
+100,0.5,8192,1,epik,L100-p50-r1-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,1,epik,L100-p50-r1-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,1,epik,L100-p50-r1-n8192-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,1,epik,L100-p50-r1-n8192-epik,epik_term_recall,0.001184834123222749,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,2,exp,L100-p50-r2-n512-exp,test_r2,-0.019660360151529055,KAN exponential saturation
+100,0.5,512,2,exp,L100-p50-r2-n512-exp,coefficient_mae,0.02197382232764713,KAN exponential saturation
+100,0.5,512,2,exp,L100-p50-r2-n512-exp,sign_recovery,0.5130331753554502,KAN exponential saturation
+100,0.5,512,2,exp,L100-p50-r2-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,512,2,quadratic,L100-p50-r2-n512-quadratic,test_r2,-0.12597612248905588,KAN quadratic
+100,0.5,512,2,quadratic,L100-p50-r2-n512-quadratic,coefficient_mae,0.02227665941856027,KAN quadratic
+100,0.5,512,2,quadratic,L100-p50-r2-n512-quadratic,sign_recovery,0.5248815165876777,KAN quadratic
+100,0.5,512,2,quadratic,L100-p50-r2-n512-quadratic,false_positive_rate,0.004145077720207254,KAN quadratic
+100,0.5,512,2,sin,L100-p50-r2-n512-sin,test_r2,-0.00618358084780013,KAN sine
+100,0.5,512,2,sin,L100-p50-r2-n512-sin,coefficient_mae,0.02168586330964452,KAN sine
+100,0.5,512,2,sin,L100-p50-r2-n512-sin,sign_recovery,0.5272511848341233,KAN sine
+100,0.5,512,2,sin,L100-p50-r2-n512-sin,false_positive_rate,0.0,KAN sine
+100,0.5,512,2,hill,L100-p50-r2-n512-hill,test_r2,0.03437285358789144,KAN Hill
+100,0.5,512,2,hill,L100-p50-r2-n512-hill,coefficient_mae,0.021258063940942425,KAN Hill
+100,0.5,512,2,hill,L100-p50-r2-n512-hill,sign_recovery,0.5248815165876777,KAN Hill
+100,0.5,512,2,hill,L100-p50-r2-n512-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,512,2,spline,L100-p50-r2-n512-spline,test_r2,0.013261677913423364,KAN cubic spline
+100,0.5,512,2,spline,L100-p50-r2-n512-spline,coefficient_mae,0.021470077127772193,KAN cubic spline
+100,0.5,512,2,spline,L100-p50-r2-n512-spline,sign_recovery,0.5154028436018957,KAN cubic spline
+100,0.5,512,2,spline,L100-p50-r2-n512-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,512,2,mlp,L100-p50-r2-n512-mlp,test_r2,0.0049124279915637725,MLP
+100,0.5,512,2,mlp,L100-p50-r2-n512-mlp,coefficient_mae,0.021211217727367143,MLP
+100,0.5,512,2,mlp,L100-p50-r2-n512-mlp,sign_recovery,0.5082938388625592,MLP
+100,0.5,512,2,mlp,L100-p50-r2-n512-mlp,false_positive_rate,0.0010362694300518134,MLP
+100,0.5,512,2,xgb,L100-p50-r2-n512-xgb,test_r2,0.05330517893563447,XGBoost
+100,0.5,512,2,xgb,L100-p50-r2-n512-xgb,coefficient_mae,0.021120935054057578,XGBoost
+100,0.5,512,2,xgb,L100-p50-r2-n512-xgb,sign_recovery,0.5071090047393365,XGBoost
+100,0.5,512,2,xgb,L100-p50-r2-n512-xgb,false_positive_rate,0.0010362694300518134,XGBoost
+100,0.5,512,2,linear,L100-p50-r2-n512-linear,test_r2,-0.07884924897533274,Linear regression
+100,0.5,512,2,linear,L100-p50-r2-n512-linear,coefficient_mae,0.022733168611209748,Linear regression
+100,0.5,512,2,linear,L100-p50-r2-n512-linear,sign_recovery,0.5521327014218009,Linear regression
+100,0.5,512,2,linear,L100-p50-r2-n512-linear,false_positive_rate,0.0,Linear regression
+100,0.5,512,2,ens,L100-p50-r2-n512-ens,test_r2,-0.14650836856854266,EN-S
+100,0.5,512,2,ens,L100-p50-r2-n512-ens,coefficient_mae,0.021080445528848163,EN-S
+100,0.5,512,2,ens,L100-p50-r2-n512-ens,sign_recovery,0.5627962085308057,EN-S
+100,0.5,512,2,ens,L100-p50-r2-n512-ens,false_positive_rate,0.002072538860103627,EN-S
+100,0.5,512,2,epik,L100-p50-r2-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,2,epik,L100-p50-r2-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,2,epik,L100-p50-r2-n512-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,2,epik,L100-p50-r2-n512-epik,epik_term_recall,0.001184834123222749,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,2,exp,L100-p50-r2-n2048-exp,test_r2,0.07550906493906351,KAN exponential saturation
+100,0.5,2048,2,exp,L100-p50-r2-n2048-exp,coefficient_mae,0.020228988817306295,KAN exponential saturation
+100,0.5,2048,2,exp,L100-p50-r2-n2048-exp,sign_recovery,0.5414691943127962,KAN exponential saturation
+100,0.5,2048,2,exp,L100-p50-r2-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+100,0.5,2048,2,quadratic,L100-p50-r2-n2048-quadratic,test_r2,0.04447773444461833,KAN quadratic
+100,0.5,2048,2,quadratic,L100-p50-r2-n2048-quadratic,coefficient_mae,0.020359435811390898,KAN quadratic
+100,0.5,2048,2,quadratic,L100-p50-r2-n2048-quadratic,sign_recovery,0.5319905213270142,KAN quadratic
+100,0.5,2048,2,quadratic,L100-p50-r2-n2048-quadratic,false_positive_rate,0.00932642487046632,KAN quadratic
+100,0.5,2048,2,sin,L100-p50-r2-n2048-sin,test_r2,0.08452284250247921,KAN sine
+100,0.5,2048,2,sin,L100-p50-r2-n2048-sin,coefficient_mae,0.020034886085704823,KAN sine
+100,0.5,2048,2,sin,L100-p50-r2-n2048-sin,sign_recovery,0.5438388625592417,KAN sine
+100,0.5,2048,2,sin,L100-p50-r2-n2048-sin,false_positive_rate,0.0,KAN sine
+100,0.5,2048,2,hill,L100-p50-r2-n2048-hill,test_r2,0.09001746525834087,KAN Hill
+100,0.5,2048,2,hill,L100-p50-r2-n2048-hill,coefficient_mae,0.02020360539568637,KAN Hill
+100,0.5,2048,2,hill,L100-p50-r2-n2048-hill,sign_recovery,0.5379146919431279,KAN Hill
+100,0.5,2048,2,hill,L100-p50-r2-n2048-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,2048,2,spline,L100-p50-r2-n2048-spline,test_r2,0.08684272648184466,KAN cubic spline
+100,0.5,2048,2,spline,L100-p50-r2-n2048-spline,coefficient_mae,0.020149853720549317,KAN cubic spline
+100,0.5,2048,2,spline,L100-p50-r2-n2048-spline,sign_recovery,0.5402843601895735,KAN cubic spline
+100,0.5,2048,2,spline,L100-p50-r2-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,2048,2,mlp,L100-p50-r2-n2048-mlp,test_r2,0.06216155144140123,MLP
+100,0.5,2048,2,mlp,L100-p50-r2-n2048-mlp,coefficient_mae,0.020241201566381577,MLP
+100,0.5,2048,2,mlp,L100-p50-r2-n2048-mlp,sign_recovery,0.556872037914692,MLP
+100,0.5,2048,2,mlp,L100-p50-r2-n2048-mlp,false_positive_rate,0.0,MLP
+100,0.5,2048,2,xgb,L100-p50-r2-n2048-xgb,test_r2,0.16900709036743233,XGBoost
+100,0.5,2048,2,xgb,L100-p50-r2-n2048-xgb,coefficient_mae,0.018908780124716227,XGBoost
+100,0.5,2048,2,xgb,L100-p50-r2-n2048-xgb,sign_recovery,0.5959715639810427,XGBoost
+100,0.5,2048,2,xgb,L100-p50-r2-n2048-xgb,false_positive_rate,0.0031088082901554403,XGBoost
+100,0.5,2048,2,linear,L100-p50-r2-n2048-linear,test_r2,0.08623408472786764,Linear regression
+100,0.5,2048,2,linear,L100-p50-r2-n2048-linear,coefficient_mae,0.0201291494556377,Linear regression
+100,0.5,2048,2,linear,L100-p50-r2-n2048-linear,sign_recovery,0.5390995260663507,Linear regression
+100,0.5,2048,2,linear,L100-p50-r2-n2048-linear,false_positive_rate,0.0,Linear regression
+100,0.5,2048,2,ens,L100-p50-r2-n2048-ens,test_r2,0.04470311889407497,EN-S
+100,0.5,2048,2,ens,L100-p50-r2-n2048-ens,coefficient_mae,0.019233129195830773,EN-S
+100,0.5,2048,2,ens,L100-p50-r2-n2048-ens,sign_recovery,0.5876777251184834,EN-S
+100,0.5,2048,2,ens,L100-p50-r2-n2048-ens,false_positive_rate,0.0,EN-S
+100,0.5,2048,2,epik,L100-p50-r2-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,2,epik,L100-p50-r2-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,2,epik,L100-p50-r2-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,2,epik,L100-p50-r2-n2048-epik,epik_term_recall,0.001184834123222749,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,2,exp,L100-p50-r2-n8192-exp,test_r2,0.15666456556992825,KAN exponential saturation
+100,0.5,8192,2,exp,L100-p50-r2-n8192-exp,coefficient_mae,0.01892641367705337,KAN exponential saturation
+100,0.5,8192,2,exp,L100-p50-r2-n8192-exp,sign_recovery,0.5699052132701422,KAN exponential saturation
+100,0.5,8192,2,exp,L100-p50-r2-n8192-exp,false_positive_rate,0.002072538860103627,KAN exponential saturation
+100,0.5,8192,2,quadratic,L100-p50-r2-n8192-quadratic,test_r2,0.3923265258716434,KAN quadratic
+100,0.5,8192,2,quadratic,L100-p50-r2-n8192-quadratic,coefficient_mae,0.015743285303738235,KAN quadratic
+100,0.5,8192,2,quadratic,L100-p50-r2-n8192-quadratic,sign_recovery,0.5959715639810427,KAN quadratic
+100,0.5,8192,2,quadratic,L100-p50-r2-n8192-quadratic,false_positive_rate,0.012435233160621761,KAN quadratic
+100,0.5,8192,2,sin,L100-p50-r2-n8192-sin,test_r2,0.19028078634826062,KAN sine
+100,0.5,8192,2,sin,L100-p50-r2-n8192-sin,coefficient_mae,0.01796386168041021,KAN sine
+100,0.5,8192,2,sin,L100-p50-r2-n8192-sin,sign_recovery,0.5959715639810427,KAN sine
+100,0.5,8192,2,sin,L100-p50-r2-n8192-sin,false_positive_rate,0.002072538860103627,KAN sine
+100,0.5,8192,2,hill,L100-p50-r2-n8192-hill,test_r2,0.11396780856902189,KAN Hill
+100,0.5,8192,2,hill,L100-p50-r2-n8192-hill,coefficient_mae,0.019448638328845944,KAN Hill
+100,0.5,8192,2,hill,L100-p50-r2-n8192-hill,sign_recovery,0.542654028436019,KAN Hill
+100,0.5,8192,2,hill,L100-p50-r2-n8192-hill,false_positive_rate,0.0,KAN Hill
+100,0.5,8192,2,spline,L100-p50-r2-n8192-spline,test_r2,0.12063862754844057,KAN cubic spline
+100,0.5,8192,2,spline,L100-p50-r2-n8192-spline,coefficient_mae,0.01924828873106077,KAN cubic spline
+100,0.5,8192,2,spline,L100-p50-r2-n8192-spline,sign_recovery,0.542654028436019,KAN cubic spline
+100,0.5,8192,2,spline,L100-p50-r2-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+100,0.5,8192,2,mlp,L100-p50-r2-n8192-mlp,test_r2,0.21354568190569356,MLP
+100,0.5,8192,2,mlp,L100-p50-r2-n8192-mlp,coefficient_mae,0.017475624367292084,MLP
+100,0.5,8192,2,mlp,L100-p50-r2-n8192-mlp,sign_recovery,0.5924170616113744,MLP
+100,0.5,8192,2,mlp,L100-p50-r2-n8192-mlp,false_positive_rate,0.0051813471502590676,MLP
+100,0.5,8192,2,xgb,L100-p50-r2-n8192-xgb,test_r2,0.26606823381372946,XGBoost
+100,0.5,8192,2,xgb,L100-p50-r2-n8192-xgb,coefficient_mae,0.01873314688655319,XGBoost
+100,0.5,8192,2,xgb,L100-p50-r2-n8192-xgb,sign_recovery,0.6184834123222749,XGBoost
+100,0.5,8192,2,xgb,L100-p50-r2-n8192-xgb,false_positive_rate,0.0010362694300518134,XGBoost
+100,0.5,8192,2,linear,L100-p50-r2-n8192-linear,test_r2,0.11857665447867116,Linear regression
+100,0.5,8192,2,linear,L100-p50-r2-n8192-linear,coefficient_mae,0.019321370162075698,Linear regression
+100,0.5,8192,2,linear,L100-p50-r2-n8192-linear,sign_recovery,0.5627962085308057,Linear regression
+100,0.5,8192,2,linear,L100-p50-r2-n8192-linear,false_positive_rate,0.0,Linear regression
+100,0.5,8192,2,ens,L100-p50-r2-n8192-ens,test_r2,0.39149489591230335,EN-S
+100,0.5,8192,2,ens,L100-p50-r2-n8192-ens,coefficient_mae,0.01598180301163104,EN-S
+100,0.5,8192,2,ens,L100-p50-r2-n8192-ens,sign_recovery,0.5947867298578199,EN-S
+100,0.5,8192,2,ens,L100-p50-r2-n8192-ens,false_positive_rate,0.0010362694300518134,EN-S
+100,0.5,8192,2,epik,L100-p50-r2-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,2,epik,L100-p50-r2-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,2,epik,L100-p50-r2-n8192-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,2,epik,L100-p50-r2-n8192-epik,epik_term_recall,0.001184834123222749,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,0,exp,L300-p25-r0-n512-exp,test_r2,-0.02044383693442331,KAN exponential saturation
+300,0.25,512,0,exp,L300-p25-r0-n512-exp,coefficient_mae,0.01676943466662279,KAN exponential saturation
+300,0.25,512,0,exp,L300-p25-r0-n512-exp,sign_recovery,0.5222614840989399,KAN exponential saturation
+300,0.25,512,0,exp,L300-p25-r0-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,512,0,quadratic,L300-p25-r0-n512-quadratic,test_r2,-0.11917061625573577,KAN quadratic
+300,0.25,512,0,quadratic,L300-p25-r0-n512-quadratic,coefficient_mae,0.01682624520152346,KAN quadratic
+300,0.25,512,0,quadratic,L300-p25-r0-n512-quadratic,sign_recovery,0.5010600706713781,KAN quadratic
+300,0.25,512,0,quadratic,L300-p25-r0-n512-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,512,0,sin,L300-p25-r0-n512-sin,test_r2,-0.0007600298840417796,KAN sine
+300,0.25,512,0,sin,L300-p25-r0-n512-sin,coefficient_mae,0.016601999590540126,KAN sine
+300,0.25,512,0,sin,L300-p25-r0-n512-sin,sign_recovery,0.5031802120141343,KAN sine
+300,0.25,512,0,sin,L300-p25-r0-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.25,512,0,hill,L300-p25-r0-n512-hill,test_r2,0.02092915995451139,KAN Hill
+300,0.25,512,0,hill,L300-p25-r0-n512-hill,coefficient_mae,0.016308419411660665,KAN Hill
+300,0.25,512,0,hill,L300-p25-r0-n512-hill,sign_recovery,0.5102473498233215,KAN Hill
+300,0.25,512,0,hill,L300-p25-r0-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,512,0,spline,L300-p25-r0-n512-spline,test_r2,0.00768167443986445,KAN cubic spline
+300,0.25,512,0,spline,L300-p25-r0-n512-spline,coefficient_mae,0.016332362612222713,KAN cubic spline
+300,0.25,512,0,spline,L300-p25-r0-n512-spline,sign_recovery,0.5349823321554771,KAN cubic spline
+300,0.25,512,0,spline,L300-p25-r0-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,512,0,mlp,L300-p25-r0-n512-mlp,test_r2,-0.038183028973783006,MLP
+300,0.25,512,0,mlp,L300-p25-r0-n512-mlp,coefficient_mae,0.016854048128809824,MLP
+300,0.25,512,0,mlp,L300-p25-r0-n512-mlp,sign_recovery,0.49045936395759715,MLP
+300,0.25,512,0,mlp,L300-p25-r0-n512-mlp,false_positive_rate,0.0,MLP
+300,0.25,512,0,xgb,L300-p25-r0-n512-xgb,test_r2,-0.006146290487617945,XGBoost
+300,0.25,512,0,xgb,L300-p25-r0-n512-xgb,coefficient_mae,0.016534394363797524,XGBoost
+300,0.25,512,0,xgb,L300-p25-r0-n512-xgb,sign_recovery,0.48975265017667846,XGBoost
+300,0.25,512,0,xgb,L300-p25-r0-n512-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,512,0,linear,L300-p25-r0-n512-linear,test_r2,-1.167853720001025,Linear regression
+300,0.25,512,0,linear,L300-p25-r0-n512-linear,coefficient_mae,0.024804055016198624,Linear regression
+300,0.25,512,0,linear,L300-p25-r0-n512-linear,sign_recovery,0.5300353356890459,Linear regression
+300,0.25,512,0,linear,L300-p25-r0-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.25,512,0,epik,L300-p25-r0-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,0,epik,L300-p25-r0-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,0,epik,L300-p25-r0-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,0,epik,L300-p25-r0-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,0,exp,L300-p25-r0-n2048-exp,test_r2,0.04509771476123259,KAN exponential saturation
+300,0.25,2048,0,exp,L300-p25-r0-n2048-exp,coefficient_mae,0.015881575018633035,KAN exponential saturation
+300,0.25,2048,0,exp,L300-p25-r0-n2048-exp,sign_recovery,0.5795053003533569,KAN exponential saturation
+300,0.25,2048,0,exp,L300-p25-r0-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,2048,0,quadratic,L300-p25-r0-n2048-quadratic,test_r2,-0.0567955612151545,KAN quadratic
+300,0.25,2048,0,quadratic,L300-p25-r0-n2048-quadratic,coefficient_mae,0.01654721664653091,KAN quadratic
+300,0.25,2048,0,quadratic,L300-p25-r0-n2048-quadratic,sign_recovery,0.56113074204947,KAN quadratic
+300,0.25,2048,0,quadratic,L300-p25-r0-n2048-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,2048,0,sin,L300-p25-r0-n2048-sin,test_r2,0.03558849980288814,KAN sine
+300,0.25,2048,0,sin,L300-p25-r0-n2048-sin,coefficient_mae,0.01597562157083622,KAN sine
+300,0.25,2048,0,sin,L300-p25-r0-n2048-sin,sign_recovery,0.5590106007067138,KAN sine
+300,0.25,2048,0,sin,L300-p25-r0-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.25,2048,0,hill,L300-p25-r0-n2048-hill,test_r2,0.05805402341245902,KAN Hill
+300,0.25,2048,0,hill,L300-p25-r0-n2048-hill,coefficient_mae,0.015638695784713774,KAN Hill
+300,0.25,2048,0,hill,L300-p25-r0-n2048-hill,sign_recovery,0.5618374558303887,KAN Hill
+300,0.25,2048,0,hill,L300-p25-r0-n2048-hill,false_positive_rate,0.0002805836139169473,KAN Hill
+300,0.25,2048,0,spline,L300-p25-r0-n2048-spline,test_r2,0.055105956308567405,KAN cubic spline
+300,0.25,2048,0,spline,L300-p25-r0-n2048-spline,coefficient_mae,0.015667754360851428,KAN cubic spline
+300,0.25,2048,0,spline,L300-p25-r0-n2048-spline,sign_recovery,0.5674911660777385,KAN cubic spline
+300,0.25,2048,0,spline,L300-p25-r0-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,2048,0,mlp,L300-p25-r0-n2048-mlp,test_r2,0.021569555799229367,MLP
+300,0.25,2048,0,mlp,L300-p25-r0-n2048-mlp,coefficient_mae,0.016027170103988807,MLP
+300,0.25,2048,0,mlp,L300-p25-r0-n2048-mlp,sign_recovery,0.5773851590106007,MLP
+300,0.25,2048,0,mlp,L300-p25-r0-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.25,2048,0,xgb,L300-p25-r0-n2048-xgb,test_r2,0.08189338217888775,XGBoost
+300,0.25,2048,0,xgb,L300-p25-r0-n2048-xgb,coefficient_mae,0.015332351450644956,XGBoost
+300,0.25,2048,0,xgb,L300-p25-r0-n2048-xgb,sign_recovery,0.5717314487632509,XGBoost
+300,0.25,2048,0,xgb,L300-p25-r0-n2048-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,2048,0,linear,L300-p25-r0-n2048-linear,test_r2,-0.016395670948316843,Linear regression
+300,0.25,2048,0,linear,L300-p25-r0-n2048-linear,coefficient_mae,0.016771588882364862,Linear regression
+300,0.25,2048,0,linear,L300-p25-r0-n2048-linear,sign_recovery,0.5830388692579506,Linear regression
+300,0.25,2048,0,linear,L300-p25-r0-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.25,2048,0,epik,L300-p25-r0-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,0,epik,L300-p25-r0-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,0,epik,L300-p25-r0-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,0,epik,L300-p25-r0-n2048-epik,epik_term_recall,0.0007067137809187279,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,0,exp,L300-p25-r0-n8192-exp,test_r2,0.08830803597699977,KAN exponential saturation
+300,0.25,8192,0,exp,L300-p25-r0-n8192-exp,coefficient_mae,0.014838255005246413,KAN exponential saturation
+300,0.25,8192,0,exp,L300-p25-r0-n8192-exp,sign_recovery,0.5985865724381625,KAN exponential saturation
+300,0.25,8192,0,exp,L300-p25-r0-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,8192,0,quadratic,L300-p25-r0-n8192-quadratic,test_r2,0.06490460404079856,KAN quadratic
+300,0.25,8192,0,quadratic,L300-p25-r0-n8192-quadratic,coefficient_mae,0.014988038861020587,KAN quadratic
+300,0.25,8192,0,quadratic,L300-p25-r0-n8192-quadratic,sign_recovery,0.5759717314487632,KAN quadratic
+300,0.25,8192,0,quadratic,L300-p25-r0-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,8192,0,sin,L300-p25-r0-n8192-sin,test_r2,0.09727886481325065,KAN sine
+300,0.25,8192,0,sin,L300-p25-r0-n8192-sin,coefficient_mae,0.014861010351801849,KAN sine
+300,0.25,8192,0,sin,L300-p25-r0-n8192-sin,sign_recovery,0.5766784452296819,KAN sine
+300,0.25,8192,0,sin,L300-p25-r0-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.25,8192,0,hill,L300-p25-r0-n8192-hill,test_r2,0.09235763384786133,KAN Hill
+300,0.25,8192,0,hill,L300-p25-r0-n8192-hill,coefficient_mae,0.01485328340775819,KAN Hill
+300,0.25,8192,0,hill,L300-p25-r0-n8192-hill,sign_recovery,0.5703180212014134,KAN Hill
+300,0.25,8192,0,hill,L300-p25-r0-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,8192,0,spline,L300-p25-r0-n8192-spline,test_r2,0.09819927663890582,KAN cubic spline
+300,0.25,8192,0,spline,L300-p25-r0-n8192-spline,coefficient_mae,0.01489332205675373,KAN cubic spline
+300,0.25,8192,0,spline,L300-p25-r0-n8192-spline,sign_recovery,0.5745583038869257,KAN cubic spline
+300,0.25,8192,0,spline,L300-p25-r0-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,8192,0,mlp,L300-p25-r0-n8192-mlp,test_r2,0.08286338512210167,MLP
+300,0.25,8192,0,mlp,L300-p25-r0-n8192-mlp,coefficient_mae,0.014903911362763483,MLP
+300,0.25,8192,0,mlp,L300-p25-r0-n8192-mlp,sign_recovery,0.5795053003533569,MLP
+300,0.25,8192,0,mlp,L300-p25-r0-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.25,8192,0,xgb,L300-p25-r0-n8192-xgb,test_r2,0.17165934477345723,XGBoost
+300,0.25,8192,0,xgb,L300-p25-r0-n8192-xgb,coefficient_mae,0.014528677274237773,XGBoost
+300,0.25,8192,0,xgb,L300-p25-r0-n8192-xgb,sign_recovery,0.6056537102473498,XGBoost
+300,0.25,8192,0,xgb,L300-p25-r0-n8192-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,8192,0,linear,L300-p25-r0-n8192-linear,test_r2,0.09702429930281697,Linear regression
+300,0.25,8192,0,linear,L300-p25-r0-n8192-linear,coefficient_mae,0.0149134484775517,Linear regression
+300,0.25,8192,0,linear,L300-p25-r0-n8192-linear,sign_recovery,0.5851590106007067,Linear regression
+300,0.25,8192,0,linear,L300-p25-r0-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.25,8192,0,epik,L300-p25-r0-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,0,epik,L300-p25-r0-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,0,epik,L300-p25-r0-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,0,epik,L300-p25-r0-n8192-epik,epik_term_recall,0.0014134275618374558,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,1,exp,L300-p25-r1-n512-exp,test_r2,-0.014416018226131477,KAN exponential saturation
+300,0.25,512,1,exp,L300-p25-r1-n512-exp,coefficient_mae,0.016619118726119538,KAN exponential saturation
+300,0.25,512,1,exp,L300-p25-r1-n512-exp,sign_recovery,0.5314487632508834,KAN exponential saturation
+300,0.25,512,1,exp,L300-p25-r1-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,512,1,quadratic,L300-p25-r1-n512-quadratic,test_r2,-0.13650500376014407,KAN quadratic
+300,0.25,512,1,quadratic,L300-p25-r1-n512-quadratic,coefficient_mae,0.016849032216541847,KAN quadratic
+300,0.25,512,1,quadratic,L300-p25-r1-n512-quadratic,sign_recovery,0.49681978798586574,KAN quadratic
+300,0.25,512,1,quadratic,L300-p25-r1-n512-quadratic,false_positive_rate,0.0002805836139169473,KAN quadratic
+300,0.25,512,1,sin,L300-p25-r1-n512-sin,test_r2,-0.004571141488135311,KAN sine
+300,0.25,512,1,sin,L300-p25-r1-n512-sin,coefficient_mae,0.016446185395378014,KAN sine
+300,0.25,512,1,sin,L300-p25-r1-n512-sin,sign_recovery,0.5371024734982333,KAN sine
+300,0.25,512,1,sin,L300-p25-r1-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.25,512,1,hill,L300-p25-r1-n512-hill,test_r2,0.006931928173128932,KAN Hill
+300,0.25,512,1,hill,L300-p25-r1-n512-hill,coefficient_mae,0.01661500240952382,KAN Hill
+300,0.25,512,1,hill,L300-p25-r1-n512-hill,sign_recovery,0.5201413427561837,KAN Hill
+300,0.25,512,1,hill,L300-p25-r1-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,512,1,spline,L300-p25-r1-n512-spline,test_r2,0.01693873538297186,KAN cubic spline
+300,0.25,512,1,spline,L300-p25-r1-n512-spline,coefficient_mae,0.016243326205620585,KAN cubic spline
+300,0.25,512,1,spline,L300-p25-r1-n512-spline,sign_recovery,0.5265017667844523,KAN cubic spline
+300,0.25,512,1,spline,L300-p25-r1-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,512,1,mlp,L300-p25-r1-n512-mlp,test_r2,-0.011408417471637788,MLP
+300,0.25,512,1,mlp,L300-p25-r1-n512-mlp,coefficient_mae,0.01649373204020575,MLP
+300,0.25,512,1,mlp,L300-p25-r1-n512-mlp,sign_recovery,0.5307420494699646,MLP
+300,0.25,512,1,mlp,L300-p25-r1-n512-mlp,false_positive_rate,0.0002805836139169473,MLP
+300,0.25,512,1,xgb,L300-p25-r1-n512-xgb,test_r2,0.0015044899094879272,XGBoost
+300,0.25,512,1,xgb,L300-p25-r1-n512-xgb,coefficient_mae,0.016538947486927157,XGBoost
+300,0.25,512,1,xgb,L300-p25-r1-n512-xgb,sign_recovery,0.5074204946996467,XGBoost
+300,0.25,512,1,xgb,L300-p25-r1-n512-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,512,1,linear,L300-p25-r1-n512-linear,test_r2,-0.8646751973042601,Linear regression
+300,0.25,512,1,linear,L300-p25-r1-n512-linear,coefficient_mae,0.023379671029249142,Linear regression
+300,0.25,512,1,linear,L300-p25-r1-n512-linear,sign_recovery,0.5321554770318021,Linear regression
+300,0.25,512,1,linear,L300-p25-r1-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.25,512,1,epik,L300-p25-r1-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,1,epik,L300-p25-r1-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,1,epik,L300-p25-r1-n512-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,1,epik,L300-p25-r1-n512-epik,epik_term_recall,0.0007067137809187279,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,1,exp,L300-p25-r1-n2048-exp,test_r2,0.042649313041343784,KAN exponential saturation
+300,0.25,2048,1,exp,L300-p25-r1-n2048-exp,coefficient_mae,0.016023741317006252,KAN exponential saturation
+300,0.25,2048,1,exp,L300-p25-r1-n2048-exp,sign_recovery,0.5385159010600706,KAN exponential saturation
+300,0.25,2048,1,exp,L300-p25-r1-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,2048,1,quadratic,L300-p25-r1-n2048-quadratic,test_r2,-0.07560912231804773,KAN quadratic
+300,0.25,2048,1,quadratic,L300-p25-r1-n2048-quadratic,coefficient_mae,0.016627099384074487,KAN quadratic
+300,0.25,2048,1,quadratic,L300-p25-r1-n2048-quadratic,sign_recovery,0.5201413427561837,KAN quadratic
+300,0.25,2048,1,quadratic,L300-p25-r1-n2048-quadratic,false_positive_rate,0.0002805836139169473,KAN quadratic
+300,0.25,2048,1,sin,L300-p25-r1-n2048-sin,test_r2,0.06049649787618405,KAN sine
+300,0.25,2048,1,sin,L300-p25-r1-n2048-sin,coefficient_mae,0.015950382359768686,KAN sine
+300,0.25,2048,1,sin,L300-p25-r1-n2048-sin,sign_recovery,0.5462897526501767,KAN sine
+300,0.25,2048,1,sin,L300-p25-r1-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.25,2048,1,hill,L300-p25-r1-n2048-hill,test_r2,0.06808577558908391,KAN Hill
+300,0.25,2048,1,hill,L300-p25-r1-n2048-hill,coefficient_mae,0.015789939427817295,KAN Hill
+300,0.25,2048,1,hill,L300-p25-r1-n2048-hill,sign_recovery,0.5547703180212014,KAN Hill
+300,0.25,2048,1,hill,L300-p25-r1-n2048-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,2048,1,spline,L300-p25-r1-n2048-spline,test_r2,0.039011270471419945,KAN cubic spline
+300,0.25,2048,1,spline,L300-p25-r1-n2048-spline,coefficient_mae,0.016069012139970813,KAN cubic spline
+300,0.25,2048,1,spline,L300-p25-r1-n2048-spline,sign_recovery,0.5328621908127208,KAN cubic spline
+300,0.25,2048,1,spline,L300-p25-r1-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,2048,1,mlp,L300-p25-r1-n2048-mlp,test_r2,0.00639639209698839,MLP
+300,0.25,2048,1,mlp,L300-p25-r1-n2048-mlp,coefficient_mae,0.016524452581952183,MLP
+300,0.25,2048,1,mlp,L300-p25-r1-n2048-mlp,sign_recovery,0.5222614840989399,MLP
+300,0.25,2048,1,mlp,L300-p25-r1-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.25,2048,1,xgb,L300-p25-r1-n2048-xgb,test_r2,0.07939328073528895,XGBoost
+300,0.25,2048,1,xgb,L300-p25-r1-n2048-xgb,coefficient_mae,0.01572838872568795,XGBoost
+300,0.25,2048,1,xgb,L300-p25-r1-n2048-xgb,sign_recovery,0.5519434628975265,XGBoost
+300,0.25,2048,1,xgb,L300-p25-r1-n2048-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,2048,1,linear,L300-p25-r1-n2048-linear,test_r2,0.035716640435420666,Linear regression
+300,0.25,2048,1,linear,L300-p25-r1-n2048-linear,coefficient_mae,0.0165594641605255,Linear regression
+300,0.25,2048,1,linear,L300-p25-r1-n2048-linear,sign_recovery,0.5597173144876325,Linear regression
+300,0.25,2048,1,linear,L300-p25-r1-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.25,2048,1,epik,L300-p25-r1-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,1,epik,L300-p25-r1-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,1,epik,L300-p25-r1-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,1,epik,L300-p25-r1-n2048-epik,epik_term_recall,0.0007067137809187279,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,1,exp,L300-p25-r1-n8192-exp,test_r2,0.11241209856193446,KAN exponential saturation
+300,0.25,8192,1,exp,L300-p25-r1-n8192-exp,coefficient_mae,0.01492179387704978,KAN exponential saturation
+300,0.25,8192,1,exp,L300-p25-r1-n8192-exp,sign_recovery,0.5893992932862191,KAN exponential saturation
+300,0.25,8192,1,exp,L300-p25-r1-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,8192,1,quadratic,L300-p25-r1-n8192-quadratic,test_r2,0.08840830310635306,KAN quadratic
+300,0.25,8192,1,quadratic,L300-p25-r1-n8192-quadratic,coefficient_mae,0.01514874921536266,KAN quadratic
+300,0.25,8192,1,quadratic,L300-p25-r1-n8192-quadratic,sign_recovery,0.5950530035335689,KAN quadratic
+300,0.25,8192,1,quadratic,L300-p25-r1-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,8192,1,sin,L300-p25-r1-n8192-sin,test_r2,0.1202805460580807,KAN sine
+300,0.25,8192,1,sin,L300-p25-r1-n8192-sin,coefficient_mae,0.014834515602765492,KAN sine
+300,0.25,8192,1,sin,L300-p25-r1-n8192-sin,sign_recovery,0.5823321554770318,KAN sine
+300,0.25,8192,1,sin,L300-p25-r1-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.25,8192,1,hill,L300-p25-r1-n8192-hill,test_r2,0.10458581636465503,KAN Hill
+300,0.25,8192,1,hill,L300-p25-r1-n8192-hill,coefficient_mae,0.014918780873989962,KAN Hill
+300,0.25,8192,1,hill,L300-p25-r1-n8192-hill,sign_recovery,0.5787985865724382,KAN Hill
+300,0.25,8192,1,hill,L300-p25-r1-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,8192,1,spline,L300-p25-r1-n8192-spline,test_r2,0.09114421008011364,KAN cubic spline
+300,0.25,8192,1,spline,L300-p25-r1-n8192-spline,coefficient_mae,0.015151945533840135,KAN cubic spline
+300,0.25,8192,1,spline,L300-p25-r1-n8192-spline,sign_recovery,0.5802120141342756,KAN cubic spline
+300,0.25,8192,1,spline,L300-p25-r1-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,8192,1,mlp,L300-p25-r1-n8192-mlp,test_r2,0.08703419793755418,MLP
+300,0.25,8192,1,mlp,L300-p25-r1-n8192-mlp,coefficient_mae,0.01496461650004255,MLP
+300,0.25,8192,1,mlp,L300-p25-r1-n8192-mlp,sign_recovery,0.5971731448763251,MLP
+300,0.25,8192,1,mlp,L300-p25-r1-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.25,8192,1,xgb,L300-p25-r1-n8192-xgb,test_r2,0.13112632062207186,XGBoost
+300,0.25,8192,1,xgb,L300-p25-r1-n8192-xgb,coefficient_mae,0.015356797462925837,XGBoost
+300,0.25,8192,1,xgb,L300-p25-r1-n8192-xgb,sign_recovery,0.5717314487632509,XGBoost
+300,0.25,8192,1,xgb,L300-p25-r1-n8192-xgb,false_positive_rate,0.0,XGBoost
+300,0.25,8192,1,linear,L300-p25-r1-n8192-linear,test_r2,0.11606290259533525,Linear regression
+300,0.25,8192,1,linear,L300-p25-r1-n8192-linear,coefficient_mae,0.014978364433208286,Linear regression
+300,0.25,8192,1,linear,L300-p25-r1-n8192-linear,sign_recovery,0.5830388692579506,Linear regression
+300,0.25,8192,1,linear,L300-p25-r1-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.25,8192,1,epik,L300-p25-r1-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,1,epik,L300-p25-r1-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,1,epik,L300-p25-r1-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,1,epik,L300-p25-r1-n8192-epik,epik_term_recall,0.0014134275618374558,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,2,exp,L300-p25-r2-n512-exp,test_r2,-0.012344213499782208,KAN exponential saturation
+300,0.25,512,2,exp,L300-p25-r2-n512-exp,coefficient_mae,0.01708268966804506,KAN exponential saturation
+300,0.25,512,2,exp,L300-p25-r2-n512-exp,sign_recovery,0.4989399293286219,KAN exponential saturation
+300,0.25,512,2,exp,L300-p25-r2-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,512,2,quadratic,L300-p25-r2-n512-quadratic,test_r2,-0.10332905019410621,KAN quadratic
+300,0.25,512,2,quadratic,L300-p25-r2-n512-quadratic,coefficient_mae,0.01700588518766807,KAN quadratic
+300,0.25,512,2,quadratic,L300-p25-r2-n512-quadratic,sign_recovery,0.5321554770318021,KAN quadratic
+300,0.25,512,2,quadratic,L300-p25-r2-n512-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,512,2,sin,L300-p25-r2-n512-sin,test_r2,-0.027503452030102515,KAN sine
+300,0.25,512,2,sin,L300-p25-r2-n512-sin,coefficient_mae,0.016844753922724075,KAN sine
+300,0.25,512,2,sin,L300-p25-r2-n512-sin,sign_recovery,0.5166077738515901,KAN sine
+300,0.25,512,2,sin,L300-p25-r2-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.25,512,2,hill,L300-p25-r2-n512-hill,test_r2,-0.013503733433514187,KAN Hill
+300,0.25,512,2,hill,L300-p25-r2-n512-hill,coefficient_mae,0.01698512607982113,KAN Hill
+300,0.25,512,2,hill,L300-p25-r2-n512-hill,sign_recovery,0.5144876325088339,KAN Hill
+300,0.25,512,2,hill,L300-p25-r2-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,512,2,spline,L300-p25-r2-n512-spline,test_r2,-0.0028695911301310773,KAN cubic spline
+300,0.25,512,2,spline,L300-p25-r2-n512-spline,coefficient_mae,0.016723929352548194,KAN cubic spline
+300,0.25,512,2,spline,L300-p25-r2-n512-spline,sign_recovery,0.5257950530035336,KAN cubic spline
+300,0.25,512,2,spline,L300-p25-r2-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,512,2,mlp,L300-p25-r2-n512-mlp,test_r2,-0.009076552886595035,MLP
+300,0.25,512,2,mlp,L300-p25-r2-n512-mlp,coefficient_mae,0.01684411000538888,MLP
+300,0.25,512,2,mlp,L300-p25-r2-n512-mlp,sign_recovery,0.49681978798586574,MLP
+300,0.25,512,2,mlp,L300-p25-r2-n512-mlp,false_positive_rate,0.0,MLP
+300,0.25,512,2,xgb,L300-p25-r2-n512-xgb,test_r2,-0.013424144563237927,XGBoost
+300,0.25,512,2,xgb,L300-p25-r2-n512-xgb,coefficient_mae,0.016872235266096332,XGBoost
+300,0.25,512,2,xgb,L300-p25-r2-n512-xgb,sign_recovery,0.5081272084805654,XGBoost
+300,0.25,512,2,xgb,L300-p25-r2-n512-xgb,false_positive_rate,0.0002805836139169473,XGBoost
+300,0.25,512,2,linear,L300-p25-r2-n512-linear,test_r2,-1.0020505751759505,Linear regression
+300,0.25,512,2,linear,L300-p25-r2-n512-linear,coefficient_mae,0.02444901756557143,Linear regression
+300,0.25,512,2,linear,L300-p25-r2-n512-linear,sign_recovery,0.5265017667844523,Linear regression
+300,0.25,512,2,linear,L300-p25-r2-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.25,512,2,epik,L300-p25-r2-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,2,epik,L300-p25-r2-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,2,epik,L300-p25-r2-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,2,epik,L300-p25-r2-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,2,exp,L300-p25-r2-n2048-exp,test_r2,0.03638100822459478,KAN exponential saturation
+300,0.25,2048,2,exp,L300-p25-r2-n2048-exp,coefficient_mae,0.016376866393867016,KAN exponential saturation
+300,0.25,2048,2,exp,L300-p25-r2-n2048-exp,sign_recovery,0.5342756183745583,KAN exponential saturation
+300,0.25,2048,2,exp,L300-p25-r2-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,2048,2,quadratic,L300-p25-r2-n2048-quadratic,test_r2,-0.07052893908738866,KAN quadratic
+300,0.25,2048,2,quadratic,L300-p25-r2-n2048-quadratic,coefficient_mae,0.01684840992093518,KAN quadratic
+300,0.25,2048,2,quadratic,L300-p25-r2-n2048-quadratic,sign_recovery,0.5045936395759717,KAN quadratic
+300,0.25,2048,2,quadratic,L300-p25-r2-n2048-quadratic,false_positive_rate,0.0002805836139169473,KAN quadratic
+300,0.25,2048,2,sin,L300-p25-r2-n2048-sin,test_r2,0.04422489139720798,KAN sine
+300,0.25,2048,2,sin,L300-p25-r2-n2048-sin,coefficient_mae,0.016417968296529716,KAN sine
+300,0.25,2048,2,sin,L300-p25-r2-n2048-sin,sign_recovery,0.5159010600706714,KAN sine
+300,0.25,2048,2,sin,L300-p25-r2-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.25,2048,2,hill,L300-p25-r2-n2048-hill,test_r2,0.05148508196305002,KAN Hill
+300,0.25,2048,2,hill,L300-p25-r2-n2048-hill,coefficient_mae,0.01619778336351825,KAN Hill
+300,0.25,2048,2,hill,L300-p25-r2-n2048-hill,sign_recovery,0.5406360424028268,KAN Hill
+300,0.25,2048,2,hill,L300-p25-r2-n2048-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,2048,2,spline,L300-p25-r2-n2048-spline,test_r2,0.01472823826898162,KAN cubic spline
+300,0.25,2048,2,spline,L300-p25-r2-n2048-spline,coefficient_mae,0.016558024628048014,KAN cubic spline
+300,0.25,2048,2,spline,L300-p25-r2-n2048-spline,sign_recovery,0.5385159010600706,KAN cubic spline
+300,0.25,2048,2,spline,L300-p25-r2-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,2048,2,mlp,L300-p25-r2-n2048-mlp,test_r2,-0.0016590964966429755,MLP
+300,0.25,2048,2,mlp,L300-p25-r2-n2048-mlp,coefficient_mae,0.016897446782245654,MLP
+300,0.25,2048,2,mlp,L300-p25-r2-n2048-mlp,sign_recovery,0.49964664310954066,MLP
+300,0.25,2048,2,mlp,L300-p25-r2-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.25,2048,2,xgb,L300-p25-r2-n2048-xgb,test_r2,0.09069631987196025,XGBoost
+300,0.25,2048,2,xgb,L300-p25-r2-n2048-xgb,coefficient_mae,0.01609837481870469,XGBoost
+300,0.25,2048,2,xgb,L300-p25-r2-n2048-xgb,sign_recovery,0.5279151943462898,XGBoost
+300,0.25,2048,2,xgb,L300-p25-r2-n2048-xgb,false_positive_rate,0.0005611672278338945,XGBoost
+300,0.25,2048,2,linear,L300-p25-r2-n2048-linear,test_r2,0.021180296778952723,Linear regression
+300,0.25,2048,2,linear,L300-p25-r2-n2048-linear,coefficient_mae,0.017005629843153066,Linear regression
+300,0.25,2048,2,linear,L300-p25-r2-n2048-linear,sign_recovery,0.5512367491166078,Linear regression
+300,0.25,2048,2,linear,L300-p25-r2-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.25,2048,2,epik,L300-p25-r2-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,2,epik,L300-p25-r2-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,2,epik,L300-p25-r2-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,2,epik,L300-p25-r2-n2048-epik,epik_term_recall,0.0007067137809187279,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,2,exp,L300-p25-r2-n8192-exp,test_r2,0.09971409461279601,KAN exponential saturation
+300,0.25,8192,2,exp,L300-p25-r2-n8192-exp,coefficient_mae,0.015265276830716401,KAN exponential saturation
+300,0.25,8192,2,exp,L300-p25-r2-n8192-exp,sign_recovery,0.5632508833922262,KAN exponential saturation
+300,0.25,8192,2,exp,L300-p25-r2-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.25,8192,2,quadratic,L300-p25-r2-n8192-quadratic,test_r2,0.07438602278185791,KAN quadratic
+300,0.25,8192,2,quadratic,L300-p25-r2-n8192-quadratic,coefficient_mae,0.015421633754562129,KAN quadratic
+300,0.25,8192,2,quadratic,L300-p25-r2-n8192-quadratic,sign_recovery,0.5625441696113074,KAN quadratic
+300,0.25,8192,2,quadratic,L300-p25-r2-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.25,8192,2,sin,L300-p25-r2-n8192-sin,test_r2,0.11025227749585143,KAN sine
+300,0.25,8192,2,sin,L300-p25-r2-n8192-sin,coefficient_mae,0.015186649433684307,KAN sine
+300,0.25,8192,2,sin,L300-p25-r2-n8192-sin,sign_recovery,0.5590106007067138,KAN sine
+300,0.25,8192,2,sin,L300-p25-r2-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.25,8192,2,hill,L300-p25-r2-n8192-hill,test_r2,0.11569416369553154,KAN Hill
+300,0.25,8192,2,hill,L300-p25-r2-n8192-hill,coefficient_mae,0.01493485823921446,KAN Hill
+300,0.25,8192,2,hill,L300-p25-r2-n8192-hill,sign_recovery,0.5667844522968198,KAN Hill
+300,0.25,8192,2,hill,L300-p25-r2-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.25,8192,2,spline,L300-p25-r2-n8192-spline,test_r2,0.11049937963431378,KAN cubic spline
+300,0.25,8192,2,spline,L300-p25-r2-n8192-spline,coefficient_mae,0.014948142909341084,KAN cubic spline
+300,0.25,8192,2,spline,L300-p25-r2-n8192-spline,sign_recovery,0.5590106007067138,KAN cubic spline
+300,0.25,8192,2,spline,L300-p25-r2-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.25,8192,2,mlp,L300-p25-r2-n8192-mlp,test_r2,0.07962873023661887,MLP
+300,0.25,8192,2,mlp,L300-p25-r2-n8192-mlp,coefficient_mae,0.015364501998500375,MLP
+300,0.25,8192,2,mlp,L300-p25-r2-n8192-mlp,sign_recovery,0.568904593639576,MLP
+300,0.25,8192,2,mlp,L300-p25-r2-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.25,8192,2,xgb,L300-p25-r2-n8192-xgb,test_r2,0.1851721249170133,XGBoost
+300,0.25,8192,2,xgb,L300-p25-r2-n8192-xgb,coefficient_mae,0.014840612377569555,XGBoost
+300,0.25,8192,2,xgb,L300-p25-r2-n8192-xgb,sign_recovery,0.6084805653710247,XGBoost
+300,0.25,8192,2,xgb,L300-p25-r2-n8192-xgb,false_positive_rate,0.0005611672278338945,XGBoost
+300,0.25,8192,2,linear,L300-p25-r2-n8192-linear,test_r2,0.11502531470642485,Linear regression
+300,0.25,8192,2,linear,L300-p25-r2-n8192-linear,coefficient_mae,0.015100669834669015,Linear regression
+300,0.25,8192,2,linear,L300-p25-r2-n8192-linear,sign_recovery,0.568904593639576,Linear regression
+300,0.25,8192,2,linear,L300-p25-r2-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.25,8192,2,epik,L300-p25-r2-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,2,epik,L300-p25-r2-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,2,epik,L300-p25-r2-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,2,epik,L300-p25-r2-n8192-epik,epik_term_recall,0.0014134275618374558,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,0,exp,L300-p50-r0-n512-exp,test_r2,0.0013437906801171406,KAN exponential saturation
+300,0.5,512,0,exp,L300-p50-r0-n512-exp,coefficient_mae,0.01230147184620582,KAN exponential saturation
+300,0.5,512,0,exp,L300-p50-r0-n512-exp,sign_recovery,0.5073151443258205,KAN exponential saturation
+300,0.5,512,0,exp,L300-p50-r0-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,512,0,quadratic,L300-p50-r0-n512-quadratic,test_r2,-0.16395305643280023,KAN quadratic
+300,0.5,512,0,quadratic,L300-p50-r0-n512-quadratic,coefficient_mae,0.012914250691860312,KAN quadratic
+300,0.5,512,0,quadratic,L300-p50-r0-n512-quadratic,sign_recovery,0.5096876235666271,KAN quadratic
+300,0.5,512,0,quadratic,L300-p50-r0-n512-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,512,0,sin,L300-p50-r0-n512-sin,test_r2,-0.06246414162945757,KAN sine
+300,0.5,512,0,sin,L300-p50-r0-n512-sin,coefficient_mae,0.012903357343234691,KAN sine
+300,0.5,512,0,sin,L300-p50-r0-n512-sin,sign_recovery,0.5081059707394227,KAN sine
+300,0.5,512,0,sin,L300-p50-r0-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.5,512,0,hill,L300-p50-r0-n512-hill,test_r2,0.014051920411611074,KAN Hill
+300,0.5,512,0,hill,L300-p50-r0-n512-hill,coefficient_mae,0.012166431845812028,KAN Hill
+300,0.5,512,0,hill,L300-p50-r0-n512-hill,sign_recovery,0.5045472518782127,KAN Hill
+300,0.5,512,0,hill,L300-p50-r0-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,512,0,spline,L300-p50-r0-n512-spline,test_r2,0.0106046394544137,KAN cubic spline
+300,0.5,512,0,spline,L300-p50-r0-n512-spline,coefficient_mae,0.012238337820638361,KAN cubic spline
+300,0.5,512,0,spline,L300-p50-r0-n512-spline,sign_recovery,0.5081059707394227,KAN cubic spline
+300,0.5,512,0,spline,L300-p50-r0-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,512,0,mlp,L300-p50-r0-n512-mlp,test_r2,-0.0013789951628151442,MLP
+300,0.5,512,0,mlp,L300-p50-r0-n512-mlp,coefficient_mae,0.012206004367441332,MLP
+300,0.5,512,0,mlp,L300-p50-r0-n512-mlp,sign_recovery,0.5100830367734283,MLP
+300,0.5,512,0,mlp,L300-p50-r0-n512-mlp,false_positive_rate,0.0,MLP
+300,0.5,512,0,xgb,L300-p50-r0-n512-xgb,test_r2,0.0028748483504312805,XGBoost
+300,0.5,512,0,xgb,L300-p50-r0-n512-xgb,coefficient_mae,0.012207477296873897,XGBoost
+300,0.5,512,0,xgb,L300-p50-r0-n512-xgb,sign_recovery,0.5069197311190193,XGBoost
+300,0.5,512,0,xgb,L300-p50-r0-n512-xgb,false_positive_rate,0.0,XGBoost
+300,0.5,512,0,linear,L300-p50-r0-n512-linear,test_r2,-1.1166897153723054,Linear regression
+300,0.5,512,0,linear,L300-p50-r0-n512-linear,coefficient_mae,0.017514283174131177,Linear regression
+300,0.5,512,0,linear,L300-p50-r0-n512-linear,sign_recovery,0.5152234084618427,Linear regression
+300,0.5,512,0,linear,L300-p50-r0-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.5,512,0,epik,L300-p50-r0-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,0,epik,L300-p50-r0-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,0,epik,L300-p50-r0-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,0,epik,L300-p50-r0-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,0,exp,L300-p50-r0-n2048-exp,test_r2,0.042945775611152315,KAN exponential saturation
+300,0.5,2048,0,exp,L300-p50-r0-n2048-exp,coefficient_mae,0.012094975110261424,KAN exponential saturation
+300,0.5,2048,0,exp,L300-p50-r0-n2048-exp,sign_recovery,0.5187821273230526,KAN exponential saturation
+300,0.5,2048,0,exp,L300-p50-r0-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,2048,0,quadratic,L300-p50-r0-n2048-quadratic,test_r2,-0.10062621027298246,KAN quadratic
+300,0.5,2048,0,quadratic,L300-p50-r0-n2048-quadratic,coefficient_mae,0.012311073102160423,KAN quadratic
+300,0.5,2048,0,quadratic,L300-p50-r0-n2048-quadratic,sign_recovery,0.5088967971530249,KAN quadratic
+300,0.5,2048,0,quadratic,L300-p50-r0-n2048-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,2048,0,sin,L300-p50-r0-n2048-sin,test_r2,0.053390196967473824,KAN sine
+300,0.5,2048,0,sin,L300-p50-r0-n2048-sin,coefficient_mae,0.012102369221222984,KAN sine
+300,0.5,2048,0,sin,L300-p50-r0-n2048-sin,sign_recovery,0.5191775405298537,KAN sine
+300,0.5,2048,0,sin,L300-p50-r0-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.5,2048,0,hill,L300-p50-r0-n2048-hill,test_r2,0.048492886724131545,KAN Hill
+300,0.5,2048,0,hill,L300-p50-r0-n2048-hill,coefficient_mae,0.012094677378880493,KAN Hill
+300,0.5,2048,0,hill,L300-p50-r0-n2048-hill,sign_recovery,0.5144325820482404,KAN Hill
+300,0.5,2048,0,hill,L300-p50-r0-n2048-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,2048,0,spline,L300-p50-r0-n2048-spline,test_r2,0.04951685590990451,KAN cubic spline
+300,0.5,2048,0,spline,L300-p50-r0-n2048-spline,coefficient_mae,0.01202453869586655,KAN cubic spline
+300,0.5,2048,0,spline,L300-p50-r0-n2048-spline,sign_recovery,0.5152234084618427,KAN cubic spline
+300,0.5,2048,0,spline,L300-p50-r0-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,2048,0,mlp,L300-p50-r0-n2048-mlp,test_r2,0.020320399959709134,MLP
+300,0.5,2048,0,mlp,L300-p50-r0-n2048-mlp,coefficient_mae,0.012146010799533395,MLP
+300,0.5,2048,0,mlp,L300-p50-r0-n2048-mlp,sign_recovery,0.5219454329774614,MLP
+300,0.5,2048,0,mlp,L300-p50-r0-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.5,2048,0,xgb,L300-p50-r0-n2048-xgb,test_r2,0.061486024399175165,XGBoost
+300,0.5,2048,0,xgb,L300-p50-r0-n2048-xgb,coefficient_mae,0.011738150500267388,XGBoost
+300,0.5,2048,0,xgb,L300-p50-r0-n2048-xgb,sign_recovery,0.5452748121787268,XGBoost
+300,0.5,2048,0,xgb,L300-p50-r0-n2048-xgb,false_positive_rate,0.0,XGBoost
+300,0.5,2048,0,linear,L300-p50-r0-n2048-linear,test_r2,-0.016565798524743602,Linear regression
+300,0.5,2048,0,linear,L300-p50-r0-n2048-linear,coefficient_mae,0.01267988432033074,Linear regression
+300,0.5,2048,0,linear,L300-p50-r0-n2048-linear,sign_recovery,0.5223408461842626,Linear regression
+300,0.5,2048,0,linear,L300-p50-r0-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.5,2048,0,epik,L300-p50-r0-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,0,epik,L300-p50-r0-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,0,epik,L300-p50-r0-n2048-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,0,epik,L300-p50-r0-n2048-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,0,exp,L300-p50-r0-n8192-exp,test_r2,0.09237328007794854,KAN exponential saturation
+300,0.5,8192,0,exp,L300-p50-r0-n8192-exp,coefficient_mae,0.011326005800276187,KAN exponential saturation
+300,0.5,8192,0,exp,L300-p50-r0-n8192-exp,sign_recovery,0.55001977066034,KAN exponential saturation
+300,0.5,8192,0,exp,L300-p50-r0-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,8192,0,quadratic,L300-p50-r0-n8192-quadratic,test_r2,0.07353263730071524,KAN quadratic
+300,0.5,8192,0,quadratic,L300-p50-r0-n8192-quadratic,coefficient_mae,0.011365790247708864,KAN quadratic
+300,0.5,8192,0,quadratic,L300-p50-r0-n8192-quadratic,sign_recovery,0.5519968366943456,KAN quadratic
+300,0.5,8192,0,quadratic,L300-p50-r0-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,8192,0,sin,L300-p50-r0-n8192-sin,test_r2,0.09561201771037953,KAN sine
+300,0.5,8192,0,sin,L300-p50-r0-n8192-sin,coefficient_mae,0.011399252403900715,KAN sine
+300,0.5,8192,0,sin,L300-p50-r0-n8192-sin,sign_recovery,0.5432977461447213,KAN sine
+300,0.5,8192,0,sin,L300-p50-r0-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.5,8192,0,hill,L300-p50-r0-n8192-hill,test_r2,0.09695275616091192,KAN Hill
+300,0.5,8192,0,hill,L300-p50-r0-n8192-hill,coefficient_mae,0.011410580103805261,KAN Hill
+300,0.5,8192,0,hill,L300-p50-r0-n8192-hill,sign_recovery,0.5484381178331357,KAN Hill
+300,0.5,8192,0,hill,L300-p50-r0-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,8192,0,spline,L300-p50-r0-n8192-spline,test_r2,0.10250414110857975,KAN cubic spline
+300,0.5,8192,0,spline,L300-p50-r0-n8192-spline,coefficient_mae,0.011363281229056218,KAN cubic spline
+300,0.5,8192,0,spline,L300-p50-r0-n8192-spline,sign_recovery,0.55001977066034,KAN cubic spline
+300,0.5,8192,0,spline,L300-p50-r0-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,8192,0,mlp,L300-p50-r0-n8192-mlp,test_r2,0.05149230171936092,MLP
+300,0.5,8192,0,mlp,L300-p50-r0-n8192-mlp,coefficient_mae,0.011449201819148543,MLP
+300,0.5,8192,0,mlp,L300-p50-r0-n8192-mlp,sign_recovery,0.5776986951364176,MLP
+300,0.5,8192,0,mlp,L300-p50-r0-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.5,8192,0,xgb,L300-p50-r0-n8192-xgb,test_r2,0.09522563123197425,XGBoost
+300,0.5,8192,0,xgb,L300-p50-r0-n8192-xgb,coefficient_mae,0.01161400000479602,XGBoost
+300,0.5,8192,0,xgb,L300-p50-r0-n8192-xgb,sign_recovery,0.5306445235270858,XGBoost
+300,0.5,8192,0,xgb,L300-p50-r0-n8192-xgb,false_positive_rate,0.00040816326530612246,XGBoost
+300,0.5,8192,0,linear,L300-p50-r0-n8192-linear,test_r2,0.09864373597493181,Linear regression
+300,0.5,8192,0,linear,L300-p50-r0-n8192-linear,coefficient_mae,0.011446495662870034,Linear regression
+300,0.5,8192,0,linear,L300-p50-r0-n8192-linear,sign_recovery,0.5444839857651246,Linear regression
+300,0.5,8192,0,linear,L300-p50-r0-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.5,8192,0,epik,L300-p50-r0-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,0,epik,L300-p50-r0-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,0,epik,L300-p50-r0-n8192-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,0,epik,L300-p50-r0-n8192-epik,epik_term_recall,0.00039541320680110717,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,1,exp,L300-p50-r1-n512-exp,test_r2,-0.012045367556727138,KAN exponential saturation
+300,0.5,512,1,exp,L300-p50-r1-n512-exp,coefficient_mae,0.01256339527081831,KAN exponential saturation
+300,0.5,512,1,exp,L300-p50-r1-n512-exp,sign_recovery,0.5088967971530249,KAN exponential saturation
+300,0.5,512,1,exp,L300-p50-r1-n512-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,512,1,quadratic,L300-p50-r1-n512-quadratic,test_r2,-0.13732296225276674,KAN quadratic
+300,0.5,512,1,quadratic,L300-p50-r1-n512-quadratic,coefficient_mae,0.012722487698762615,KAN quadratic
+300,0.5,512,1,quadratic,L300-p50-r1-n512-quadratic,sign_recovery,0.48279952550415184,KAN quadratic
+300,0.5,512,1,quadratic,L300-p50-r1-n512-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,512,1,sin,L300-p50-r1-n512-sin,test_r2,-0.008787043687946028,KAN sine
+300,0.5,512,1,sin,L300-p50-r1-n512-sin,coefficient_mae,0.012437949290190905,KAN sine
+300,0.5,512,1,sin,L300-p50-r1-n512-sin,sign_recovery,0.5140371688414394,KAN sine
+300,0.5,512,1,sin,L300-p50-r1-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.5,512,1,hill,L300-p50-r1-n512-hill,test_r2,0.0071041476088127276,KAN Hill
+300,0.5,512,1,hill,L300-p50-r1-n512-hill,coefficient_mae,0.012258361432229822,KAN Hill
+300,0.5,512,1,hill,L300-p50-r1-n512-hill,sign_recovery,0.5029655990510083,KAN Hill
+300,0.5,512,1,hill,L300-p50-r1-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,512,1,spline,L300-p50-r1-n512-spline,test_r2,0.0051413697792920265,KAN cubic spline
+300,0.5,512,1,spline,L300-p50-r1-n512-spline,coefficient_mae,0.012219784147903751,KAN cubic spline
+300,0.5,512,1,spline,L300-p50-r1-n512-spline,sign_recovery,0.4986160537761961,KAN cubic spline
+300,0.5,512,1,spline,L300-p50-r1-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,512,1,mlp,L300-p50-r1-n512-mlp,test_r2,-0.003116230624941263,MLP
+300,0.5,512,1,mlp,L300-p50-r1-n512-mlp,coefficient_mae,0.012326282919820644,MLP
+300,0.5,512,1,mlp,L300-p50-r1-n512-mlp,sign_recovery,0.5191775405298537,MLP
+300,0.5,512,1,mlp,L300-p50-r1-n512-mlp,false_positive_rate,0.0,MLP
+300,0.5,512,1,xgb,L300-p50-r1-n512-xgb,test_r2,0.0054469377308316025,XGBoost
+300,0.5,512,1,xgb,L300-p50-r1-n512-xgb,coefficient_mae,0.012299047996323064,XGBoost
+300,0.5,512,1,xgb,L300-p50-r1-n512-xgb,sign_recovery,0.49545274812178725,XGBoost
+300,0.5,512,1,xgb,L300-p50-r1-n512-xgb,false_positive_rate,0.0,XGBoost
+300,0.5,512,1,linear,L300-p50-r1-n512-linear,test_r2,-0.9134134545525945,Linear regression
+300,0.5,512,1,linear,L300-p50-r1-n512-linear,coefficient_mae,0.01734631354972166,Linear regression
+300,0.5,512,1,linear,L300-p50-r1-n512-linear,sign_recovery,0.5136417556346382,Linear regression
+300,0.5,512,1,linear,L300-p50-r1-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.5,512,1,epik,L300-p50-r1-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,1,epik,L300-p50-r1-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,1,epik,L300-p50-r1-n512-epik,epik_term_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,1,epik,L300-p50-r1-n512-epik,epik_term_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,1,exp,L300-p50-r1-n2048-exp,test_r2,0.04371327045176432,KAN exponential saturation
+300,0.5,2048,1,exp,L300-p50-r1-n2048-exp,coefficient_mae,0.0119760429931184,KAN exponential saturation
+300,0.5,2048,1,exp,L300-p50-r1-n2048-exp,sign_recovery,0.5112692763938316,KAN exponential saturation
+300,0.5,2048,1,exp,L300-p50-r1-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,2048,1,quadratic,L300-p50-r1-n2048-quadratic,test_r2,-0.07000472391822177,KAN quadratic
+300,0.5,2048,1,quadratic,L300-p50-r1-n2048-quadratic,coefficient_mae,0.012428148970104393,KAN quadratic
+300,0.5,2048,1,quadratic,L300-p50-r1-n2048-quadratic,sign_recovery,0.5100830367734283,KAN quadratic
+300,0.5,2048,1,quadratic,L300-p50-r1-n2048-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,2048,1,sin,L300-p50-r1-n2048-sin,test_r2,0.02782092317669904,KAN sine
+300,0.5,2048,1,sin,L300-p50-r1-n2048-sin,coefficient_mae,0.012073447017417764,KAN sine
+300,0.5,2048,1,sin,L300-p50-r1-n2048-sin,sign_recovery,0.531435349940688,KAN sine
+300,0.5,2048,1,sin,L300-p50-r1-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.5,2048,1,hill,L300-p50-r1-n2048-hill,test_r2,0.053846354245091654,KAN Hill
+300,0.5,2048,1,hill,L300-p50-r1-n2048-hill,coefficient_mae,0.0119841293452436,KAN Hill
+300,0.5,2048,1,hill,L300-p50-r1-n2048-hill,sign_recovery,0.5310399367338869,KAN Hill
+300,0.5,2048,1,hill,L300-p50-r1-n2048-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,2048,1,spline,L300-p50-r1-n2048-spline,test_r2,0.04165942349910268,KAN cubic spline
+300,0.5,2048,1,spline,L300-p50-r1-n2048-spline,coefficient_mae,0.011967930188361436,KAN cubic spline
+300,0.5,2048,1,spline,L300-p50-r1-n2048-spline,sign_recovery,0.516805061289047,KAN cubic spline
+300,0.5,2048,1,spline,L300-p50-r1-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,2048,1,mlp,L300-p50-r1-n2048-mlp,test_r2,0.023554163772396608,MLP
+300,0.5,2048,1,mlp,L300-p50-r1-n2048-mlp,coefficient_mae,0.01206073000356889,MLP
+300,0.5,2048,1,mlp,L300-p50-r1-n2048-mlp,sign_recovery,0.5085013839462238,MLP
+300,0.5,2048,1,mlp,L300-p50-r1-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.5,2048,1,xgb,L300-p50-r1-n2048-xgb,test_r2,0.05409073568818057,XGBoost
+300,0.5,2048,1,xgb,L300-p50-r1-n2048-xgb,coefficient_mae,0.011833890187754983,XGBoost
+300,0.5,2048,1,xgb,L300-p50-r1-n2048-xgb,sign_recovery,0.5413206801107157,XGBoost
+300,0.5,2048,1,xgb,L300-p50-r1-n2048-xgb,false_positive_rate,0.0,XGBoost
+300,0.5,2048,1,linear,L300-p50-r1-n2048-linear,test_r2,-0.018565858502938015,Linear regression
+300,0.5,2048,1,linear,L300-p50-r1-n2048-linear,coefficient_mae,0.012901278307397788,Linear regression
+300,0.5,2048,1,linear,L300-p50-r1-n2048-linear,sign_recovery,0.5298536971134836,Linear regression
+300,0.5,2048,1,linear,L300-p50-r1-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.5,2048,1,epik,L300-p50-r1-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,1,epik,L300-p50-r1-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,1,epik,L300-p50-r1-n2048-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,1,epik,L300-p50-r1-n2048-epik,epik_term_recall,0.00039541320680110717,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,1,exp,L300-p50-r1-n8192-exp,test_r2,0.10207601095472563,KAN exponential saturation
+300,0.5,8192,1,exp,L300-p50-r1-n8192-exp,coefficient_mae,0.011443663525072834,KAN exponential saturation
+300,0.5,8192,1,exp,L300-p50-r1-n8192-exp,sign_recovery,0.5405298536971135,KAN exponential saturation
+300,0.5,8192,1,exp,L300-p50-r1-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,8192,1,quadratic,L300-p50-r1-n8192-quadratic,test_r2,0.04264122955569205,KAN quadratic
+300,0.5,8192,1,quadratic,L300-p50-r1-n8192-quadratic,coefficient_mae,0.011561045614431406,KAN quadratic
+300,0.5,8192,1,quadratic,L300-p50-r1-n8192-quadratic,sign_recovery,0.5357848952155002,KAN quadratic
+300,0.5,8192,1,quadratic,L300-p50-r1-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,8192,1,sin,L300-p50-r1-n8192-sin,test_r2,0.10416212667217961,KAN sine
+300,0.5,8192,1,sin,L300-p50-r1-n8192-sin,coefficient_mae,0.011442795648673489,KAN sine
+300,0.5,8192,1,sin,L300-p50-r1-n8192-sin,sign_recovery,0.5508105970739423,KAN sine
+300,0.5,8192,1,sin,L300-p50-r1-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.5,8192,1,hill,L300-p50-r1-n8192-hill,test_r2,0.10262795625124022,KAN Hill
+300,0.5,8192,1,hill,L300-p50-r1-n8192-hill,coefficient_mae,0.011420615321454807,KAN Hill
+300,0.5,8192,1,hill,L300-p50-r1-n8192-hill,sign_recovery,0.5215500197706603,KAN Hill
+300,0.5,8192,1,hill,L300-p50-r1-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,8192,1,spline,L300-p50-r1-n8192-spline,test_r2,0.10123356099505143,KAN cubic spline
+300,0.5,8192,1,spline,L300-p50-r1-n8192-spline,coefficient_mae,0.011435994556992974,KAN cubic spline
+300,0.5,8192,1,spline,L300-p50-r1-n8192-spline,sign_recovery,0.5401344404903123,KAN cubic spline
+300,0.5,8192,1,spline,L300-p50-r1-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,8192,1,mlp,L300-p50-r1-n8192-mlp,test_r2,0.1021493083048095,MLP
+300,0.5,8192,1,mlp,L300-p50-r1-n8192-mlp,coefficient_mae,0.011424592602184796,MLP
+300,0.5,8192,1,mlp,L300-p50-r1-n8192-mlp,sign_recovery,0.5393436140767102,MLP
+300,0.5,8192,1,mlp,L300-p50-r1-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.5,8192,1,xgb,L300-p50-r1-n8192-xgb,test_r2,0.15169225763548788,XGBoost
+300,0.5,8192,1,xgb,L300-p50-r1-n8192-xgb,coefficient_mae,0.010957750612576101,XGBoost
+300,0.5,8192,1,xgb,L300-p50-r1-n8192-xgb,sign_recovery,0.5701858442071965,XGBoost
+300,0.5,8192,1,xgb,L300-p50-r1-n8192-xgb,false_positive_rate,0.0008163265306122449,XGBoost
+300,0.5,8192,1,linear,L300-p50-r1-n8192-linear,test_r2,0.1098816142877651,Linear regression
+300,0.5,8192,1,linear,L300-p50-r1-n8192-linear,coefficient_mae,0.011486589656203444,Linear regression
+300,0.5,8192,1,linear,L300-p50-r1-n8192-linear,sign_recovery,0.5369711348359035,Linear regression
+300,0.5,8192,1,linear,L300-p50-r1-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.5,8192,1,epik,L300-p50-r1-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,1,epik,L300-p50-r1-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,1,epik,L300-p50-r1-n8192-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,1,epik,L300-p50-r1-n8192-epik,epik_term_recall,0.00039541320680110717,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,2,exp,L300-p50-r2-n512-exp,test_r2,-0.09080505484094958,KAN exponential saturation
+300,0.5,512,2,exp,L300-p50-r2-n512-exp,coefficient_mae,0.012887640918327677,KAN exponential saturation
+300,0.5,512,2,exp,L300-p50-r2-n512-exp,sign_recovery,0.5120601028074337,KAN exponential saturation
+300,0.5,512,2,exp,L300-p50-r2-n512-exp,false_positive_rate,0.00040816326530612246,KAN exponential saturation
+300,0.5,512,2,quadratic,L300-p50-r2-n512-quadratic,test_r2,-0.1701424338997286,KAN quadratic
+300,0.5,512,2,quadratic,L300-p50-r2-n512-quadratic,coefficient_mae,0.01277344256728992,KAN quadratic
+300,0.5,512,2,quadratic,L300-p50-r2-n512-quadratic,sign_recovery,0.4974298141557928,KAN quadratic
+300,0.5,512,2,quadratic,L300-p50-r2-n512-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,512,2,sin,L300-p50-r2-n512-sin,test_r2,-0.0787033969426687,KAN sine
+300,0.5,512,2,sin,L300-p50-r2-n512-sin,coefficient_mae,0.012781481951880834,KAN sine
+300,0.5,512,2,sin,L300-p50-r2-n512-sin,sign_recovery,0.5045472518782127,KAN sine
+300,0.5,512,2,sin,L300-p50-r2-n512-sin,false_positive_rate,0.0,KAN sine
+300,0.5,512,2,hill,L300-p50-r2-n512-hill,test_r2,-0.02975181237658786,KAN Hill
+300,0.5,512,2,hill,L300-p50-r2-n512-hill,coefficient_mae,0.012553789268894357,KAN Hill
+300,0.5,512,2,hill,L300-p50-r2-n512-hill,sign_recovery,0.4914986160537762,KAN Hill
+300,0.5,512,2,hill,L300-p50-r2-n512-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,512,2,spline,L300-p50-r2-n512-spline,test_r2,0.002492174463974095,KAN cubic spline
+300,0.5,512,2,spline,L300-p50-r2-n512-spline,coefficient_mae,0.012310433761581002,KAN cubic spline
+300,0.5,512,2,spline,L300-p50-r2-n512-spline,sign_recovery,0.5104784499802293,KAN cubic spline
+300,0.5,512,2,spline,L300-p50-r2-n512-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,512,2,mlp,L300-p50-r2-n512-mlp,test_r2,-0.0005516151877584807,MLP
+300,0.5,512,2,mlp,L300-p50-r2-n512-mlp,coefficient_mae,0.012341592508398459,MLP
+300,0.5,512,2,mlp,L300-p50-r2-n512-mlp,sign_recovery,0.49980229339659943,MLP
+300,0.5,512,2,mlp,L300-p50-r2-n512-mlp,false_positive_rate,0.0,MLP
+300,0.5,512,2,xgb,L300-p50-r2-n512-xgb,test_r2,-0.0036466567865607313,XGBoost
+300,0.5,512,2,xgb,L300-p50-r2-n512-xgb,coefficient_mae,0.012323087248126712,XGBoost
+300,0.5,512,2,xgb,L300-p50-r2-n512-xgb,sign_recovery,0.5183867141162515,XGBoost
+300,0.5,512,2,xgb,L300-p50-r2-n512-xgb,false_positive_rate,0.00040816326530612246,XGBoost
+300,0.5,512,2,linear,L300-p50-r2-n512-linear,test_r2,-1.3950102161961886,Linear regression
+300,0.5,512,2,linear,L300-p50-r2-n512-linear,coefficient_mae,0.018628309117400498,Linear regression
+300,0.5,512,2,linear,L300-p50-r2-n512-linear,sign_recovery,0.4986160537761961,Linear regression
+300,0.5,512,2,linear,L300-p50-r2-n512-linear,false_positive_rate,0.0,Linear regression
+300,0.5,512,2,epik,L300-p50-r2-n512-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,2,epik,L300-p50-r2-n512-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,2,epik,L300-p50-r2-n512-epik,epik_term_precision,0.25,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,2,epik,L300-p50-r2-n512-epik,epik_term_recall,0.00039541320680110717,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,2,exp,L300-p50-r2-n2048-exp,test_r2,0.018348003181697936,KAN exponential saturation
+300,0.5,2048,2,exp,L300-p50-r2-n2048-exp,coefficient_mae,0.012264788508145863,KAN exponential saturation
+300,0.5,2048,2,exp,L300-p50-r2-n2048-exp,sign_recovery,0.5365757216291024,KAN exponential saturation
+300,0.5,2048,2,exp,L300-p50-r2-n2048-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,2048,2,quadratic,L300-p50-r2-n2048-quadratic,test_r2,-0.11421908620349996,KAN quadratic
+300,0.5,2048,2,quadratic,L300-p50-r2-n2048-quadratic,coefficient_mae,0.012570131396905531,KAN quadratic
+300,0.5,2048,2,quadratic,L300-p50-r2-n2048-quadratic,sign_recovery,0.49387109529458284,KAN quadratic
+300,0.5,2048,2,quadratic,L300-p50-r2-n2048-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,2048,2,sin,L300-p50-r2-n2048-sin,test_r2,0.040793311315228564,KAN sine
+300,0.5,2048,2,sin,L300-p50-r2-n2048-sin,coefficient_mae,0.012028440452136224,KAN sine
+300,0.5,2048,2,sin,L300-p50-r2-n2048-sin,sign_recovery,0.5183867141162515,KAN sine
+300,0.5,2048,2,sin,L300-p50-r2-n2048-sin,false_positive_rate,0.0,KAN sine
+300,0.5,2048,2,hill,L300-p50-r2-n2048-hill,test_r2,0.041774654919085386,KAN Hill
+300,0.5,2048,2,hill,L300-p50-r2-n2048-hill,coefficient_mae,0.011966848834400697,KAN Hill
+300,0.5,2048,2,hill,L300-p50-r2-n2048-hill,sign_recovery,0.5191775405298537,KAN Hill
+300,0.5,2048,2,hill,L300-p50-r2-n2048-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,2048,2,spline,L300-p50-r2-n2048-spline,test_r2,0.02595391364266897,KAN cubic spline
+300,0.5,2048,2,spline,L300-p50-r2-n2048-spline,coefficient_mae,0.012009973167704725,KAN cubic spline
+300,0.5,2048,2,spline,L300-p50-r2-n2048-spline,sign_recovery,0.5294582839066825,KAN cubic spline
+300,0.5,2048,2,spline,L300-p50-r2-n2048-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,2048,2,mlp,L300-p50-r2-n2048-mlp,test_r2,-0.018746903194011955,MLP
+300,0.5,2048,2,mlp,L300-p50-r2-n2048-mlp,coefficient_mae,0.01239249690390846,MLP
+300,0.5,2048,2,mlp,L300-p50-r2-n2048-mlp,sign_recovery,0.5009885330170027,MLP
+300,0.5,2048,2,mlp,L300-p50-r2-n2048-mlp,false_positive_rate,0.0,MLP
+300,0.5,2048,2,xgb,L300-p50-r2-n2048-xgb,test_r2,0.05291263558270243,XGBoost
+300,0.5,2048,2,xgb,L300-p50-r2-n2048-xgb,coefficient_mae,0.01194216227956856,XGBoost
+300,0.5,2048,2,xgb,L300-p50-r2-n2048-xgb,sign_recovery,0.5247133254250692,XGBoost
+300,0.5,2048,2,xgb,L300-p50-r2-n2048-xgb,false_positive_rate,0.0,XGBoost
+300,0.5,2048,2,linear,L300-p50-r2-n2048-linear,test_r2,-0.02048861802496571,Linear regression
+300,0.5,2048,2,linear,L300-p50-r2-n2048-linear,coefficient_mae,0.01271427454053053,Linear regression
+300,0.5,2048,2,linear,L300-p50-r2-n2048-linear,sign_recovery,0.527876631079478,Linear regression
+300,0.5,2048,2,linear,L300-p50-r2-n2048-linear,false_positive_rate,0.0,Linear regression
+300,0.5,2048,2,epik,L300-p50-r2-n2048-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,2,epik,L300-p50-r2-n2048-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,2,epik,L300-p50-r2-n2048-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,2,epik,L300-p50-r2-n2048-epik,epik_term_recall,0.0007908264136022143,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,2,exp,L300-p50-r2-n8192-exp,test_r2,0.07781302865580664,KAN exponential saturation
+300,0.5,8192,2,exp,L300-p50-r2-n8192-exp,coefficient_mae,0.011549137386620327,KAN exponential saturation
+300,0.5,8192,2,exp,L300-p50-r2-n8192-exp,sign_recovery,0.5294582839066825,KAN exponential saturation
+300,0.5,8192,2,exp,L300-p50-r2-n8192-exp,false_positive_rate,0.0,KAN exponential saturation
+300,0.5,8192,2,quadratic,L300-p50-r2-n8192-quadratic,test_r2,0.044228658524674946,KAN quadratic
+300,0.5,8192,2,quadratic,L300-p50-r2-n8192-quadratic,coefficient_mae,0.01160056279974472,KAN quadratic
+300,0.5,8192,2,quadratic,L300-p50-r2-n8192-quadratic,sign_recovery,0.5468564650059312,KAN quadratic
+300,0.5,8192,2,quadratic,L300-p50-r2-n8192-quadratic,false_positive_rate,0.0,KAN quadratic
+300,0.5,8192,2,sin,L300-p50-r2-n8192-sin,test_r2,0.07858895419872658,KAN sine
+300,0.5,8192,2,sin,L300-p50-r2-n8192-sin,coefficient_mae,0.01159683642109196,KAN sine
+300,0.5,8192,2,sin,L300-p50-r2-n8192-sin,sign_recovery,0.5302491103202847,KAN sine
+300,0.5,8192,2,sin,L300-p50-r2-n8192-sin,false_positive_rate,0.0,KAN sine
+300,0.5,8192,2,hill,L300-p50-r2-n8192-hill,test_r2,0.08855102729393471,KAN Hill
+300,0.5,8192,2,hill,L300-p50-r2-n8192-hill,coefficient_mae,0.011488241869162688,KAN Hill
+300,0.5,8192,2,hill,L300-p50-r2-n8192-hill,sign_recovery,0.5338078291814946,KAN Hill
+300,0.5,8192,2,hill,L300-p50-r2-n8192-hill,false_positive_rate,0.0,KAN Hill
+300,0.5,8192,2,spline,L300-p50-r2-n8192-spline,test_r2,0.08854433892332647,KAN cubic spline
+300,0.5,8192,2,spline,L300-p50-r2-n8192-spline,coefficient_mae,0.011437602779007091,KAN cubic spline
+300,0.5,8192,2,spline,L300-p50-r2-n8192-spline,sign_recovery,0.5345986555950969,KAN cubic spline
+300,0.5,8192,2,spline,L300-p50-r2-n8192-spline,false_positive_rate,0.0,KAN cubic spline
+300,0.5,8192,2,mlp,L300-p50-r2-n8192-mlp,test_r2,0.06945676813212198,MLP
+300,0.5,8192,2,mlp,L300-p50-r2-n8192-mlp,coefficient_mae,0.011580753263487934,MLP
+300,0.5,8192,2,mlp,L300-p50-r2-n8192-mlp,sign_recovery,0.5322261763542903,MLP
+300,0.5,8192,2,mlp,L300-p50-r2-n8192-mlp,false_positive_rate,0.0,MLP
+300,0.5,8192,2,xgb,L300-p50-r2-n8192-xgb,test_r2,0.17721191317702478,XGBoost
+300,0.5,8192,2,xgb,L300-p50-r2-n8192-xgb,coefficient_mae,0.011276409742539427,XGBoost
+300,0.5,8192,2,xgb,L300-p50-r2-n8192-xgb,sign_recovery,0.5622775800711743,XGBoost
+300,0.5,8192,2,xgb,L300-p50-r2-n8192-xgb,false_positive_rate,0.0024489795918367346,XGBoost
+300,0.5,8192,2,linear,L300-p50-r2-n8192-linear,test_r2,0.09202977261960843,Linear regression
+300,0.5,8192,2,linear,L300-p50-r2-n8192-linear,coefficient_mae,0.011489777228909275,Linear regression
+300,0.5,8192,2,linear,L300-p50-r2-n8192-linear,sign_recovery,0.5365757216291024,Linear regression
+300,0.5,8192,2,linear,L300-p50-r2-n8192-linear,false_positive_rate,0.0,Linear regression
+300,0.5,8192,2,epik,L300-p50-r2-n8192-epik,epik_group_precision,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,2,epik,L300-p50-r2-n8192-epik,epik_group_recall,0.0,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,2,epik,L300-p50-r2-n8192-epik,epik_term_precision,0.5,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,2,epik,L300-p50-r2-n8192-epik,epik_term_recall,0.0007908264136022143,EPIK (our reimplementation from Patil et al.)

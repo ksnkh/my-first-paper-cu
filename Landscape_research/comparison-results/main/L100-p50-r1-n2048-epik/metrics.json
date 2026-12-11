@@ -1,0 +1,11 @@
+{
+  "epik_candidate_count": 4,
+  "epik_group_reference_count": 15,
+  "epik_group_hits": 0,
+  "epik_group_precision": 0.0,
+  "epik_group_recall": 0.0,
+  "epik_term_reference_count": 844,
+  "epik_term_hits": 2,
+  "epik_term_precision": 0.5,
+  "epik_term_recall": 0.002369668246445498
+}

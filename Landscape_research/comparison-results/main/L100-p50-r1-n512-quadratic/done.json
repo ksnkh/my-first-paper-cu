@@ -1,0 +1,46 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      100,
+      0.5,
+      1,
+      512,
+      "quadratic"
+    ],
+    "cap": 8,
+    "record": "main/L100-p50-r1-n512-quadratic/done.json"
+  },
+  "start": "2026-12-09T23:24:02.730426+00:00",
+  "finish": "2026-12-09T23:24:03.821652+00:00",
+  "worker_seconds": 1.0912258625030518,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      100,
+      0.5,
+      1,
+      512,
+      "quadratic"
+    ],
+    "study_seed": 2186976590,
+    "fit_seed": 617126633,
+    "prediction_query_seed": 1940244224,
+    "split": "L100-p50-r1",
+    "train_prefix": 512,
+    "phenotype_observations": {
+      "train": 512,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 0.07401937499525957,
+        "refit": 0.008689374997629784,
+        "evaluation": 0.1963266249949811,
+        "observed_fit": 0.07401937499525957,
+        "estimated": false
+      }
+    }
+  }
+}

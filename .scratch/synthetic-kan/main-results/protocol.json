@@ -1,0 +1,61 @@
+{
+  "protocol": "synthetic-kan-262144-paired-v1",
+  "queries": 262144,
+  "attempts": 32,
+  "strengths": {
+    "L2": [
+      0.003,
+      0.03,
+      0.1
+    ],
+    "EN-S": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "ridge": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "XGB-L2": [
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "kinds": [
+    "poly",
+    "nk0",
+    "nk1",
+    "nk3",
+    "nk6",
+    "module_exp",
+    "module_sin",
+    "module_quad"
+  ],
+  "replicates": 5,
+  "lengths": [
+    100,
+    300
+  ],
+  "design": {
+    "hashes": 3,
+    "repeats": 1,
+    "max_terms": 16,
+    "shared_reference": true,
+    "min_coherence": 0.6
+  },
+  "epochs": 16,
+  "patience": 4,
+  "threads": 1,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "xgboost": "3.2.0",
+    "optuna": "4.9.0"
+  },
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "fixed_group_analysis": true
+}

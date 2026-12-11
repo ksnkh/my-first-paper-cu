@@ -1,0 +1,541 @@
+length,sparsity,train_n,method_a,method_b,planned_pairs,completed_pairs,completion_fraction,coverage_status,shared_scoring,method_a_label,method_b_label
+100,0.25,512,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.25,512,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.25,512,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.25,512,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.25,512,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.25,512,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.25,512,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.25,512,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.25,512,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.25,512,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.25,512,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.25,512,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.25,512,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.25,512,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.25,512,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.25,512,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.25,512,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.25,512,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.25,512,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.25,512,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.25,512,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.25,512,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.25,512,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.25,512,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.25,512,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.25,512,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.25,512,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.25,512,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.25,512,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.25,512,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.25,512,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.25,512,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.25,512,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.25,512,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.25,512,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.25,512,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.25,512,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.25,512,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.25,2048,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.25,2048,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.25,2048,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.25,2048,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.25,2048,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.25,2048,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.25,2048,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.25,2048,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.25,2048,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.25,2048,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.25,2048,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.25,2048,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.25,2048,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.25,2048,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.25,2048,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.25,2048,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.25,2048,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.25,2048,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.25,2048,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.25,2048,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.25,2048,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.25,2048,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.25,2048,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.25,2048,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.25,2048,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.25,2048,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.25,2048,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.25,2048,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.25,2048,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.25,2048,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.25,2048,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.25,2048,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.25,2048,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.25,2048,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.25,2048,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.25,2048,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.25,2048,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.25,8192,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.25,8192,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.25,8192,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.25,8192,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.25,8192,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.25,8192,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.25,8192,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.25,8192,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.25,8192,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.25,8192,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.25,8192,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.25,8192,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.25,8192,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.25,8192,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.25,8192,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.25,8192,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.25,8192,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.25,8192,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.25,8192,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.25,8192,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.25,8192,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.25,8192,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.25,8192,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.25,8192,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.25,8192,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.25,8192,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.25,8192,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.25,8192,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.25,8192,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.25,8192,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.25,8192,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.25,8192,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.25,8192,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.25,8192,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.25,8192,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.25,8192,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.25,8192,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.5,512,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.5,512,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.5,512,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.5,512,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.5,512,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.5,512,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.5,512,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.5,512,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.5,512,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.5,512,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.5,512,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.5,512,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.5,512,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.5,512,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.5,512,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.5,512,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.5,512,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.5,512,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.5,512,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.5,512,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.5,512,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.5,512,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.5,512,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.5,512,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.5,512,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.5,512,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.5,512,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.5,512,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.5,512,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.5,512,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.5,512,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.5,512,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.5,512,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.5,512,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.5,512,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.5,512,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.5,512,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.5,2048,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.5,2048,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.5,2048,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.5,2048,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.5,2048,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.5,2048,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.5,2048,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.5,2048,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.5,2048,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.5,2048,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.5,2048,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.5,2048,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.5,2048,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.5,2048,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.5,2048,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.5,2048,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.5,2048,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.5,2048,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.5,2048,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.5,2048,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.5,2048,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.5,2048,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.5,2048,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.5,2048,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.5,2048,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.5,2048,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.5,2048,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.5,2048,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.5,2048,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.5,2048,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.5,2048,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.5,2048,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.5,2048,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.5,2048,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.5,2048,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.5,2048,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.5,2048,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+100,0.5,8192,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+100,0.5,8192,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+100,0.5,8192,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+100,0.5,8192,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+100,0.5,8192,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+100,0.5,8192,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+100,0.5,8192,exp,ens,3,3,1.0,complete,True,KAN exponential saturation,EN-S
+100,0.5,8192,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+100,0.5,8192,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+100,0.5,8192,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+100,0.5,8192,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+100,0.5,8192,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+100,0.5,8192,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+100,0.5,8192,quadratic,ens,3,3,1.0,complete,True,KAN quadratic,EN-S
+100,0.5,8192,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+100,0.5,8192,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+100,0.5,8192,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+100,0.5,8192,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+100,0.5,8192,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+100,0.5,8192,sin,ens,3,3,1.0,complete,True,KAN sine,EN-S
+100,0.5,8192,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+100,0.5,8192,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+100,0.5,8192,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+100,0.5,8192,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+100,0.5,8192,hill,ens,3,3,1.0,complete,True,KAN Hill,EN-S
+100,0.5,8192,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+100,0.5,8192,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+100,0.5,8192,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+100,0.5,8192,spline,ens,3,3,1.0,complete,True,KAN cubic spline,EN-S
+100,0.5,8192,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+100,0.5,8192,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+100,0.5,8192,mlp,ens,3,3,1.0,complete,True,MLP,EN-S
+100,0.5,8192,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+100,0.5,8192,xgb,ens,3,3,1.0,complete,True,XGBoost,EN-S
+100,0.5,8192,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,linear,ens,3,3,1.0,complete,True,Linear regression,EN-S
+100,0.5,8192,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+100,0.5,8192,ens,epik,3,3,1.0,complete,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.25,512,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.25,512,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.25,512,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.25,512,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.25,512,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.25,512,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.25,512,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.25,512,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.25,512,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.25,512,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.25,512,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.25,512,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.25,512,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.25,512,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.25,512,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.25,512,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.25,512,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.25,512,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.25,512,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.25,512,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.25,512,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.25,512,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.25,512,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.25,512,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.25,512,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.25,512,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.25,512,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.25,512,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.25,512,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.25,512,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.25,512,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.25,512,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.25,512,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.25,512,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.25,512,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.25,512,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.25,512,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.25,2048,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.25,2048,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.25,2048,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.25,2048,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.25,2048,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.25,2048,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.25,2048,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.25,2048,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.25,2048,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.25,2048,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.25,2048,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.25,2048,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.25,2048,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.25,2048,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.25,2048,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.25,2048,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.25,2048,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.25,2048,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.25,2048,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.25,2048,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.25,2048,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.25,2048,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.25,2048,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.25,2048,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.25,2048,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.25,2048,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.25,2048,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.25,2048,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.25,2048,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.25,2048,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.25,2048,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.25,2048,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.25,2048,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.25,2048,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.25,2048,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.25,2048,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.25,2048,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.25,8192,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.25,8192,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.25,8192,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.25,8192,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.25,8192,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.25,8192,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.25,8192,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.25,8192,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.25,8192,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.25,8192,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.25,8192,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.25,8192,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.25,8192,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.25,8192,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.25,8192,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.25,8192,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.25,8192,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.25,8192,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.25,8192,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.25,8192,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.25,8192,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.25,8192,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.25,8192,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.25,8192,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.25,8192,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.25,8192,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.25,8192,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.25,8192,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.25,8192,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.25,8192,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.25,8192,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.25,8192,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.25,8192,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.25,8192,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.25,8192,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.25,8192,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.25,8192,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.5,512,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.5,512,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.5,512,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.5,512,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.5,512,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.5,512,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.5,512,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.5,512,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.5,512,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.5,512,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.5,512,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.5,512,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.5,512,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.5,512,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.5,512,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.5,512,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.5,512,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.5,512,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.5,512,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.5,512,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.5,512,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.5,512,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.5,512,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.5,512,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.5,512,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.5,512,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.5,512,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.5,512,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.5,512,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.5,512,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.5,512,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.5,512,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.5,512,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.5,512,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.5,512,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.5,512,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.5,512,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.5,2048,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.5,2048,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.5,2048,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.5,2048,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.5,2048,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.5,2048,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.5,2048,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.5,2048,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.5,2048,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.5,2048,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.5,2048,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.5,2048,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.5,2048,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.5,2048,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.5,2048,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.5,2048,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.5,2048,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.5,2048,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.5,2048,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.5,2048,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.5,2048,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.5,2048,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.5,2048,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.5,2048,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.5,2048,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.5,2048,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.5,2048,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.5,2048,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.5,2048,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.5,2048,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.5,2048,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.5,2048,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.5,2048,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.5,2048,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.5,2048,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.5,2048,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.5,2048,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,exp,quadratic,3,3,1.0,complete,True,KAN exponential saturation,KAN quadratic
+300,0.5,8192,exp,sin,3,3,1.0,complete,True,KAN exponential saturation,KAN sine
+300,0.5,8192,exp,hill,3,3,1.0,complete,True,KAN exponential saturation,KAN Hill
+300,0.5,8192,exp,spline,3,3,1.0,complete,True,KAN exponential saturation,KAN cubic spline
+300,0.5,8192,exp,mlp,3,3,1.0,complete,True,KAN exponential saturation,MLP
+300,0.5,8192,exp,xgb,3,3,1.0,complete,True,KAN exponential saturation,XGBoost
+300,0.5,8192,exp,linear,3,3,1.0,complete,True,KAN exponential saturation,Linear regression
+300,0.5,8192,exp,ens,0,0,,outside_joint_plan,True,KAN exponential saturation,EN-S
+300,0.5,8192,exp,epik,3,3,1.0,complete,False,KAN exponential saturation,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,quadratic,sin,3,3,1.0,complete,True,KAN quadratic,KAN sine
+300,0.5,8192,quadratic,hill,3,3,1.0,complete,True,KAN quadratic,KAN Hill
+300,0.5,8192,quadratic,spline,3,3,1.0,complete,True,KAN quadratic,KAN cubic spline
+300,0.5,8192,quadratic,mlp,3,3,1.0,complete,True,KAN quadratic,MLP
+300,0.5,8192,quadratic,xgb,3,3,1.0,complete,True,KAN quadratic,XGBoost
+300,0.5,8192,quadratic,linear,3,3,1.0,complete,True,KAN quadratic,Linear regression
+300,0.5,8192,quadratic,ens,0,0,,outside_joint_plan,True,KAN quadratic,EN-S
+300,0.5,8192,quadratic,epik,3,3,1.0,complete,False,KAN quadratic,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,sin,hill,3,3,1.0,complete,True,KAN sine,KAN Hill
+300,0.5,8192,sin,spline,3,3,1.0,complete,True,KAN sine,KAN cubic spline
+300,0.5,8192,sin,mlp,3,3,1.0,complete,True,KAN sine,MLP
+300,0.5,8192,sin,xgb,3,3,1.0,complete,True,KAN sine,XGBoost
+300,0.5,8192,sin,linear,3,3,1.0,complete,True,KAN sine,Linear regression
+300,0.5,8192,sin,ens,0,0,,outside_joint_plan,True,KAN sine,EN-S
+300,0.5,8192,sin,epik,3,3,1.0,complete,False,KAN sine,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,hill,spline,3,3,1.0,complete,True,KAN Hill,KAN cubic spline
+300,0.5,8192,hill,mlp,3,3,1.0,complete,True,KAN Hill,MLP
+300,0.5,8192,hill,xgb,3,3,1.0,complete,True,KAN Hill,XGBoost
+300,0.5,8192,hill,linear,3,3,1.0,complete,True,KAN Hill,Linear regression
+300,0.5,8192,hill,ens,0,0,,outside_joint_plan,True,KAN Hill,EN-S
+300,0.5,8192,hill,epik,3,3,1.0,complete,False,KAN Hill,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,spline,mlp,3,3,1.0,complete,True,KAN cubic spline,MLP
+300,0.5,8192,spline,xgb,3,3,1.0,complete,True,KAN cubic spline,XGBoost
+300,0.5,8192,spline,linear,3,3,1.0,complete,True,KAN cubic spline,Linear regression
+300,0.5,8192,spline,ens,0,0,,outside_joint_plan,True,KAN cubic spline,EN-S
+300,0.5,8192,spline,epik,3,3,1.0,complete,False,KAN cubic spline,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,mlp,xgb,3,3,1.0,complete,True,MLP,XGBoost
+300,0.5,8192,mlp,linear,3,3,1.0,complete,True,MLP,Linear regression
+300,0.5,8192,mlp,ens,0,0,,outside_joint_plan,True,MLP,EN-S
+300,0.5,8192,mlp,epik,3,3,1.0,complete,False,MLP,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,xgb,linear,3,3,1.0,complete,True,XGBoost,Linear regression
+300,0.5,8192,xgb,ens,0,0,,outside_joint_plan,True,XGBoost,EN-S
+300,0.5,8192,xgb,epik,3,3,1.0,complete,False,XGBoost,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,linear,ens,0,0,,outside_joint_plan,True,Linear regression,EN-S
+300,0.5,8192,linear,epik,3,3,1.0,complete,False,Linear regression,EPIK (our reimplementation from Patil et al.)
+300,0.5,8192,ens,epik,0,0,,outside_joint_plan,False,EN-S,EPIK (our reimplementation from Patil et al.)

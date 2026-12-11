@@ -1,0 +1,112 @@
+{
+  "condition": {
+    "length": 300,
+    "train_n": 2048,
+    "noise": 0.0,
+    "instance_seed": 1834086979,
+    "data_hash": "82dc372fad018a3d82a24dc239cdfde46f90e09da4f5deaf3c26be92294dc83c"
+  },
+  "families": {
+    "exp": {
+      "config": {
+        "width": 16,
+        "lr": 0.009957038517967254
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.003,
+        "EN-S": 0.01
+      },
+      "study_seed": 557832753,
+      "best_trial": 27
+    },
+    "quadratic": {
+      "config": {
+        "width": 4,
+        "lr": 0.009898885821017776
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.03,
+        "EN-S": 0.01
+      },
+      "study_seed": 180835859,
+      "best_trial": 13
+    },
+    "sin": {
+      "config": {
+        "width": 4,
+        "lr": 0.00668478757801067
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.1,
+        "EN-S": 1.0
+      },
+      "study_seed": 1814932275,
+      "best_trial": 16
+    },
+    "hill": {
+      "config": {
+        "width": 8,
+        "lr": 0.005422803075090822
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.1,
+        "EN-S": 1.0
+      },
+      "study_seed": 3720118999,
+      "best_trial": 5
+    },
+    "spline": {
+      "config": {
+        "width": 16,
+        "lr": 0.002360747932698202,
+        "intervals": 2
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.003,
+        "EN-S": 1.0
+      },
+      "study_seed": 150705652,
+      "best_trial": 31
+    },
+    "mlp": {
+      "config": {
+        "width": 4,
+        "lr": 0.0013335549802101646
+      },
+      "strengths": {
+        "baseline": 0.0,
+        "L2": 0.1,
+        "EN-S": 0.01
+      },
+      "study_seed": 4292297496,
+      "best_trial": 25
+    },
+    "linear": {
+      "config": {},
+      "strengths": {
+        "OLS": 0.0,
+        "ridge": 1.0
+      },
+      "study_seed": 1047185802,
+      "best_trial": null
+    },
+    "xgb": {
+      "config": {
+        "max_depth": 2,
+        "rounds": 96,
+        "eta": 0.03706574330667123
+      },
+      "strengths": {
+        "XGB-0": 0.0,
+        "XGB-L2": 10.0
+      },
+      "study_seed": 3885572432,
+      "best_trial": 25
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "chosen_cap": 8,
+  "reason": "approved bounded search, EN-S at length 100",
+  "projections": [
+    {
+      "cap": 8,
+      "projected_total_seconds": 19588.10945023689
+    },
+    {
+      "cap": 16,
+      "projected_total_seconds": 19588.153493361748
+    }
+  ],
+  "planned": 342,
+  "save_reserve": 120,
+  "slots": 4,
+  "source_projection": "results/scenarios/ens-only-at-100/projections.json"
+}

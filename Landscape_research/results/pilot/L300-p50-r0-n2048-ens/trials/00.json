@@ -1,0 +1,35 @@
+{
+  "reg_lambda": 0.01,
+  "rho": 0.01,
+  "seed": 2562206829,
+  "projection_model": "setup + train_batches*mean_batch_seconds + 20*mean_post_epoch_seconds",
+  "observed_seconds": 2.677898165988154,
+  "setup_seconds": 1.09005437498854,
+  "projected_seconds": 2131.6419235268113,
+  "observed_batch_seconds": [
+    0.8263046669890173
+  ],
+  "observed_post_epoch_seconds": [
+    0.7605960829969263
+  ],
+  "query_rows": 86446,
+  "total_query_rows_before_dedup": 86448,
+  "verified_sparse_character": true,
+  "recovered_support_sizes": [
+    5
+  ],
+  "planned_epochs": 20,
+  "planned_optimizer_steps": 2560,
+  "completed_optimizer_steps": 1,
+  "completed_epochs": 0,
+  "completed_post_epoch_probes": 1,
+  "status": "timing_probe",
+  "validation_mse": null,
+  "best_epoch": null,
+  "validation_history": [],
+  "source": "4af08370e814ba74d074aa2deccae3435be9187e",
+  "trial": 0,
+  "config": {
+    "reg_lambda": 0.01
+  }
+}

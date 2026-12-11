@@ -1,0 +1,46 @@
+{
+  "job": {
+    "stage": "main",
+    "condition": [
+      100,
+      0.25,
+      1,
+      8192,
+      "hill"
+    ],
+    "cap": 8,
+    "record": "main/L100-p25-r1-n8192-hill/done.json"
+  },
+  "start": "2026-12-09T23:22:37.492100+00:00",
+  "finish": "2026-12-09T23:22:39.322090+00:00",
+  "worker_seconds": 1.8299899101257324,
+  "revision": "2f61b32d82894b60",
+  "result": {
+    "condition": [
+      100,
+      0.25,
+      1,
+      8192,
+      "hill"
+    ],
+    "study_seed": 137886638,
+    "fit_seed": 3320151423,
+    "prediction_query_seed": 2811740860,
+    "split": "L100-p25-r1",
+    "train_prefix": 8192,
+    "phenotype_observations": {
+      "train": 8192,
+      "validation": 512,
+      "test": 4096
+    },
+    "timing": {
+      "8": {
+        "train": 0.5973170010111062,
+        "refit": 0.09248558401304763,
+        "evaluation": 0.21392650000052527,
+        "observed_fit": 0.5973170010111062,
+        "estimated": false
+      }
+    }
+  }
+}

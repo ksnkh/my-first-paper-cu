@@ -1,0 +1,2 @@
+state,planned,completed,interrupted,unstarted,state_at_snapshot,elapsed_seconds_at_snapshot,start_unix,deadline_unix,limit_seconds,chosen_cap,budget_reason
+complete,342,342,0,0,reporting,15592.102636098862,1796857858.462452,1796886658.462452,28800.0,8,"approved bounded search, EN-S at length 100"

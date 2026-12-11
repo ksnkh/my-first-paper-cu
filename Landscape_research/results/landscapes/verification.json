@@ -1,0 +1,35 @@
+{
+  "hand_check_conditional_ab": [
+    0.8,
+    -0.39999999999999997
+  ],
+  "cubes": {
+    "L13-p50-r0": {
+      "rows": 8192,
+      "max_abs_coefficient_error": 5.551115123125783e-17,
+      "max_abs_known_zero": 3.122502256758253e-17,
+      "direct_product_max_abs_error": 3.9968028886505635e-15,
+      "parseval_error": 2.220446049250313e-16,
+      "direct_signs_verified": true,
+      "k95_verified": true
+    },
+    "L13-p50-r1": {
+      "rows": 8192,
+      "max_abs_coefficient_error": 5.551115123125783e-17,
+      "max_abs_known_zero": 2.2551405187698492e-17,
+      "direct_product_max_abs_error": 3.1086244689504383e-15,
+      "parseval_error": 0.0,
+      "direct_signs_verified": true,
+      "k95_verified": true
+    },
+    "L13-p50-r2": {
+      "rows": 8192,
+      "max_abs_coefficient_error": 5.551115123125783e-17,
+      "max_abs_known_zero": 3.469446951953614e-17,
+      "direct_product_max_abs_error": 3.1086244689504383e-15,
+      "parseval_error": 1.1102230246251565e-16,
+      "direct_signs_verified": true,
+      "k95_verified": true
+    }
+  }
+}
