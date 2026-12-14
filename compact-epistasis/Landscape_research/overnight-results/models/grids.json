@@ -1,0 +1,206 @@
+{
+  "SiLU6": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "ReLU6": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "Sin6": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "Product6": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "Spline4": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "pykan": [
+    {
+      "width": 6,
+      "lr": 0.003,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 6,
+      "lr": 0.01,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 12,
+      "lr": 0.003,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 12,
+      "lr": 0.01,
+      "steps": 480,
+      "batch": 256
+    }
+  ],
+  "MLP": [
+    {
+      "width": 32,
+      "lr": 0.003,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 32,
+      "lr": 0.01,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 64,
+      "lr": 0.003,
+      "steps": 480,
+      "batch": 256
+    },
+    {
+      "width": 64,
+      "lr": 0.01,
+      "steps": 480,
+      "batch": 256
+    }
+  ],
+  "ExtraTrees": [
+    {
+      "max_features": 0.6,
+      "min_samples_leaf": 1,
+      "n_estimators": 160
+    },
+    {
+      "max_features": 0.6,
+      "min_samples_leaf": 3,
+      "n_estimators": 160
+    },
+    {
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 160
+    },
+    {
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_estimators": 160
+    }
+  ],
+  "XGBoost": [
+    {
+      "max_depth": 3,
+      "n_estimators": 150,
+      "learning_rate": 0.07
+    },
+    {
+      "max_depth": 3,
+      "n_estimators": 450,
+      "learning_rate": 0.07
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 150,
+      "learning_rate": 0.07
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 450,
+      "learning_rate": 0.07
+    }
+  ],
+  "KRR": [
+    {
+      "gamma": 0.1,
+      "alpha": 0.001
+    },
+    {
+      "gamma": 0.1,
+      "alpha": 0.1
+    },
+    {
+      "gamma": 0.4,
+      "alpha": 0.001
+    },
+    {
+      "gamma": 0.4,
+      "alpha": 0.1
+    }
+  ]
+}

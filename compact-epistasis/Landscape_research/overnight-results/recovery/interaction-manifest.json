@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "signature": "56dc91b9780f75fc120306c4363337d2cfc0049afe26228a497eac5484476deb",
+  "source_sha256": "2b4c12ac1d4ca0b3a6e09ef4f7f0a4001c452be8942b89491f7fd5c6f3f1b487",
+  "plan_sha256": "70e119888c6300c0a439d20e7bdbdde58657c8dceee510a293c5b42ff7d57b93",
+  "main_manifest_sha256": "afccd641686d8a245b32fbdf6770e46f91cbae9fcb8d9be0de4c93fb33885c51",
+  "expected_pairs": 105,
+  "verified_pairs": 105,
+  "errors": [],
+  "workers": 1,
+  "threads": 1,
+  "files": {
+    "interaction-by-split.csv": "253ca54c67a526187259981e9efb9b189df9fae14d01c7d89387cedce29c0e57",
+    "interaction-summary.csv": "8df1725d8ac37459dc6f599a6c82b2b51f033c5bf4d5db78b694fd9563cc17ce",
+    "interaction-replays.json.gz": "bb2f44e87d170ac734d58060db483b84a9feb67ac51a3f8577d70c9bfc8ce67b"
+  },
+  "max_abs_replay_diff": 0.0,
+  "numeric_checks": 2895,
+  "seconds": 58.80893566598388,
+  "zeros": 0,
+  "panel_zeros": 0
+}

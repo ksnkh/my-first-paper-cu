@@ -1,0 +1,44 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/held-out-contrasts.ipynb",
+  "code_sha256": "3d952b84813e8952d2601ac4c37a1a425c22dd20637d7fd042fcc8471ce1eb8f",
+  "inputs": {
+    "book": "41467_2019_12130_MOESM7_ESM.xlsx",
+    "book_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+    "reader_sha256": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+    "sheet": "genodata",
+    "column": "J",
+    "index": "first binary character = low bit"
+  },
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pandas": "3.0.6",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "threads": 1,
+  "outer": "PCG64, shuffled row indices in two halves, both directions",
+  "training": 3072,
+  "validation": 1024,
+  "test": 4096,
+  "models_per_half": 8,
+  "selection": "validation MSE alone, no refit",
+  "seconds": 8.937777833005384,
+  "capped_trials": 131,
+  "capped_selected": 38,
+  "failures": [],
+  "exclusions": [],
+  "files": {
+    "by-half.csv": "a7fbd71f4497c695d20305cd0d05f19c4814ac37b74d6061aec310bf7dccf0f8",
+    "trials.csv": "f459e35b850f0682e2d159d454b6fb3e9cf7aaf5fba2378173e0cbc0e49b7813",
+    "by-seed.csv": "2a16aa3ec70ee39afe12ff3d46945148b082be0979e17ae5d999be576cad3f4a",
+    "summary.csv": "54b257483018667f6a2a61482b5516a26d788bb0e716b6e85cf09035282546c4",
+    "paired.csv": "2da09407ade770b6890e37e88df960157583b969cea9c01d4ffe7e8abebfb380",
+    "holdouts.npz": "41a4c63a986305c6ef183ece354bb02e59f277b6b8558810591003353afad84f"
+  }
+}

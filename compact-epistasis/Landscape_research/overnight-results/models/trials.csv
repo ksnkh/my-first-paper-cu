@@ -1,0 +1,401 @@
+seed,half,model,attempt,config,val_mse,fit_seconds,params,storage_bytes,representation,iterations,stop,capped,chosen
+20261221,0,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007358719505249068,0.11502287500479724,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.006132936467395913,0.11468420900200726,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,0,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007789319731194336,0.11313987500034273,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007779811481113971,0.11414104099821998,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.009194512287675968,0.06958212500467198,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008624579176706967,0.0693399580050027,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008395650380052308,0.07149154199578334,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008377540162219588,0.07421945800160756,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,0,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007057727058588509,0.14214358399476623,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007103131988609841,0.1438432089998969,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.00688917743404191,0.1461341670001275,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.006792554432820214,0.14184729200496804,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,0,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.006889898481373381,0.637868083002104,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,0,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.006908526411241081,0.6054757079982664,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.011664729249737705,0.6240942910008016,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007410418002271665,0.6393893749991548,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.0077975953514721735,0.43159129199921153,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.00763116446419304,0.439455874999112,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007595917313183249,0.4583752079997794,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,0,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007652894216954705,0.45190808399638627,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,0,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.010813647485582814,1.2122429169976385,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261221,0,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007409686358679205,0.6744957919945591,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261221,0,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.004984297548555852,0.8216010420001112,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261221,0,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.004289349727106908,0.8146192089989199,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261221,0,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.005831239073602767,0.10326529099984327,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261221,0,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.00369644195492405,0.10056062499643303,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261221,0,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.0057899397373323315,0.12625487500190502,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261221,0,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.003115188754715622,0.12553466700046556,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261221,0,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.003041919998034706,0.40938762499717996,,70805921,pickle 5,160,fixed trees,False,True
+20261221,0,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.003387406982822504,0.30811491700296756,,17835953,pickle 5,160,fixed trees,False,False
+20261221,0,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.004652782647749246,0.6145195829958539,,70805921,pickle 5,160,fixed trees,False,False
+20261221,0,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.003686620930210916,0.49408162500185426,,18781601,pickle 5,160,fixed trees,False,False
+20261221,0,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.01807199974420232,0.020627334000892006,,176010,UBJ,150,fixed trees,False,False
+20261221,0,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.012881289272872819,0.039166916998510715,,527010,UBJ,450,fixed trees,False,False
+20261221,0,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004099575991918837,0.028012875001877546,,704433,UBJ,150,fixed trees,False,False
+20261221,0,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.003929979251879862,0.08165962500061141,,2198133,UBJ,450,fixed trees,False,True
+20261221,0,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.005568019496480151,0.2618115829973249,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,0,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.010721404783997615,0.2943029169982765,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,0,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.007066596724992682,0.21978262499760604,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,0,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.005554155414074934,0.17012595800042618,3072.0,64512,float64 + support int8,0,direct,False,True
+20261221,1,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.010418608900930874,0.1154235409994726,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.010336678200875481,0.11521883399836952,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009858757298516263,0.1133703749947017,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00945513078336013,0.1131917499951669,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,1,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.011324307924218912,0.07215154099685606,91.0,728,float64,381,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,False,False
+20261221,1,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.01075849038188015,0.07065924999915296,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010052984691985994,0.07012137499987148,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,1,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.010075591767290441,0.06927012500091223,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008411881849219035,0.1380812080024043,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.00785185170167786,0.13530670900217956,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,1,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008080048929714902,0.1433022080018418,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00818235726494459,0.13761479200184112,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.006741730506481011,0.6181882499950007,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.006731180391906202,0.6198987079988001,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,1,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.011449651319200463,0.6466491669998504,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.011394756503280385,0.6494992500010994,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.01660246876459923,0.43960312499984866,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.016198640463873044,0.4354019170059473,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.0074983052744551654,0.4518759999991744,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261221,1,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.0075727855643523264,0.4466429579988471,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261221,1,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.011051787146473606,1.0932498339971062,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261221,1,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.008068186516756646,0.6644774169981247,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261221,1,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.0072388131939240315,0.820264624999254,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261221,1,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.0049788457937575276,0.8309382919978816,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261221,1,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.007966736728076075,0.10650216700014425,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261221,1,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004101182461337246,0.10462362500402378,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261221,1,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.007512870611025339,0.13147624999692198,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261221,1,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.003328900981565309,0.1323202499988838,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261221,1,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.0034270878269632207,0.4037692909987527,,70805921,pickle 5,160,fixed trees,False,True
+20261221,1,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.003804731760065615,0.2907262919979985,,17821985,pickle 5,160,fixed trees,False,False
+20261221,1,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.005216878737887674,0.5964037910016486,,70805921,pickle 5,160,fixed trees,False,False
+20261221,1,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.0048111038002277865,0.45446241599711357,,18620321,pickle 5,160,fixed trees,False,False
+20261221,1,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.020256925198196486,0.015152209001826122,,176079,UBJ,150,fixed trees,False,False
+20261221,1,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.016081462740359258,0.0387949999931152,,527079,UBJ,450,fixed trees,False,False
+20261221,1,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.005178258684035755,0.02789979200315429,,704501,UBJ,150,fixed trees,False,False
+20261221,1,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004685335387520587,0.07935195800382644,,2198201,UBJ,450,fixed trees,False,True
+20261221,1,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.00670332701066741,0.3141989579962683,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,1,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.01338675460011004,0.28624470900103915,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,1,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.008032241240924573,0.29856120900512906,3072.0,64512,float64 + support int8,0,direct,False,False
+20261221,1,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006457212537879429,0.23367379200499272,3072.0,64512,float64 + support int8,0,direct,False,True
+20261222,0,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008936107193521819,0.10721879100310616,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008726274528370014,0.10602529199968558,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008860548446065937,0.11327679199894192,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008294409928925509,0.11045783300505718,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,0,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.012683962811556537,0.0464042919993517,91.0,728,float64,263,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,False,False
+20261222,0,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.012865807103815713,0.07005216700054007,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.012293994846717851,0.07123025000328198,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.01225157466851855,0.07138350000604987,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,0,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.00728200078327122,0.13545429200166836,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.00713768012170866,0.13928033300180687,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,0,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007337416014436324,0.14380258399614831,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008285668184709232,0.13626991600176552,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.009776067829253287,0.6073909170008847,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.00975715515220699,0.6041048749975744,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008804519712162336,0.6293286250001984,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,0,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.0091580442756784,0.6304731249983888,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.010006741494116182,0.433588542000507,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.010028336237814317,0.42619674999878043,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007986048976388112,0.4423648750016582,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,0,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009355805471719401,0.44590987500123447,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,0,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.009070772967899165,0.6591067500048666,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261222,0,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007957658498587246,0.6935692080005538,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261222,0,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.00806685177531322,0.830145583000558,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261222,0,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.00505944110610595,0.8036306659996626,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261222,0,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.008835014500044262,0.09989654100354528,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261222,0,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004310509945825276,0.09956445800344227,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261222,0,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.006734139818686284,0.1222658330007107,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261222,0,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.0040612206577297204,0.12184337500366382,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261222,0,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.003737439192165067,0.3760038749969681,,70805921,pickle 5,160,fixed trees,False,True
+20261222,0,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004053966042044052,0.32076904199493583,,17888945,pickle 5,160,fixed trees,False,False
+20261222,0,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.006772620751540245,0.5843946249951841,,70805921,pickle 5,160,fixed trees,False,False
+20261222,0,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.005963547146182881,0.45771741700446,,18965921,pickle 5,160,fixed trees,False,False
+20261222,0,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.01882810642755711,0.014626541997131426,,175944,UBJ,150,fixed trees,False,False
+20261222,0,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.013176572330579662,0.039322999997239094,,526944,UBJ,450,fixed trees,False,False
+20261222,0,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.0049655838882536815,0.02792129199951887,,708038,UBJ,150,fixed trees,False,False
+20261222,0,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004587391662818685,0.08133225000347011,,2201738,UBJ,450,fixed trees,False,True
+20261222,0,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.0063052881633458065,0.2649811670053168,3072.0,64512,float64 + support int8,0,direct,False,True
+20261222,0,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.011977626316287248,0.2626136659964686,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,0,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.007943555032761423,0.1999270419983077,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,0,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006463079597674427,0.1947212080049212,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,1,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.0077482621150748564,0.10850349999964237,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,1,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007946704399249056,0.10709858299378539,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008506438120274072,0.11429649999627145,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007970284663542163,0.1124287920029019,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008737006668820045,0.07477916599600576,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,1,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.01455815829647212,0.07246541700442322,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.011987630605445117,0.07020979200024158,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.011937445119668426,0.07173241700365907,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007815259088895942,0.14070429199637147,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007731251962927203,0.13589083300030325,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008245003028594808,0.14209254200250143,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00756232759785172,0.13971304200094892,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,1,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.0068629778590702205,0.629433500005689,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,1,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.006890841243744564,0.616617874999065,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009109370613504027,0.6191490000055637,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.013638573867917121,0.6203153750029742,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.012172047308399287,0.43412054200598504,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.013038839374319041,0.4509952919979696,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008430777635975589,0.4820869169998332,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261222,1,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007952585970357268,0.4623242079978809,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261222,1,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.011583768354112704,0.6719832079979824,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261222,1,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.00959330703644122,0.6888240829939605,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261222,1,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.007126844423072034,0.8369261670013657,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261222,1,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.005591942322847298,0.8287612499989336,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261222,1,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.007474264866775101,0.1001111250006943,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261222,1,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004583550335188479,0.09805962500104215,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261222,1,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.007170206580628247,0.12424699999974109,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261222,1,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.004068385794436731,0.12362033300451003,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261222,1,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.0035014149676383345,0.3939304160012398,,70799153,pickle 5,160,fixed trees,False,True
+20261222,1,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.0036891255226212116,0.29251025000121444,,17886641,pickle 5,160,fixed trees,False,False
+20261222,1,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.00547162157289035,0.5810433750011725,,70805921,pickle 5,160,fixed trees,False,False
+20261222,1,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004244434532908596,0.455266875003872,,18965921,pickle 5,160,fixed trees,False,False
+20261222,1,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.016903819203163688,0.014073958001972642,,176079,UBJ,150,fixed trees,False,False
+20261222,1,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.012307877248279262,0.03941050000139512,,527079,UBJ,450,fixed trees,False,False
+20261222,1,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004476964429917615,0.02762354199512629,,705589,UBJ,150,fixed trees,False,False
+20261222,1,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004148159831352449,0.08087987500039162,,2199289,UBJ,450,fixed trees,False,True
+20261222,1,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.005802337720529763,0.21934595800121315,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,1,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.010690492492196536,0.19240758300293237,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,1,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.007632830501261613,0.24619004200212657,3072.0,64512,float64 + support int8,0,direct,False,False
+20261222,1,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.005597782849444319,0.2454338750030729,3072.0,64512,float64 + support int8,0,direct,False,True
+20261223,0,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008997994545774119,0.11473833299532998,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008939518980432291,0.11139395899954252,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,0,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009550527351544881,0.11182624999491964,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009580539022117926,0.11123720899922773,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008860663105473518,0.07260304200462997,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008657216239346212,0.07300995799596421,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,0,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010140669270482083,0.0687235419973149,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.010358718294201106,0.06935020800301572,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007559002652472516,0.13535733299795538,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,0,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007633845648541112,0.1291698749992065,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008426230501681873,0.13418812500458444,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008420549917176001,0.13237549999757903,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.012204224564728718,0.619689915998606,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.010515251670228591,0.6247300420000101,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,0,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.012718111055762453,0.6209960419946583,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.012816156927213888,0.6022368329940946,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.01026749795723986,0.4262223339974298,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.013655368186934306,0.4363170840006205,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.006907308162648686,0.4395082499977434,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,0,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.010498184119491232,0.4501674999992247,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,0,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.00974805170388836,0.6402170829969691,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261223,0,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007042619320724952,0.6396370829970692,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261223,0,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.006575811468668921,0.7889585410011932,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261223,0,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.005111713842556643,0.7853031670019845,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261223,0,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.0075781894232582045,0.09991649999574292,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261223,0,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004391341211317465,0.09688633299811045,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261223,0,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.00706640224347731,0.12138458400295349,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261223,0,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.004309675673924297,0.12124524999671848,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261223,0,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.004182279449500515,0.37984804100415204,,70805921,pickle 5,160,fixed trees,False,False
+20261223,0,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004150392428910684,0.2759467500000028,,17847329,pickle 5,160,fixed trees,False,True
+20261223,0,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.006907304085393513,0.5496181249982328,,70805921,pickle 5,160,fixed trees,False,False
+20261223,0,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.005439802090710531,0.42821141699823784,,19058081,pickle 5,160,fixed trees,False,False
+20261223,0,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.016550779996031453,0.01381816699722549,,176078,UBJ,150,fixed trees,False,False
+20261223,0,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.013192997686079202,0.03749070800404297,,527078,UBJ,450,fixed trees,False,False
+20261223,0,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004766652370495443,0.026805459005117882,,709058,UBJ,150,fixed trees,False,False
+20261223,0,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004659179168183471,0.07691674999659881,,2202758,UBJ,450,fixed trees,False,True
+20261223,0,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.006555632781037785,0.2321695830032695,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,0,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.011273492173179819,0.24706862500170246,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,0,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.008468707261728636,0.2742244999972172,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,0,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.0063034922268042585,0.1904465409970726,3072.0,64512,float64 + support int8,0,direct,False,True
+20261223,1,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007894822317457958,0.10000587499962421,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007845962069505441,0.10366179099946748,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,1,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009209906807156908,0.10844499999802792,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008355315287874364,0.11217241600388661,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008366005685488254,0.0444610830018064,91.0,728,float64,265,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,False,False
+20261223,1,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008403727018916427,0.06764200000179699,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009672868061068277,0.069174958000076,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007577084287040535,0.07179983300011372,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,1,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007714854600402645,0.1392695000031381,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007645099305684731,0.13306254200142575,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,1,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009745426327378608,0.13383495900052367,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009871781108538279,0.1380142909983988,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.011800678798641384,0.5868847500023548,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.012011154946968292,0.6161286670030677,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010056102021871998,0.6114961249986663,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008819497947088518,0.6038312919990858,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,1,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008767518089234826,0.4209590000027674,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008582862931587627,0.412067917000968,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.006631237241421497,0.44340537500102073,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261223,1,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00624443487192079,0.42321833399910247,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261223,1,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.010049707304543368,0.6575984160008375,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261223,1,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007940383251753228,0.6419619579974096,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261223,1,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.0062961361859732445,0.773797583002306,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261223,1,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.004862802003083661,0.7864828340025269,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261223,1,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.007793934151371017,0.09779079199506668,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261223,1,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004302160198872173,0.0981983749952633,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261223,1,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.007060975665224987,0.12086883399751969,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261223,1,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.004168682872166005,0.11525166699721012,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261223,1,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.003841318482654792,0.3853166249973583,,70805921,pickle 5,160,fixed trees,False,True
+20261223,1,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004080477288347703,0.2868240000025253,,17895857,pickle 5,160,fixed trees,False,False
+20261223,1,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.005549844559500522,0.5749842080040253,,70805921,pickle 5,160,fixed trees,False,False
+20261223,1,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004910005260176294,0.4302119169951766,,19012001,pickle 5,160,fixed trees,False,False
+20261223,1,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.016193027937117598,0.014482832993962802,,176079,UBJ,150,fixed trees,False,False
+20261223,1,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.013607179276219378,0.03682920800201828,,527079,UBJ,450,fixed trees,False,False
+20261223,1,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004962609334348131,0.026439999994181562,,708922,UBJ,150,fixed trees,False,False
+20261223,1,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004691330349121552,0.07946858299692394,,2202622,UBJ,450,fixed trees,False,True
+20261223,1,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.006407188664283858,0.2555211250000866,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,1,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.0117662004004166,0.2842299580006511,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,1,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.007850755101060612,0.2099567500044941,3072.0,64512,float64 + support int8,0,direct,False,False
+20261223,1,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006294916292252692,0.20298070799617562,3072.0,64512,float64 + support int8,0,direct,False,True
+20261224,0,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008364838396908596,0.1073095409956295,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,0,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008372552765938793,0.1062123329975293,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010011964611081246,0.10808479100523982,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009674930270650436,0.10817720799968811,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.011500232525695262,0.07038945900421822,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.011046870997880225,0.0700150409975322,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,0,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.011644716807368897,0.06890745899727335,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.011553191677847364,0.06778033299633535,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007802122894623542,0.12645666699972935,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,0,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.009090999802418676,0.12500891700619832,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009424060041451805,0.13702862500213087,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009973485711574744,0.15288491699902806,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.009911175443262067,0.606266290997155,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.00948206286481309,0.5971037920025992,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,0,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010296817139442544,0.6026923340032226,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.010303296732974187,0.602152166000451,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.00901962067896992,0.42871341700083576,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008679813729374701,0.4235865829978138,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.006220120681692313,0.4237626670001191,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,0,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00646968300990214,0.43558725000184495,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,0,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.01171555305755652,0.6493617500018445,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261224,0,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007349948203313397,0.6462296669997158,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261224,0,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.006337643875087506,0.7847534589964198,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261224,0,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.00491369114027904,0.7928259590044036,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261224,0,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.008593368550837345,0.09942754099756712,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261224,0,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.0042426041154413965,0.10041249999630963,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261224,0,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.0070428161664476425,0.12338954099686816,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261224,0,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.0042118669858997315,0.12816829100484028,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261224,0,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.004440352878035146,0.3775450409957557,,70805921,pickle 5,160,fixed trees,False,False
+20261224,0,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004242063118274211,0.26983574999758275,,17853665,pickle 5,160,fixed trees,False,True
+20261224,0,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.006056715243773368,0.557030832998862,,70805921,pickle 5,160,fixed trees,False,False
+20261224,0,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.005444427409203641,0.4354526250026538,,18827681,pickle 5,160,fixed trees,False,False
+20261224,0,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.017426600067532372,0.013397665999946184,,176079,UBJ,150,fixed trees,False,False
+20261224,0,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.014226517699443095,0.03865458299696911,,527079,UBJ,450,fixed trees,False,False
+20261224,0,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004945308201591971,0.027047750001656823,,706406,UBJ,150,fixed trees,False,True
+20261224,0,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004989096673752115,0.07791945800272515,,2200106,UBJ,450,fixed trees,False,False
+20261224,0,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.006997059867187197,0.2164199999970151,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,0,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.011634706688046365,0.20023537500674138,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,0,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.008365352582853503,0.21142420799878892,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,0,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.0067958506586974395,0.21218137499818113,3072.0,64512,float64 + support int8,0,direct,False,True
+20261224,1,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007581619878759169,0.10835324999789009,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.0072649914622775254,0.10577787499642,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,1,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008175021612241685,0.10890829100389965,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007922195274700849,0.10733666599844582,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008844623646262205,0.06627141700300854,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008785418428089536,0.06877908299793489,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008628638812583345,0.06792575000145007,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008589833318336463,0.06745933299680473,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,1,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.009096728720303565,0.129410250003275,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.009060285387135473,0.13041404099931242,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007865652008189665,0.1352797500003362,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,1,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008496664163697888,0.13434916699770838,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008131415062159485,0.6169628749994445,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,1,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008675837380451506,0.6217365839984268,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009525419812085618,0.6184472090026247,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.010711895552423363,0.6230120839973097,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.009815508619266576,0.4251812090005842,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.011027996132786742,0.42276891700021224,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007426619257303363,0.4517125409984146,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261224,1,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.0076950995848468675,0.44527675000426825,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261224,1,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.009624913480808659,0.6495079169981182,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261224,1,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.007507829120048603,0.6538076249998994,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261224,1,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.007617980613223905,0.8281648749980377,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261224,1,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.005735643580549429,0.7972427499989863,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261224,1,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.007684819085827748,0.09963312499894528,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261224,1,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004822827635306541,0.09917116600263398,1537.0,6148,state_dict tensors,480,fixed updates,False,True
+20261224,1,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.0063169278039307475,0.12282570800016401,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261224,1,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.004863138911012638,0.122405832997174,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261224,1,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.003931553197166346,0.38542183300160104,,70805921,pickle 5,160,fixed trees,False,True
+20261224,1,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004068917979676585,0.27966925000509946,,17799809,pickle 5,160,fixed trees,False,False
+20261224,1,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.006499296713473499,0.584618708002381,,70805921,pickle 5,160,fixed trees,False,False
+20261224,1,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.005232649420785657,0.4403685420038528,,18896801,pickle 5,160,fixed trees,False,False
+20261224,1,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.01587776398288707,0.014585249999072403,,176079,UBJ,150,fixed trees,False,False
+20261224,1,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.013696412052422672,0.03633116700075334,,527079,UBJ,450,fixed trees,False,False
+20261224,1,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.0049444870650046276,0.026567541004624218,,707154,UBJ,150,fixed trees,False,False
+20261224,1,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.0045889296468139005,0.07779979200131493,,2200854,UBJ,450,fixed trees,False,True
+20261224,1,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.006666792515369213,0.26913349999813363,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,1,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.011767650224522811,0.24807695799972862,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,1,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.008540620655616515,0.24608062500192318,3072.0,64512,float64 + support int8,0,direct,False,False
+20261224,1,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006555883114809841,0.24567887499870267,3072.0,64512,float64 + support int8,0,direct,False,True
+20261225,0,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007847493888384613,0.10564279200480087,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007812008422494288,0.10596595799870556,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,0,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.010781559438905214,0.10969566599669633,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009123452533085132,0.10429475000273669,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.013617629185953186,0.06913895800244063,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.009978010439144503,0.06731033299729461,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009215791748884965,0.07097062499815365,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,0,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009627225324533157,0.06904254199616844,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.007675606082001456,0.13586295799905201,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.007800772257769435,0.13465341700066347,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.0076152133061497184,0.13631766700564185,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00758754208606138,0.1318721249990631,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,0,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008049197561010753,0.5882620839984156,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,0,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008342227475535358,0.5845261249996838,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.01442039333988269,0.6267193749954458,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.015220130102423093,0.6206052909983555,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.01160984052898354,0.4255722500020056,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.012602065439106157,0.4271764580043964,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007174947841331625,0.4433623750010156,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,0,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.007414834860232093,0.4444578340044245,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,0,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.009563603132494236,0.6534417500006384,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261225,0,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.0074355300162955214,0.6404189999957453,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261225,0,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.006508568455078759,0.7844866670056945,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261225,0,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.004843141035597279,0.7852932089954265,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261225,0,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.007112152067299161,0.10152991599898087,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261225,0,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.004314047325510904,0.09902133300056448,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261225,0,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.006714422934181291,0.12094937499932712,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261225,0,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.004264394984465153,0.11981762500363402,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261225,0,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.0036814115662521197,0.36632770799769787,,70805921,pickle 5,160,fixed trees,False,True
+20261225,0,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004052888385994956,0.2793761659995653,,17891825,pickle 5,160,fixed trees,False,False
+20261225,0,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.00535114834003685,0.5607420000014827,,70805921,pickle 5,160,fixed trees,False,False
+20261225,0,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004095090030086398,0.435046833998058,,19219361,pickle 5,160,fixed trees,False,False
+20261225,0,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.021586935647879984,0.014528584004438017,,176079,UBJ,150,fixed trees,False,False
+20261225,0,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.0155848748313384,0.0373025420049089,,527079,UBJ,450,fixed trees,False,False
+20261225,0,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.00520521725364302,0.02683704199444037,,709536,UBJ,150,fixed trees,False,False
+20261225,0,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004776449963204682,0.07689920800476102,,2203236,UBJ,450,fixed trees,False,True
+20261225,0,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.00682897469193379,0.2564756249994389,3072.0,64512,float64 + support int8,0,direct,False,False
+20261225,0,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.013470151717707745,0.16700049999781186,3072.0,64512,float64 + support int8,0,direct,False,False
+20261225,0,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.007929876106503433,0.18625191599858226,3072.0,64512,float64 + support int8,0,direct,False,False
+20261225,0,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006709130102724534,0.1945175000000745,3072.0,64512,float64 + support int8,0,direct,False,True
+20261225,1,SiLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.008172638352332472,0.10621154199907323,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,1,SiLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.008256796395904074,0.10620608300087042,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,SiLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009974712518906963,0.10812241699750302,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,SiLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009896608581704101,0.1116097499980242,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,ReLU6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.010516409161656587,0.0684986670021317,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,ReLU6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.009485135949029076,0.06740879200515337,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,ReLU6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.008529818171379855,0.06740920900483616,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,1,ReLU6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.008566390688262817,0.0669765419952455,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Sin6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.010598515172901463,0.13606425000034506,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Sin6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.010574304314284737,0.1329331250017276,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Sin6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.01085395802239055,0.13165341599960811,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Sin6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.01005323942483212,0.12881937500060303,91.0,728,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,1,Product6,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.006890857677373753,0.5856120829994325,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,1,Product6,1,"{""attempt"": 0, ""penalty"": 0.001}",0.006971564018570583,0.5987697080054204,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Product6,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.009653916920801748,0.6032810830001836,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Product6,3,"{""attempt"": 1, ""penalty"": 0.001}",0.009439589488710414,0.598206750000827,85.0,680,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Spline4,0,"{""attempt"": 0, ""penalty"": 0.0001}",0.011986543755817675,0.43240620799770113,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Spline4,1,"{""attempt"": 0, ""penalty"": 0.001}",0.01088526363874693,0.42384725000010803,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,Spline4,2,"{""attempt"": 1, ""penalty"": 0.0001}",0.007796822211296645,0.44475691599654965,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,True
+20261225,1,Spline4,3,"{""attempt"": 1, ""penalty"": 0.001}",0.00909982213383093,0.44288412499736296,89.0,712,float64,400,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,True,False
+20261225,1,pykan,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 6}",0.011661970589704779,0.6404394999990473,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261225,1,pykan,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 6}",0.006932578862772369,0.6471744160007802,672.0,5576,state_dict tensors,480,fixed updates,False,False
+20261225,1,pykan,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 12}",0.007128913637609166,0.8377081250000629,1344.0,10616,state_dict tensors,480,fixed updates,False,False
+20261225,1,pykan,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 12}",0.005178137277509098,0.7875320829989505,1344.0,10616,state_dict tensors,480,fixed updates,False,True
+20261225,1,MLP,0,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 32}",0.00640461782075075,0.09805799999594456,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261225,1,MLP,1,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 32}",0.0035958516253652767,0.09630862500489457,1537.0,6148,state_dict tensors,480,fixed updates,False,False
+20261225,1,MLP,2,"{""batch"": 256, ""lr"": 0.003, ""steps"": 480, ""width"": 64}",0.006821303400553058,0.12248600000020815,5121.0,20484,state_dict tensors,480,fixed updates,False,False
+20261225,1,MLP,3,"{""batch"": 256, ""lr"": 0.01, ""steps"": 480, ""width"": 64}",0.003539260013188419,0.12176779199944576,5121.0,20484,state_dict tensors,480,fixed updates,False,True
+20261225,1,ExtraTrees,0,"{""max_features"": 0.6, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.0036225443448700996,0.38856350000423845,,70805921,pickle 5,160,fixed trees,False,True
+20261225,1,ExtraTrees,1,"{""max_features"": 0.6, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.003641328793696707,0.2777213750014198,,17890385,pickle 5,160,fixed trees,False,False
+20261225,1,ExtraTrees,2,"{""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 160}",0.006415627545815154,0.5860017079976387,,70805921,pickle 5,160,fixed trees,False,False
+20261225,1,ExtraTrees,3,"{""max_features"": 1.0, ""min_samples_leaf"": 3, ""n_estimators"": 160}",0.004308594393208097,0.45089395800459897,,18620321,pickle 5,160,fixed trees,False,False
+20261225,1,XGBoost,0,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 150}",0.01595218754063879,0.013959458003228065,,176077,UBJ,150,fixed trees,False,False
+20261225,1,XGBoost,1,"{""learning_rate"": 0.07, ""max_depth"": 3, ""n_estimators"": 450}",0.012839797047317449,0.04480120799416909,,527077,UBJ,450,fixed trees,False,False
+20261225,1,XGBoost,2,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 150}",0.004396709019259039,0.028088833001675084,,708717,UBJ,150,fixed trees,False,False
+20261225,1,XGBoost,3,"{""learning_rate"": 0.07, ""max_depth"": 6, ""n_estimators"": 450}",0.004049872229927336,0.08031666700117057,,2202417,UBJ,450,fixed trees,False,True
+20261225,1,KRR,0,"{""alpha"": 0.001, ""gamma"": 0.1}",0.0061251034597644615,0.19187204100308008,3072.0,64512,float64 + support int8,0,direct,False,True
+20261225,1,KRR,1,"{""alpha"": 0.1, ""gamma"": 0.1}",0.011609948198986478,0.19778025000414345,3072.0,64512,float64 + support int8,0,direct,False,False
+20261225,1,KRR,2,"{""alpha"": 0.001, ""gamma"": 0.4}",0.00833586012914707,0.19611137500032783,3072.0,64512,float64 + support int8,0,direct,False,False
+20261225,1,KRR,3,"{""alpha"": 0.1, ""gamma"": 0.4}",0.006175113055125695,0.25769149999541696,3072.0,64512,float64 + support int8,0,direct,False,False

@@ -1,0 +1,31 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/contrast-stability.ipynb",
+  "code_sha256": "7afe9b021663e1e1aab7ff06b1a0b87d2418ce08bb50688e0f54eb50a2431eb4",
+  "original_manifest": "89f684a36d97b3aefad2a689115c0ea7d641a0cac361c4f644f3e18ce4248059",
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pandas": "3.0.6",
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "alignment_seed": 20261230,
+  "maxiter": 2000,
+  "seconds": 14.130711999998312,
+  "exclusions": [],
+  "failures": [],
+  "max_replay_error": 0.0,
+  "files": {
+    "trials.csv": "868a8c7edb584877d5ebdecca22ade1f916958bc340221aefbe369c66a09b7bc",
+    "by-half.csv": "6a971ac952d22b1ba0935328eb3fcadf7a3d86d72c58aace831020116434a934",
+    "by-seed.csv": "c1cb1fce858709f9b7abb36dcb38741a8860f3079527cb0a7d7ccbc88d27cfd5",
+    "paired.csv": "21b07b9300352b4a106c4fbda5892388561dd2fac7e79d5aa549e400cf807e91",
+    "matches.csv": "c32d73750fcf350fc873cce442e1df8704d6670439b8d2de7985563fe2e04ef9",
+    "agreement.csv": "fa380dee6cb9e1b4647ba3bfe089afffc1fb5bb9bbe28765a7cb2f7d62d1bc27",
+    "holdouts.npz": "6d67be355a2b1305dd52960e10f36cb24cc385d9271c0d8668113e48d115a497"
+  }
+}

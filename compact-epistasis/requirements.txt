@@ -1,0 +1,22 @@
+# Python 3.11. Versions recorded in Landscape_research/comparison-results/environment.json
+numpy==2.4.6
+pandas==3.0.6
+openpyxl==3.1.5
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.15.0
+optuna==4.9.0
+xgboost==3.2.0
+ipython==9.17.1
+nbformat==5.11.1
+nbclient==0.11.0
+threadpoolctl==3.7.0
+psutil==7.2.2
+pykan==0.2.8
+
+# Local kernel and imports used by pykan outside its package metadata
+ipykernel==7.3.0
+sympy==1.14.0
+tqdm==4.70.1
+PyYAML==6.0.3

@@ -1,0 +1,41 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/overnight-report.ipynb",
+  "matplotlib": "3.11.2",
+  "inputs": {
+    "models/summary.csv": "d4381d9775dae54ec45da64dfcb35ed65ad8f19a80bd054c03d536697b354606",
+    "models/primary.csv": "2e9d45b8bef61bae3899cf22a2c3bbfbe0880066e97b3cf486b9850cdbb1d844",
+    "models/by-seed.csv": "b69157d9e1d15425c8c9db048d2ae8815e4c5e2c7a6fd21d651c3fa46b906626",
+    "signs/by-control.csv": "ca3888221b0cfe438def6354b38d92745afed7fa92a21f0c98f4d242862e3804",
+    "recovery/summary.csv": "24688c7d4e855229137e10e3074413c5b193af956c0abfe0f14a98c3d925f4c1",
+    "recovery/by-split.csv": "317b5007b912d840fd10afe62b17dd07033d415c50ab664210d2b8e644392dad",
+    "scaling/tables/summary.csv": "4393f8d8ecb9b689bf4dfd298bb36fc2656e6586b4a795e757e1a08fd11212f7",
+    "scaling/tables/capacity.csv": "21ed03a8b6fa523ea5d1f1731df5b6a51b80f2de42132fb0f8d9f0043e580d75",
+    "alternatives/summary.csv": "36b2621cb4d81599bd264c53e0bff2172319eb07ea99f720e8de1dd9ae04a2a1",
+    "alternatives/by-seed.csv": "66a7bb1f295e1dc5c3f048b5519e1614c159db01b216b1512f890fd764b893b8",
+    "signs-long/by-control.csv": "0e3dc29488759ebc8ee29e175cd657f37635f1887be2183675b5996585fd4f3e",
+    "models/by-half.csv": "8408132579d9a2ae230e1f72ee4798e584bcb272142b7b64fac729f7d4cff277",
+    "alternatives/trials.csv": "1efe4bee548ae15c0aa508c3ef0b3eaf9bc6f9f341a2b9f14716deb71e0bd263",
+    "recovery/interaction-summary.csv": "8df1725d8ac37459dc6f599a6c82b2b51f033c5bf4d5db78b694fd9563cc17ce"
+  },
+  "outputs": {
+    "ru-8.png": "e65098e188250695fd1996c0b0e6a0c1ae34a400514c489ea9802e8b8cb5f1c9",
+    "models-21.csv": "9fe887fbcc3c731f371257e5e4aa70bad0c6a9c634f060c94ddb6cb686498635",
+    "en-7.png": "756176cb331555b466d38982256e0d7c6690c3aa2210dd3bbcd33395183fd786",
+    "en-6.png": "57704b45aa00fe81ff7445fd8955d9f544363bd1ff57881179d5fe1a52e9b62c",
+    "en-4.png": "04e34ae23fb24554b8e3110e6c5c691079e0c5117655d020e3ad0883d4f6d4f1",
+    "en-5.png": "d4be9b3aefb8736678b0e08592b3bf2ef3e1d1401f7e598e679e841a2c81867d",
+    "en-1.png": "63d55459cf10cc96d8feb2b361964b602a694eae38e24954fdec904cfbd3b83e",
+    "en-2.png": "6de70825280e8a3e5468b6f8ef773f25227dbad17c432a36cc2f436c31e7e515",
+    "en-3.png": "151d1a42214d263f42f108537c111875d2df9c073e41eb286c1c6ad31731ae5b",
+    "en-8.png": "ffd746082e832510babc9297ad1aad0f6cf15c854a13232b5d9b1e41a880ff7b",
+    "ru-1.png": "e23483daadb43af570f65f43159e011cd0ccef3c8d61997bee933f60b3a24b30",
+    "advisor-ru.pdf": "7e6f2d3d63487b9b02ab423decfce914b49fafea4b73cc467f9f403e940e5706",
+    "ru-2.png": "741014e5a3bbfa91f97cbe8823890f7d2b639d4213dd3179691a7fd2e556f089",
+    "ru-3.png": "a9f5fbd6581e08092d427ba775e2414b1c40b319a96e61166f30ae12b845c3a4",
+    "ru-7.png": "79f6f33ec2376a283b401f049533ede033bf17b9f0da78c78dd9724573015db1",
+    "ru-6.png": "44d9e5b3f42ce366d4bf924dd5a49188454ff91adf4db991e4fc1afe369efd24",
+    "ru-4.png": "b96b614c2cbad8dd743a76ff81dec1401dc33df98c83d2cbdca7aba5af241a5e",
+    "advisor-en.pdf": "9fb4b93245ca2651bbd45dc150ea856f9a677f0d4108beb8a6ba9a91f1b763b1",
+    "ru-5.png": "a0f26b2a5baca04f9ace8b9ba0a1fbdb04ee49bf56c31068970778fe409c94a5"
+  }
+}

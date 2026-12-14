@@ -1,0 +1,78 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/additional-distance.ipynb",
+  "code": "fa0a573b6d21f83c168bd946baa6b464ccd2c459906690f5b67760cb64305cf0",
+  "source_ids": {
+    "protocol": "6c8d0d38c1ce0823b7a8aa86de328d44bd5fc492367b699619d35fbd7d80908b",
+    "source": "3d952b84813e8952d2601ac4c37a1a425c22dd20637d7fd042fcc8471ce1eb8f",
+    "netbook": "f6b3e2bb50303f66e25a7b9020a7501091613ab3f71d2d1c86f74f338df746c0",
+    "observed": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+    "previous": "35be098b8696d6b529de58b4af26e41d69b81ce866695b0f4adeb97ed4f7fdae",
+    "versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.0.6",
+      "torch": "2.15.0",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "signature": "62ec5f54e43d8d6c665c9d2c232b3edabca4f1141db123d10c14a77bdb5354ec",
+  "python": "3.11.16",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "threads": 1,
+  "models": [
+    "T6",
+    "W90",
+    "global",
+    "MLP",
+    "Q2"
+  ],
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "anchors": [
+    212,
+    397,
+    6234,
+    2393,
+    3506
+  ],
+  "selection": "training normalization, minimum validation MSE, no refit",
+  "primary": "far, T6_minus_W90, mean of five seed-level differences",
+  "pilot_s": 1.377297874998476,
+  "elapsed_fit_s": 9.14320441801101,
+  "attempts": 170,
+  "selected": 50,
+  "capped_selected": 20,
+  "exclusions": [],
+  "interruptions": [],
+  "files": {
+    "blocks/00.npz": "0a5dd863ce1474e50d6c2a411781c7f98260eb47478e224c1a0f3bcff3da8178",
+    "blocks/01.npz": "8f59772108262f80003b20e31959068ee1ec58d36b8226fe5267bf5d1f6fe245",
+    "blocks/02.npz": "d56b0d2344971551a56e2eca7b1ad5175ecfaf46bed44643b188811e40a4b514",
+    "blocks/03.npz": "d78c9f7b53f9d20dc030abbefbd12c35306763640016acfe4eae6453e145e5aa",
+    "blocks/04.npz": "65a8f02ae615fef6c9a7ccb5e00a1492272411a57ed42884c4a91e6c6812ba4d",
+    "blocks/05.npz": "8ed234f5e48737170a8606b96abc198da5dc52f27221f1075a850c760e951826",
+    "blocks/06.npz": "ff3e94e7c5a17915a21b30b1d40fa24cef8abd6d6942a4ac0ddfb26a9254a4a0",
+    "blocks/07.npz": "4013acb46f944f2de534ef1e5f77f907ffbd7c7bb472359e7f83471d97353869",
+    "blocks/08.npz": "77120f57bf6c30108e02a48930d834da19aac579da61cafd7e9b999e4385aef8",
+    "blocks/09.npz": "063c5d36b19ee7bd8c733b2b41ca52fce790b65bfce752a1da35e94673d9a960",
+    "by-half.csv": "f7d4de7c032b5fe7552415a564a8ca11698f4a040342e2aad213421b3d2245fd",
+    "by-seed.csv": "8929fe2dc0e79ec7555a2f3059072bcf16f7891eb07e10ed4fc1cb8dcf14edc5",
+    "delta.csv": "adf3e3652082f59bc6f84b318ba76e544e26a17d6b7b13adb637535c57841241",
+    "distance-en.pdf": "280e1e12d9255fd5110ed5685372bdac072454d733d86e862101413d7035bd55",
+    "distance-en.png": "776a1c6b9675a0a07b178023e984cba87022708ece761e949820855d609afbea",
+    "distance-ru.pdf": "733fa8da7e3d510f9e84f75fe0507c211417a7cd6bb1f0f63570e38123b51144",
+    "distance-ru.png": "d4570b4d95e5b491ea0e74aacb56a0d2512591f3993758e50f3e405ce6d7f912",
+    "holdouts.npz": "a1063bf92231048f24b03debf1b65964817f07f51aee707b4102a154dab8da50",
+    "matched-delta.csv": "0618219ac8a54be6d953d6c2a0c027b45b343d9145263565eb66202f059fc544",
+    "matched-half.csv": "f342bd656c723bd1a74b27799f35e34e98eef372cdf94944278ba61887211d19",
+    "matched.csv": "78f5483c11bd17c607a2eabda89a1dcd834bbd22796694d166b94dcba91ac821",
+    "paired.csv": "6b5d5546bf74120d67ecd90baaadbe61f7d53066c0301c1c3db1f983e3221cf1",
+    "summary.csv": "3e5450800f86574321ad413aa0207e1ac46cfb97e07d5ac2baf02469a8c8f3e0",
+    "trials.csv": "4143341913cd8f911281dd0383cb5c7e60014a1b550271823538168c8abf4654"
+  }
+}

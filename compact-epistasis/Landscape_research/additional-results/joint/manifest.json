@@ -1,0 +1,17 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/additional-joint.ipynb",
+  "code_sha256": "8a1fa0548b2f9f9a49b2342c99fa3ee68a5f3c7013b536ef67ccb0518faaab6c",
+  "input_loader": "3e1ce489a313675377b052f839a6add031ccbf03be2cc8c672ecfef666d03607",
+  "source_hash": "5674c3caecf4f777c7b203b135ac4e4607dad2e87433aec16c91835fbbbb85cb",
+  "distance_hash": "a1063bf92231048f24b03debf1b65964817f07f51aee707b4102a154dab8da50",
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "exclusions": [],
+  "files": {
+    "summary.csv": "e4511298793378dd70b7ed3bae60433d52aa4acf362a52be172958fbadb51f42",
+    "paired.csv": "7f968d82235be54b57a7f9e0189601224dcc9be5f4bf5c0f46eb667a0ef6a435",
+    "by-seed.csv": "6e248ff4c318027fee53020d5deeb5fee740faec921d12be31179017e03d443a",
+    "by-half.csv": "70fa29b146afdd9d1c3c6dcfdf3b2d8469c2d99a7c9a5cff5c225c9bb1be03a8"
+  }
+}

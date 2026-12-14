@@ -1,0 +1,30 @@
+{
+ "files": {
+  "capacity.csv": "21ed03a8b6fa523ea5d1f1731df5b6a51b80f2de42132fb0f8d9f0043e580d75",
+  "coverage.csv": "8342f5805709208defae0fc53263dd8291f055466e4e1deb7eb06f720bc18dbc",
+  "attempts.csv": "ced5315fcd406c0bb6ae2f2ef39cff39ac740092c6a6cb7ca08bdbcba2ec0940",
+  "chosen.csv": "f70dbb2867d7b108846543d7f656610911987985d7e3314dd2413fb382b722c3",
+  "recovery.csv": "ccdaf9e0d3d9ea285e6bf9e26bd460fbf754119d4d7daa93360467c17c0dac20",
+  "optimization.csv": "3a582b828ed91c63704343687dab14c2d012cb4d8ecfc1328ed65027de754546",
+  "posthoc_degree_limits.csv": "a0742e4612eb130d653ad3585943cdd29becb1765d253964a9a9dc9361e12187",
+  "summary.csv": "4393f8d8ecb9b689bf4dfd298bb36fc2656e6586b4a795e757e1a08fd11212f7",
+  "paired.csv": "08a9815103abb971341f7e7b5b2314875c0e31b750233d1c945940ed6cb9b3c2",
+  "paired_summary.csv": "c37b7e722290aa0ee72a957543609a0352432b7c5e3bb093c142f21e827222b0"
+ },
+ "rows": {
+  "capacity": 20,
+  "coverage": 200,
+  "attempts": 8000,
+  "chosen": 1000,
+  "recovery": 1800,
+  "optimization": 74,
+  "posthoc_degree_limits": 20,
+  "summary": 200,
+  "paired": 2750,
+  "paired_summary": 550
+ },
+ "notebook_cells_sha256": "ac589716b6903bf94d81d46beb07b5be82b83484b1f3d4175d0dddc47885d9d7",
+ "fitting_sha256": "339bf9595c6e3d55bef649840b8f429682db00ccbbab473befe4a12b296c267c",
+ "protocol_sha256": "d0d1b01fe6f931ed624d23ea02b8d08eab3f13e94610ea89b275004f2a6071a3",
+ "completed_utc": "2026-12-13T22:36:32.314642+00:00"
+}

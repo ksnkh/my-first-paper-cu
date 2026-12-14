@@ -1,0 +1,55 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/additional-replication.ipynb",
+  "code_sha256": "3e1ce489a313675377b052f839a6add031ccbf03be2cc8c672ecfef666d03607",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6746860.1/41467_2019_12130_MOESM8_ESM.xlsx",
+  "source_sha256": "5674c3caecf4f777c7b203b135ac4e4607dad2e87433aec16c91835fbbbb85cb",
+  "first_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+  "identity": "2e322f880bc132d0828c02f869685dc16e497a7780048032ddfa6d2cdf2286ac",
+  "parents": {
+    "overnight-models.ipynb": "f6b3e2bb50303f66e25a7b9020a7501091613ab3f71d2d1c86f74f338df746c0",
+    "overnight-alternatives.ipynb": "7c08b00b95f8daa7c94a9eecfa499c795356ba0d1ac8d56526d58e34f2e2da4d",
+    "held-out-contrasts.ipynb": "3d952b84813e8952d2601ac4c37a1a425c22dd20637d7fd042fcc8471ce1eb8f",
+    "contrast-stability.ipynb": "7afe9b021663e1e1aab7ff06b1a0b87d2418ce08bb50688e0f54eb50a2431eb4"
+  },
+  "predictions": {
+    "models": "35be098b8696d6b529de58b4af26e41d69b81ce866695b0f4adeb97ed4f7fdae",
+    "alternatives": "01452bdcb4df03cfcd8d21a962e3b2c923a013c4cb7a2d37057fdd815dac0227"
+  },
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "pairing_error": 4.999570202279813e-10,
+  "python": "3.11.16",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "pykan": "0.2.8",
+    "xgboost": "3.2.0",
+    "openpyxl": "3.1.5"
+  },
+  "threads": 1,
+  "elapsed_folds": 157.20175462598854,
+  "selected": 220,
+  "attempts": 850,
+  "exclusions": [],
+  "failures": [],
+  "files": {
+    "by-half.csv": "d6ca805b0d2b63d64df7ac449c11279ab4afb19c2c6e4190b3d632c0eed6f049",
+    "by-seed.csv": "b8604ff5ad897e9c321cdd7fed0026040bbe0ada5c6876bd610d628a4d0513ac",
+    "calibration.csv": "eb457432e9c0a8caa05cc01097b7e8aeeaf49569cfc1da1f13e87e434d8f8efa",
+    "holdouts.npz": "aec05c104e566d3776e788639de072148b18f59867cdb28a2972e4d8c30832f3",
+    "paired.csv": "59af7aebb9bf68b225c161fec08a42f5416941394f1835318d3d317f4b5f5a55",
+    "primary.csv": "ffff2a28a03d95781ad62d981f0271c2a1eff335a72ceab5d33548fdf22e1880",
+    "summary.csv": "fbfe3c234bc5acfa5b6388f3c7aebafef0b58a04dc88cd43f89b3d8eb7ff9e2e",
+    "trial-agreement.csv": "195cfe374e310f76c15697f1c5a7a82ecd44134cd799e9f98be88f865e87a33d",
+    "trials.csv": "e8a62974d950b23762e5cd6f9f86872b6a8afce04cbb8e45b790b64dd5e8859b"
+  }
+}

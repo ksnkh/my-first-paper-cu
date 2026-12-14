@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-13T22:29:30+00:00",
+  "pilot": [
+    {
+      "mode": "archive",
+      "start": 0,
+      "nit": 2346,
+      "seconds": 0.45951104200503323
+    },
+    {
+      "mode": "archive",
+      "start": 1,
+      "nit": 1825,
+      "seconds": 0.3646433750036522
+    },
+    {
+      "mode": "disjoint",
+      "start": 0,
+      "nit": 334,
+      "seconds": 0.06928829099342693
+    },
+    {
+      "mode": "disjoint",
+      "start": 1,
+      "nit": 4995,
+      "seconds": 0.9531023750023451
+    },
+    {
+      "mode": "overlap",
+      "start": 0,
+      "nit": 2053,
+      "seconds": 0.38552283299941337
+    },
+    {
+      "mode": "overlap",
+      "start": 1,
+      "nit": 1628,
+      "seconds": 0.30675458299811
+    }
+  ],
+  "code_sha256": "a7347c5557dafa25dea3cded3fa7eb27869e429477230d76384cba93268799da"
+}

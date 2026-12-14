@@ -1,0 +1,62 @@
+{
+ "identity": {
+  "computation_sha256": "339bf9595c6e3d55bef649840b8f429682db00ccbbab473befe4a12b296c267c",
+  "protocol_sha256": "d0d1b01fe6f931ed624d23ea02b8d08eab3f13e94610ea89b275004f2a6071a3",
+  "versions": {
+   "numpy": "2.4.6",
+   "scipy": "1.17.1",
+   "scikit-learn": "1.9.1",
+   "pandas": "3.0.6",
+   "threadpoolctl": "3.7.0"
+  },
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "rng": "numpy.default_rng / PCG64",
+  "stop": "2026-12-14T02:15:00+00:00",
+  "widths": [
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "seeds": [
+   20261221,
+   20261222,
+   20261223,
+   20261224,
+   20261225
+  ],
+  "sizes": [
+   2048,
+   256
+  ],
+  "truths": [
+   "smooth",
+   "shuffle",
+   "periodic",
+   "pairs"
+  ],
+  "models": [
+   "tanh",
+   "sin",
+   "relu",
+   "omp",
+   "boost"
+  ],
+  "attempts": 8,
+  "val_n": 512,
+  "test_n": 1024
+ },
+ "start": "2026-12-13T22:32:04.718657+00:00",
+ "threads": [
+  {
+   "user_api": "openmp",
+   "internal_api": "openmp",
+   "num_threads": 1,
+   "prefix": "libomp",
+   "filepath": ".venv/lib/python3.11/site-packages/sklearn/.dylibs/libomp.dylib",
+   "version": null
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/compact-epistasis.ipynb",
+  "code_sha256": "e3e1a28f7f1b22c766347e9cb3bc3ba230015b71fe3ce422ca138dde7e0207f9",
+  "workbook": "41467_2019_12130_MOESM7_ESM.xlsx",
+  "workbook_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+  "reference_sha256": "f1bb6ea13c1ecc0d0b8963642fce9884922ecd6d8d0248d8cb1fa87b6f4f358e",
+  "generator_sha256": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "openpyxl": "3.1.5",
+  "seeds": [
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219,
+    20261220
+  ],
+  "rng": "numpy.default_rng",
+  "rows": 8192,
+  "k95": 57,
+  "variance": 0.15919870319898569,
+  "target": "uniform full-cube projection, genodata column J",
+  "exclusions": [],
+  "failures": [],
+  "outputs": {
+    "capacity.csv": "400319cabb3efd4b411bafe1a3cdbc71dd890e2b655bff5a7fd54c5fd90f92f2",
+    "sign-controls.csv": "91e877ace038d3fc58d292df50626834674483b55023447d6a2b034f22d5ab48",
+    "scaling.csv": "fc5752aa99129d75adeb6bb349fa76a7773cf189cb0cd6021806d3fcee09a86a",
+    "capacity.png": "bfc7006a82da8f79eacac95a62de8edaac7f32258d009c64cd847b31f297fd2c"
+  }
+}

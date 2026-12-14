@@ -1,0 +1,97 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/overnight-alternatives.ipynb",
+  "inputs": {
+    "book": "41467_2019_12130_MOESM7_ESM.xlsx",
+    "book_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+    "reader_sha256": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+    "sheet": "genodata",
+    "column": "J",
+    "index": "first binary character = low bit"
+  },
+  "main": {
+    "by-half.csv": "8408132579d9a2ae230e1f72ee4798e584bcb272142b7b64fac729f7d4cff277",
+    "by-seed.csv": "b69157d9e1d15425c8c9db048d2ae8815e4c5e2c7a6fd21d651c3fa46b906626",
+    "grids.json": "d9b3caacf5bf498f5535c825739f38d42da2e8e81cb5bfba305c7d5ccd340642",
+    "holdouts.npz": "35be098b8696d6b529de58b4af26e41d69b81ce866695b0f4adeb97ed4f7fdae",
+    "pair-minus-T6.csv": "d5029f7e0d5d394a5583ac531f8b55ccafc99d3be87e3c83332b90de624d2995",
+    "primary.csv": "2e9d45b8bef61bae3899cf22a2c3bbfbe0880066e97b3cf486b9850cdbb1d844",
+    "summary.csv": "d4381d9775dae54ec45da64dfcb35ed65ad8f19a80bd054c03d536697b354606",
+    "trials.csv": "5c2639d460b2c5b50892ae6b119814d85f22b5b871496d6269c6491a5771ca87"
+  },
+  "longer": {
+    "trials.csv": "868a8c7edb584877d5ebdecca22ade1f916958bc340221aefbe369c66a09b7bc",
+    "by-half.csv": "6a971ac952d22b1ba0935328eb3fcadf7a3d86d72c58aace831020116434a934",
+    "by-seed.csv": "c1cb1fce858709f9b7abb36dcb38741a8860f3079527cb0a7d7ccbc88d27cfd5",
+    "paired.csv": "21b07b9300352b4a106c4fbda5892388561dd2fac7e79d5aa549e400cf807e91",
+    "matches.csv": "c32d73750fcf350fc873cce442e1df8704d6670439b8d2de7985563fe2e04ef9",
+    "agreement.csv": "fa380dee6cb9e1b4647ba3bfe089afffc1fb5bb9bbe28765a7cb2f7d62d1bc27",
+    "holdouts.npz": "6d67be355a2b1305dd52960e10f36cb24cc385d9271c0d8668113e48d115a497"
+  },
+  "fingerprint": "ed690dbc68006f80168db784e53ac77a706166b559c842fe6da04b19bacd3a6c",
+  "code_sha256": "7c08b00b95f8daa7c94a9eecfa499c795356ba0d1ac8d56526d58e34f2e2da4d",
+  "python": "3.11.16",
+  "environment": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "pykan": "0.2.8",
+    "xgboost": "3.2.0"
+  },
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "threads": 1,
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "budgets": [
+    400,
+    2000
+  ],
+  "grids": [
+    {
+      "attempt": 0,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 0,
+      "penalty": 0.001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.0001
+    },
+    {
+      "attempt": 1,
+      "penalty": 0.001
+    }
+  ],
+  "reference": "T6 at same budget",
+  "fit_seconds": 492.557451957975,
+  "pilot": {
+    "GlobalSpline_400": 0.5290204170014476,
+    "TT2_400": 1.7845909590032534,
+    "TT4_400": 2.025547124998411,
+    "GlobalSpline_2000": 1.0867698750007548,
+    "TT2_2000": 7.980916959000751,
+    "TT4_2000": 9.791699792003783,
+    "SiLU6_2000": 2.2430866249997052,
+    "ReLU6_2000": 0.6548360000015236,
+    "Sin6_2000": 2.492964541001129,
+    "Product6_2000": 12.08598470799916,
+    "Spline4_2000": 8.86839920800412
+  },
+  "exclusions": [],
+  "interruptions": [],
+  "files": {
+    "summary.csv": "36b2621cb4d81599bd264c53e0bff2172319eb07ea99f720e8de1dd9ae04a2a1",
+    "trials.csv": "1efe4bee548ae15c0aa508c3ef0b3eaf9bc6f9f341a2b9f14716deb71e0bd263",
+    "by-seed.csv": "66a7bb1f295e1dc5c3f048b5519e1614c159db01b216b1512f890fd764b893b8",
+    "by-half.csv": "2dba03378fa1377f22ee785a0f6adda11ca71679a9a671208296435703dd4b74",
+    "holdouts.npz": "01452bdcb4df03cfcd8d21a962e3b2c923a013c4cb7a2d37057fdd815dac0227"
+  }
+}

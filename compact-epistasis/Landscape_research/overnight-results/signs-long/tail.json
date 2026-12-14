@@ -1,0 +1,13 @@
+{
+  "primary": "delta_pair_skill",
+  "observed": 0.10555914212981829,
+  "controls": 99,
+  "at_least_observed": 0,
+  "upper_tail_plus_one": 0.01,
+  "conditional_probability_mc95": [
+    0.0,
+    0.036575744983513646
+  ],
+  "nonnegative_controls": 0,
+  "analysis": "secondary sensitivity, 2000 iteration cap"
+}

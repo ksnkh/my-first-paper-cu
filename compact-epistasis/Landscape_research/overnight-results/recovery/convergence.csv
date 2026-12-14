@@ -1,0 +1,13 @@
+mode,budget,status,fits,selected
+archive,2000,converged,95,5
+archive,2000,limit,225,5
+archive,8000,converged,310,10
+archive,8000,limit,10,0
+disjoint,2000,converged,1545,98
+disjoint,2000,limit,1655,2
+disjoint,8000,converged,2702,100
+disjoint,8000,limit,498,0
+overlap,2000,converged,1373,88
+overlap,2000,limit,1827,12
+overlap,8000,converged,3029,100
+overlap,8000,limit,171,0

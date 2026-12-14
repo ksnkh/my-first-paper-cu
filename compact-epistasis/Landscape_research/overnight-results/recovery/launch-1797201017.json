@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-13T22:30:17+00:00",
+  "training_cutoff_utc": "2026-12-14T02:15:31+00:00",
+  "hard_cutoff_utc": "2026-12-14T02:25:31+00:00",
+  "identifiers": {
+    "fitting_sha256": "2f8ec70171369e1067902299b61f96db49033e558e496e2972150561302c8363",
+    "parent_code_sha256": "3d952b84813e8952d2601ac4c37a1a425c22dd20637d7fd042fcc8471ce1eb8f",
+    "protocol_sha256": "3800297041d5730786f8c936443a258787ab3b86f2ed9a81e001369931df2352",
+    "book_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+    "holdouts_sha256": "41a4c63a986305c6ef183ece354bb02e59f277b6b8558810591003353afad84f",
+    "reader_sha256": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0",
+    "python": "3.11.16",
+    "platform": "macOS-26.4-arm64-arm-64bit"
+  },
+  "signature": "cc4d7d5f319440fd4a270959ef0c7019275c1ecb2f7e6b2aea2279c793cbbc1a",
+  "workers": 3,
+  "threads": 1,
+  "code_sha256": "8690ca0a302a1cce353e91d5f1fbae2defeb3355af789ea98fe39008e334ec29",
+  "pending_initial": 105,
+  "estimate_s": 1437.666818955331,
+  "seconds": 1518.0990781784058,
+  "completed": 105,
+  "stopped_by_budget": []
+}

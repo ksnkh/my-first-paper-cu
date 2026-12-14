@@ -1,0 +1,100 @@
+{
+  "command": "make run NOTEBOOK=Landscape_research/overnight-models.ipynb",
+  "fingerprint": "e8f394e025272c9421657dd473bc149ec7c87f1afbbab041286dce9c31e9544c",
+  "code_sha256": "f6b3e2bb50303f66e25a7b9020a7501091613ab3f71d2d1c86f74f338df746c0",
+  "inputs": {
+    "book": "41467_2019_12130_MOESM7_ESM.xlsx",
+    "book_sha256": "d893d36645d10334b326696e98edbb7222b15bbeb946176482ed83637120904b",
+    "reader_sha256": "c6ae157921127bc95824488e8240c6c658ea1827a729eca32ae0c0defeb8e20d",
+    "sheet": "genodata",
+    "column": "J",
+    "index": "first binary character = low bit"
+  },
+  "previous": {
+    "by-half.csv": "a7fbd71f4497c695d20305cd0d05f19c4814ac37b74d6061aec310bf7dccf0f8",
+    "trials.csv": "f459e35b850f0682e2d159d454b6fb3e9cf7aaf5fba2378173e0cbc0e49b7813",
+    "by-seed.csv": "2a16aa3ec70ee39afe12ff3d46945148b082be0979e17ae5d999be576cad3f4a",
+    "summary.csv": "54b257483018667f6a2a61482b5516a26d788bb0e716b6e85cf09035282546c4",
+    "paired.csv": "2da09407ade770b6890e37e88df960157583b969cea9c01d4ffe7e8abebfb380",
+    "holdouts.npz": "41a4c63a986305c6ef183ece354bb02e59f277b6b8558810591003353afad84f"
+  },
+  "reference_code": "3d952b84813e8952d2601ac4c37a1a425c22dd20637d7fd042fcc8471ce1eb8f",
+  "environment": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "pykan": "0.2.8",
+    "xgboost": "3.2.0"
+  },
+  "python": "3.11.16",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "threads": 1,
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "torch_and_tree_seed": "2*seed+half",
+  "neural_minibatches": "torch randint with replacement, seed 2*seed+half+17",
+  "dimensions": [
+    3072,
+    1024,
+    4096
+  ],
+  "old_models": [
+    "Q2",
+    "W30",
+    "W60",
+    "W90",
+    "global",
+    "T2",
+    "T4",
+    "T6"
+  ],
+  "new_models": [
+    "SiLU6",
+    "ReLU6",
+    "Sin6",
+    "Product6",
+    "Spline4",
+    "pykan",
+    "MLP",
+    "ExtraTrees",
+    "XGBoost",
+    "KRR"
+  ],
+  "selection": "MSE on validation, no refit",
+  "old_trials": "../../contrast-results/trials.csv",
+  "elapsed_folds": 121.13918662896322,
+  "first_fold": {
+    "SiLU6": 0.47060516700003063,
+    "ReLU6": 0.2967733749974286,
+    "Sin6": 0.5910448340000585,
+    "Product6": 2.5195724579971284,
+    "Spline4": 1.7943672080000397,
+    "pykan": 3.554743332999351,
+    "MLP": 0.46918212499440415,
+    "ExtraTrees": 1.985459332994651,
+    "XGBoost": 0.19976745899475645,
+    "KRR": 1.0484549579996383
+  },
+  "primary": "T6_minus_SiLU6, pair skill",
+  "constant_selected": 0,
+  "new_capped_attempts": 197,
+  "exclusions": [],
+  "interruptions": [],
+  "files": {
+    "by-half.csv": "8408132579d9a2ae230e1f72ee4798e584bcb272142b7b64fac729f7d4cff277",
+    "by-seed.csv": "b69157d9e1d15425c8c9db048d2ae8815e4c5e2c7a6fd21d651c3fa46b906626",
+    "grids.json": "d9b3caacf5bf498f5535c825739f38d42da2e8e81cb5bfba305c7d5ccd340642",
+    "holdouts.npz": "35be098b8696d6b529de58b4af26e41d69b81ce866695b0f4adeb97ed4f7fdae",
+    "pair-minus-T6.csv": "d5029f7e0d5d394a5583ac531f8b55ccafc99d3be87e3c83332b90de624d2995",
+    "primary.csv": "2e9d45b8bef61bae3899cf22a2c3bbfbe0880066e97b3cf486b9850cdbb1d844",
+    "summary.csv": "d4381d9775dae54ec45da64dfcb35ed65ad8f19a80bd054c03d536697b354606",
+    "trials.csv": "5c2639d460b2c5b50892ae6b119814d85f22b5b871496d6269c6491a5771ca87"
+  }
+}
